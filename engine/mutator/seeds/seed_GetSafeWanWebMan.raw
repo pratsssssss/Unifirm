@@ -1,0 +1,9 @@
+POST /goform/GetSafeWanWebMan HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 153
+Connection: close
+Cookie: password=adminyxt1qw
+
+lan.ip=192.168.0.1&lan.mask=255.255.255.0&sys.userpass=admin&wans.wanweben=1&wans.wanwebip=192.168.0.1&wans.wanwebport=8080&wl.guest.dhcps_ip=192.168.0.1

@@ -1,0 +1,9 @@
+POST /goform/WifiBasicGet HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 1523
+Connection: close
+Cookie: password=adminyxt1qw
+
+wl2g.extra.key.uptime=password123&wl2g.extra.security=30&wl2g.extra.ssid=Tenda_2024&wl2g.extra.wep_key=password123&wl2g.extra.wep_key1=password123&wl2g.extra.wep_key2=password123&wl2g.extra.wep_key3=password123&wl2g.extra.wep_key4=password123&wl2g.extra.wep_type=0&wl2g.extra.wpapsk_crypto=password123&wl2g.extra.wpapsk_psk=password123&wl2g.extra.wpapsk_type=password123&wl2g.ssidxx.key_uptime=Tenda_2024&wl2g.ssidxx.security=Tenda_2024&wl2g.ssidxx.ssid=Tenda_2024&wl2g.ssidxx.wep_key=Tenda_2024&wl2g.ssidxx.wep_key1=Tenda_2024&wl2g.ssidxx.wep_key2=Tenda_2024&wl2g.ssidxx.wep_key3=Tenda_2024&wl2g.ssidxx.wep_key4=Tenda_2024&wl2g.ssidxx.wep_type=Tenda_2024&wl2g.ssidxx.wpapsk_crypto=Tenda_2024&wl2g.ssidxx.wpapsk_psk=Tenda_2024&wl2g.ssidxx.wpapsk_type=Tenda_2024&wl5g.extra.key.uptime=password123&wl5g.extra.security=30&wl5g.extra.ssid=Tenda_2024&wl5g.extra.wep_key=password123&wl5g.extra.wep_key1=password123&wl5g.extra.wep_key2=password123&wl5g.extra.wep_key3=password123&wl5g.extra.wep_key4=password123&wl5g.extra.wep_type=0&wl5g.extra.wpapsk_crypto=password123&wl5g.extra.wpapsk_psk=password123&wl5g.extra.wpapsk_type=password123&wl5g.ssidxx.key_uptime=Tenda_2024&wl5g.ssidxx.security=Tenda_2024&wl5g.ssidxx.ssid=Tenda_2024&wl5g.ssidxx.wep_key=Tenda_2024&wl5g.ssidxx.wep_key1=Tenda_2024&wl5g.ssidxx.wep_key2=Tenda_2024&wl5g.ssidxx.wep_key3=Tenda_2024&wl5g.ssidxx.wep_key4=Tenda_2024&wl5g.ssidxx.wep_type=Tenda_2024&wl5g.ssidxx.wpapsk_crypto=Tenda_2024&wl5g.ssidxx.wpapsk_psk=Tenda_2024&wl5g.ssidxx.wpapsk_type=Tenda_2024

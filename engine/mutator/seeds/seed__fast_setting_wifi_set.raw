@@ -1,0 +1,9 @@
+POST /goform/_fast_setting_wifi_set HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 393
+Connection: close
+Cookie: password=adminyxt1qw
+
+ali.reset.cfg=1&fast.seting.red=1&sys.timenextzone=30&sys.timezone=30&sys.userpass=admin&wl2g.public.country=1&wl2g.public.power=1&wl2g.public.power.db=1&wl2g.ssid0.security=Tenda_2024&wl2g.ssid0.ssid=Tenda_2024&wl2g.ssid0.wpapsk_psk=Tenda_2024&wl2g_bss_ssid_old=Tenda_2024&wl5g.ssid0.security=Tenda_2024&wl5g.ssid0.ssid=Tenda_2024&wl5g.ssid0.wpapsk_psk=Tenda_2024&wl5g_bss_ssid_old=Tenda_2024

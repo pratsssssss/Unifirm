@@ -1,0 +1,9 @@
+POST /goform/BulletinSet HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 108
+Connection: close
+Cookie: password=adminyxt1qw
+
+adv.blt.Content=1&adv.blt.Enable=1&adv.blt.Title=1&adv.blt.date=1&adv.blt.ipgp=192.168.0.1&adv.blt.timegp=30

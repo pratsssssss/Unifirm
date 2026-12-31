@@ -1,0 +1,9 @@
+POST /goform/WifiPowerSet HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 187
+Connection: close
+Cookie: password=adminyxt1qw
+
+wl2g.public.country=1&wl2g.public.power=1&wl2g.public.power.db=1&wl2g.ssid0.enable=Tenda_2024&wl5g.public.country=1&wl5g.public.power=1&wl5g.public.power.db=1&wl5g.ssid0.enable=Tenda_2024

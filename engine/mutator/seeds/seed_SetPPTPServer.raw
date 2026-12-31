@@ -1,0 +1,9 @@
+POST /goform/SetPPTPServer HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 243
+Connection: close
+Cookie: password=adminyxt1qw
+
+vpn.cli.l2tpEnable=1&vpn.cli.pptpEnable=1&vpn.ser.pptpdEnable=1&vpn.ser.pptpdmppe=1&vpn.ser.pptpdmppe.op=1&vpn.ser.pptpdnetseg=1&vpn.ser.pptpipcli=192.168.0.1&vpn.ser.pptpserver=http%3A%2F%2F192.168.0.1%2F&wl2g.public.mode=0&wl5g.public.mode=0

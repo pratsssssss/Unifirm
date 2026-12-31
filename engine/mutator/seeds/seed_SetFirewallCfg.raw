@@ -1,0 +1,9 @@
+POST /goform/SetFirewallCfg HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 130
+Connection: close
+Cookie: password=adminyxt1qw
+
+firewall.pingwan=1&security.ddos.map=30&security.ipop.map=192.168.0.1&sys.mode=0&wans.flag=1&wl2g.public.mode=0&wl5g.public.mode=0

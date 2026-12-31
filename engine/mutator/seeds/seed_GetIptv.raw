@@ -1,0 +1,9 @@
+POST /goform/GetIptv HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 168
+Connection: close
+Cookie: password=adminyxt1qw
+
+adv.iptv.stballvlans=192.168.0.1&adv.iptv.stbpvid=192.168.0.1&igmp.enable=1&iptv.city.vlan=192.168.0.1&iptv.stb.enable=192.168.0.1&wl2g.public.mode=0&wl5g.public.mode=0

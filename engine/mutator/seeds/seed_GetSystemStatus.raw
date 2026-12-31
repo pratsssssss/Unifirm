@@ -1,0 +1,9 @@
+POST /goform/GetSystemStatus HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 63
+Connection: close
+Cookie: password=adminyxt1qw
+
+cgi_debug=1&lan.macaddr=00%3A11%3A22%3A33%3A44%3A55&wans.flag=1

@@ -1,0 +1,8180 @@
+{
+ "module": "libcommon",
+ "path": "../work/root/lib/libcommon.so",
+ "etype": "ET_DYN",
+ "got_base": "0x27510",
+ "n_funcs": 178,
+ "handlers": {},
+ "endpoints": {},
+ "params": {},
+ "exports": {
+  "flash_write": "0xa3d8",
+  "check_fw_type": "0xc17c",
+  "init_webimage_from_flash": "0xc040",
+  "bcm_next_tlv": "0x15010",
+  "hndcrc16": "0x14ec0",
+  "check_ip_is_same_net": "0x12d70",
+  "load_l7setting_file": "0x5b9c",
+  "getIPType": "0x11b30",
+  "bcm_ether_ntoa": "0x14d00",
+  "send_wifi_msg_handle": "0x7980",
+  "get_uptime": "0x5fbc",
+  "getNetworkIPLen": "0x11c68",
+  "checkIpInLan": "0x6074",
+  "IsSameNET": "0x6d44",
+  "system_sleep": "0x98dc",
+  "send_msg_to_netctrl": "0x7888",
+  "wan_lan_same_deal": "0x1366c",
+  "bcm_bitcount": "0x15a2c",
+  "check_fw_valid": "0xd430",
+  "clearStatistic": "0x4fd0",
+  "bcm_brev_str": "0x154f0",
+  "add_route_table": "0x7204",
+  "get_stats_info": "0x5d3c",
+  "init_web_from_flash": "0xbd80",
+  "bm_get_id_list": "0x1106c",
+  "ipmask_to_numeric": "0x457c",
+  "check_fw": "0xd9b8",
+  "get_mtd_size": "0xecec",
+  "load_policy_config": "0x510c",
+  "tdSyslog": "0x3468",
+  "PostMsgToNetctrl": "0x4d78",
+  "get_r5flag_from_flash": "0xbb50",
+  "bcmdumpfields": "0x15678",
+  "getsbmac": "0x5054",
+  "netctrl_send_msg_to_time_check": "0x7688",
+  "bcmstrstr": "0x144d8",
+  "get_flash_type": "0xa2e8",
+  "bcmstricmp": "0x14958",
+  "write_mac_to_flash": "0xb8ac",
+  "hndcrc8": "0x14e28",
+  "_init": "0x2bdc",
+  "sys_reboot_by_gpio": "0x7c40",
+  "flash_read": "0xa074",
+  "get_network_addr": "0x45fc",
+  "initIpAddrInfo": "0x11df8",
+  "GetIniFileValue": "0x43bc",
+  "getIfNetmask": "0x4bb0",
+  "getLanIfName": "0x4894",
+  "check_mtd_size": "0xcf90",
+  "getWispWanConnType": "0x4770",
+  "system_usleep": "0x98b4",
+  "init_core_dump": "0x7a54",
+  "more_handle": "0x9e50",
+  "sys_pktc_disable": "0x9914",
+  "bcmstrnicmp": "0x14abc",
+  "printbig": "0x155b0",
+  "lan_wan_conflict_restart_dhttpd": "0x9d44",
+  "set_wl_guest_qos_list": "0x119ec",
+  "ckPolicyFile": "0x5880",
+  "get_proc_pid": "0x3df0",
+  "bcm_ether_atoe": "0x14c50",
+  "doSystemCmd": "0x40f0",
+  "bcm_parse_tlvs": "0x150e8",
+  "private_ipaddress_generator": "0x9a70",
+  "ifaddrs_ip_increase": "0x12e24",
+  "getDefaultMib": "0x7514",
+  "check_network_and_wait": "0x7450",
+  "upgradefw": "0xe758",
+  "check_ip_conflict": "0x132dc",
+  "ping_by_interface": "0x8320",
+  "erase_mtd": "0xa98c",
+  "check_network": "0x4d30",
+  "writeDebugFile": "0x33e0",
+  "prhex": "0x1527c",
+  "getWanConnType": "0x48b0",
+  "get_flash_size": "0xeb7c",
+  "saveWanIp": "0x3570",
+  "get_mtd_size_ccq": "0xee48",
+  "inner_msg_rcv": "0xf258",
+  "flash_to_file": "0xb338",
+  "bcm_ip_ntoa": "0x14da8",
+  "parse_id_string": "0x10ed0",
+  "erase_mtd_by_size": "0xabb8",
+  "mtd_open": "0x9eb0",
+  "file_to_flash": "0xae20",
+  "convert_code_format": "0x975c",
+  "write_mtd": "0xd69c",
+  "clearBroadcastCount": "0x4f28",
+  "getlinkinfo": "0x5dcc",
+  "getWanIfName": "0x4960",
+  "_fini": "0x164c0",
+  "send_signal": "0x3e98",
+  "doShell": "0x3f9c",
+  "log_cmd": "0x3ee8",
+  "checkWebFS": "0xbc3c",
+  "getEachIP": "0x11a18",
+  "check_fw_only": "0xdf6c",
+  "getifaddrs": "0x10084",
+  "do_file_cmd": "0x6dc8",
+  "getWispIfName": "0x46c4",
+  "bcm_strtoul": "0x141ec",
+  "bcmstrcat": "0x145ac",
+  "bcm_qdbm_to_mw": "0x15818",
+  "bcm_mkiovar": "0x15778",
+  "simple_ping": "0x82f0",
+  "read_l7info_from_file": "0x570c",
+  "freeifaddrs": "0x10eb0",
+  "bcmstrncat": "0x14634",
+  "bcm_mw_to_qdbm": "0x158dc",
+  "get_mac_from_flash": "0xba8c",
+  "getIfAddr": "0x41e0",
+  "bcm_crypto_algo_name": "0x15410",
+  "get_sys_mode": "0x6e88",
+  "getIfIp": "0x4aec",
+  "check_app": "0x3e5c",
+  "bcm_chipname": "0x1546c",
+  "changelanip": "0x60dc",
+  "wl_wpsPincheck": "0x6efc",
+  "bcmstrtok": "0x146dc",
+  "hndcrc32": "0x14f70",
+  "init_inner_msg": "0xef28",
+  "check_fw_crc": "0xcbb8",
+  "trimString": "0x4278",
+  "inner_msg_snd": "0xf478",
+  "cmpPolicyFile": "0x5948",
+  "ret_code_format": "0x9648",
+  "wan_lan_check": "0x14194",
+  "send_msg_to_time_check": "0x7790",
+  "check_proc_pid": "0x3a50",
+  "flush_dns_cache": "0x99e4",
+  "getIfNetMac": "0x4c74",
+  "bcm_parse_ordered_tlvs": "0x151a4",
+  "get_proc_pid_self": "0x3b10",
+  "split_fireware": "0xc410",
+  "bcm_atoi": "0x144a8"
+ },
+ "imports": [
+  "CommitCfm",
+  "GetValue",
+  "SetValue",
+  "UnSetValue",
+  "__assert",
+  "__cxa_finalize",
+  "__deregister_frame_info",
+  "__errno_location",
+  "__register_frame_info",
+  "accept",
+  "atoi",
+  "bcm_nvram_commit",
+  "bcm_nvram_set",
+  "bcm_strtoul",
+  "bind",
+  "bm_get_id_list",
+  "bzero",
+  "calloc",
+  "changelanip",
+  "checkIpInLan",
+  "checkWebFS",
+  "check_fw_crc",
+  "check_fw_type",
+  "check_fw_valid",
+  "check_ip_conflict",
+  "check_ip_is_same_net",
+  "check_mtd_size",
+  "check_network",
+  "close",
+  "closedir",
+  "cmpPolicyFile",
+  "compress",
+  "connect",
+  "crc32",
+  "ctime",
+  "doSystemCmd",
+  "erase_mtd",
+  "erase_mtd_by_size",
+  "fclose",
+  "fflush",
+  "fgets",
+  "file_to_flash",
+  "flash_to_file",
+  "fopen",
+  "fprintf",
+  "fputs",
+  "fread",
+  "free",
+  "fscanf",
+  "fseek",
+  "fstat",
+  "ftok",
+  "fwrite",
+  "getEachIP",
+  "getIPType",
+  "getIfIp",
+  "getLanIfName",
+  "getNetworkIPLen",
+  "get_eth_name",
+  "get_proc_pid",
+  "get_proc_pid_self",
+  "gethostbyname",
+  "getpid",
+  "getprotobyname",
+  "getrlimit",
+  "getuid",
+  "htonl",
+  "htons",
+  "ifaddrs_ip_increase",
+  "inet_addr",
+  "inet_ntoa",
+  "initIpAddrInfo",
+  "ioctl",
+  "kill",
+  "lan_wan_conflict_restart_dhttpd",
+  "link",
+  "listen",
+  "load_policy_config",
+  "lseek",
+  "malloc",
+  "memcmp",
+  "memcpy",
+  "memset",
+  "more_handle",
+  "msgget",
+  "msgsnd",
+  "mtd_open",
+  "ntohl",
+  "open",
+  "opendir",
+  "parse_id_string",
+  "pclose",
+  "perror",
+  "popen",
+  "printf",
+  "private_ipaddress_generator",
+  "putchar",
+  "puts",
+  "raise",
+  "rand",
+  "read",
+  "readdir",
+  "realloc",
+  "recvfrom",
+  "recvmsg",
+  "select",
+  "send_msg_to_netctrl",
+  "sendto",
+  "set_sys_reboot_by_gpio",
+  "set_wl_guest_qos_list",
+  "setrlimit",
+  "setsockopt",
+  "setuid",
+  "sleep",
+  "snprintf",
+  "socket",
+  "split_fireware",
+  "sprintf",
+  "srand",
+  "sscanf",
+  "stat",
+  "strcasecmp",
+  "strcat",
+  "strchr",
+  "strcmp",
+  "strcpy",
+  "strerror",
+  "strlen",
+  "strncasecmp",
+  "strncmp",
+  "strncpy",
+  "strrchr",
+  "strstr",
+  "strtok_r",
+  "strtoul",
+  "system",
+  "tdSyslog",
+  "time",
+  "trimString",
+  "uncompress",
+  "unlink",
+  "usleep",
+  "vfprintf",
+  "vsnprintf",
+  "wan_lan_same_deal",
+  "write",
+  "writeDebugFile",
+  "write_mtd"
+ ],
+ "functions": {
+  "0x32f0": {
+   "name": "sub_32f0",
+   "size": 240
+  },
+  "0x33e0": {
+   "name": "writeDebugFile",
+   "size": 136
+  },
+  "0x3468": {
+   "name": "tdSyslog",
+   "size": 264
+  },
+  "0x3570": {
+   "name": "saveWanIp",
+   "size": 1248
+  },
+  "0x3a50": {
+   "name": "check_proc_pid",
+   "size": 192
+  },
+  "0x3b10": {
+   "name": "get_proc_pid_self",
+   "size": 736
+  },
+  "0x3df0": {
+   "name": "get_proc_pid",
+   "size": 108
+  },
+  "0x3e5c": {
+   "name": "check_app",
+   "size": 60
+  },
+  "0x3e98": {
+   "name": "send_signal",
+   "size": 80
+  },
+  "0x3ee8": {
+   "name": "log_cmd",
+   "size": 180
+  },
+  "0x3f9c": {
+   "name": "doShell",
+   "size": 340
+  },
+  "0x40f0": {
+   "name": "doSystemCmd",
+   "size": 240
+  },
+  "0x41e0": {
+   "name": "getIfAddr",
+   "size": 152
+  },
+  "0x4278": {
+   "name": "trimString",
+   "size": 324
+  },
+  "0x43bc": {
+   "name": "GetIniFileValue",
+   "size": 448
+  },
+  "0x457c": {
+   "name": "ipmask_to_numeric",
+   "size": 128
+  },
+  "0x45fc": {
+   "name": "get_network_addr",
+   "size": 200
+  },
+  "0x46c4": {
+   "name": "getWispIfName",
+   "size": 172
+  },
+  "0x4770": {
+   "name": "getWispWanConnType",
+   "size": 292
+  },
+  "0x4894": {
+   "name": "getLanIfName",
+   "size": 28
+  },
+  "0x48b0": {
+   "name": "getWanConnType",
+   "size": 176
+  },
+  "0x4960": {
+   "name": "getWanIfName",
+   "size": 396
+  },
+  "0x4aec": {
+   "name": "getIfIp",
+   "size": 196
+  },
+  "0x4bb0": {
+   "name": "getIfNetmask",
+   "size": 196
+  },
+  "0x4c74": {
+   "name": "getIfNetMac",
+   "size": 188
+  },
+  "0x4d30": {
+   "name": "check_network",
+   "size": 72
+  },
+  "0x4d78": {
+   "name": "PostMsgToNetctrl",
+   "size": 60
+  },
+  "0x4db4": {
+   "name": "sub_4db4",
+   "size": 372
+  },
+  "0x4f28": {
+   "name": "clearBroadcastCount",
+   "size": 168
+  },
+  "0x4fd0": {
+   "name": "clearStatistic",
+   "size": 132
+  },
+  "0x5054": {
+   "name": "getsbmac",
+   "size": 184
+  },
+  "0x510c": {
+   "name": "load_policy_config",
+   "size": 1536
+  },
+  "0x570c": {
+   "name": "read_l7info_from_file",
+   "size": 372
+  },
+  "0x5880": {
+   "name": "ckPolicyFile",
+   "size": 200
+  },
+  "0x5948": {
+   "name": "cmpPolicyFile",
+   "size": 596
+  },
+  "0x5b9c": {
+   "name": "load_l7setting_file",
+   "size": 416
+  },
+  "0x5d3c": {
+   "name": "get_stats_info",
+   "size": 144
+  },
+  "0x5dcc": {
+   "name": "getlinkinfo",
+   "size": 496
+  },
+  "0x5fbc": {
+   "name": "get_uptime",
+   "size": 184
+  },
+  "0x6074": {
+   "name": "checkIpInLan",
+   "size": 104
+  },
+  "0x60dc": {
+   "name": "changelanip",
+   "size": 3176
+  },
+  "0x6d44": {
+   "name": "IsSameNET",
+   "size": 132
+  },
+  "0x6dc8": {
+   "name": "do_file_cmd",
+   "size": 192
+  },
+  "0x6e88": {
+   "name": "get_sys_mode",
+   "size": 116
+  },
+  "0x6efc": {
+   "name": "wl_wpsPincheck",
+   "size": 776
+  },
+  "0x7204": {
+   "name": "add_route_table",
+   "size": 588
+  },
+  "0x7450": {
+   "name": "check_network_and_wait",
+   "size": 196
+  },
+  "0x7514": {
+   "name": "getDefaultMib",
+   "size": 372
+  },
+  "0x7688": {
+   "name": "netctrl_send_msg_to_time_check",
+   "size": 264
+  },
+  "0x7790": {
+   "name": "send_msg_to_time_check",
+   "size": 248
+  },
+  "0x7888": {
+   "name": "send_msg_to_netctrl",
+   "size": 248
+  },
+  "0x7980": {
+   "name": "send_wifi_msg_handle",
+   "size": 212
+  },
+  "0x7a54": {
+   "name": "init_core_dump",
+   "size": 492
+  },
+  "0x7c40": {
+   "name": "sys_reboot_by_gpio",
+   "size": 32
+  },
+  "0x7c60": {
+   "name": "sub_7c60",
+   "size": 244
+  },
+  "0x7d54": {
+   "name": "sub_7d54",
+   "size": 180
+  },
+  "0x7e08": {
+   "name": "sub_7e08",
+   "size": 192
+  },
+  "0x7ec8": {
+   "name": "sub_7ec8",
+   "size": 1064
+  },
+  "0x82f0": {
+   "name": "simple_ping",
+   "size": 48
+  },
+  "0x8320": {
+   "name": "ping_by_interface",
+   "size": 56
+  },
+  "0x8358": {
+   "name": "sub_8358",
+   "size": 108
+  },
+  "0x83c4": {
+   "name": "sub_83c4",
+   "size": 204
+  },
+  "0x8490": {
+   "name": "sub_8490",
+   "size": 616
+  },
+  "0x86f8": {
+   "name": "sub_86f8",
+   "size": 388
+  },
+  "0x887c": {
+   "name": "sub_887c",
+   "size": 48
+  },
+  "0x88ac": {
+   "name": "sub_88ac",
+   "size": 288
+  },
+  "0x89cc": {
+   "name": "sub_89cc",
+   "size": 268
+  },
+  "0x8ad8": {
+   "name": "sub_8ad8",
+   "size": 108
+  },
+  "0x8b44": {
+   "name": "sub_8b44",
+   "size": 324
+  },
+  "0x8c88": {
+   "name": "sub_8c88",
+   "size": 180
+  },
+  "0x8d3c": {
+   "name": "sub_8d3c",
+   "size": 240
+  },
+  "0x8e2c": {
+   "name": "sub_8e2c",
+   "size": 156
+  },
+  "0x8ec8": {
+   "name": "sub_8ec8",
+   "size": 928
+  },
+  "0x9268": {
+   "name": "sub_9268",
+   "size": 708
+  },
+  "0x952c": {
+   "name": "sub_952c",
+   "size": 124
+  },
+  "0x95a8": {
+   "name": "sub_95a8",
+   "size": 160
+  },
+  "0x9648": {
+   "name": "ret_code_format",
+   "size": 276
+  },
+  "0x975c": {
+   "name": "convert_code_format",
+   "size": 220
+  },
+  "0x9838": {
+   "name": "sub_9838",
+   "size": 124
+  },
+  "0x98b4": {
+   "name": "system_usleep",
+   "size": 40
+  },
+  "0x98dc": {
+   "name": "system_sleep",
+   "size": 56
+  },
+  "0x9914": {
+   "name": "sys_pktc_disable",
+   "size": 208
+  },
+  "0x99e4": {
+   "name": "flush_dns_cache",
+   "size": 140
+  },
+  "0x9a70": {
+   "name": "private_ipaddress_generator",
+   "size": 724
+  },
+  "0x9d44": {
+   "name": "lan_wan_conflict_restart_dhttpd",
+   "size": 268
+  },
+  "0x9e50": {
+   "name": "more_handle",
+   "size": 96
+  },
+  "0x9eb0": {
+   "name": "mtd_open",
+   "size": 452
+  },
+  "0xa074": {
+   "name": "flash_read",
+   "size": 628
+  },
+  "0xa2e8": {
+   "name": "get_flash_type",
+   "size": 240
+  },
+  "0xa3d8": {
+   "name": "flash_write",
+   "size": 1460
+  },
+  "0xa98c": {
+   "name": "erase_mtd",
+   "size": 556
+  },
+  "0xabb8": {
+   "name": "erase_mtd_by_size",
+   "size": 616
+  },
+  "0xae20": {
+   "name": "file_to_flash",
+   "size": 1304
+  },
+  "0xb338": {
+   "name": "flash_to_file",
+   "size": 1396
+  },
+  "0xb8ac": {
+   "name": "write_mac_to_flash",
+   "size": 480
+  },
+  "0xba8c": {
+   "name": "get_mac_from_flash",
+   "size": 196
+  },
+  "0xbb50": {
+   "name": "get_r5flag_from_flash",
+   "size": 236
+  },
+  "0xbc3c": {
+   "name": "checkWebFS",
+   "size": 324
+  },
+  "0xbd80": {
+   "name": "init_web_from_flash",
+   "size": 704
+  },
+  "0xc040": {
+   "name": "init_webimage_from_flash",
+   "size": 316
+  },
+  "0xc17c": {
+   "name": "check_fw_type",
+   "size": 660
+  },
+  "0xc410": {
+   "name": "split_fireware",
+   "size": 1960
+  },
+  "0xcbb8": {
+   "name": "check_fw_crc",
+   "size": 984
+  },
+  "0xcf90": {
+   "name": "check_mtd_size",
+   "size": 1184
+  },
+  "0xd430": {
+   "name": "check_fw_valid",
+   "size": 620
+  },
+  "0xd69c": {
+   "name": "write_mtd",
+   "size": 796
+  },
+  "0xd9b8": {
+   "name": "check_fw",
+   "size": 1460
+  },
+  "0xdf6c": {
+   "name": "check_fw_only",
+   "size": 1504
+  },
+  "0xe54c": {
+   "name": "sub_e54c",
+   "size": 524
+  },
+  "0xe758": {
+   "name": "upgradefw",
+   "size": 1060
+  },
+  "0xeb7c": {
+   "name": "get_flash_size",
+   "size": 368
+  },
+  "0xecec": {
+   "name": "get_mtd_size",
+   "size": 348
+  },
+  "0xee48": {
+   "name": "get_mtd_size_ccq",
+   "size": 224
+  },
+  "0xef28": {
+   "name": "init_inner_msg",
+   "size": 816
+  },
+  "0xf258": {
+   "name": "inner_msg_rcv",
+   "size": 544
+  },
+  "0xf478": {
+   "name": "inner_msg_snd",
+   "size": 84
+  },
+  "0xf4cc": {
+   "name": "sub_f4cc",
+   "size": 172
+  },
+  "0xf578": {
+   "name": "sub_f578",
+   "size": 340
+  },
+  "0xf6cc": {
+   "name": "sub_f6cc",
+   "size": 368
+  },
+  "0xf83c": {
+   "name": "sub_f83c",
+   "size": 284
+  },
+  "0xf958": {
+   "name": "sub_f958",
+   "size": 228
+  },
+  "0xfa3c": {
+   "name": "sub_fa3c",
+   "size": 684
+  },
+  "0xfce8": {
+   "name": "sub_fce8",
+   "size": 444
+  },
+  "0xfea4": {
+   "name": "sub_fea4",
+   "size": 160
+  },
+  "0xff44": {
+   "name": "sub_ff44",
+   "size": 100
+  },
+  "0xffa8": {
+   "name": "sub_ffa8",
+   "size": 76
+  },
+  "0xfff4": {
+   "name": "sub_fff4",
+   "size": 144
+  },
+  "0x10084": {
+   "name": "getifaddrs",
+   "size": 3628
+  },
+  "0x10eb0": {
+   "name": "freeifaddrs",
+   "size": 32
+  },
+  "0x10ed0": {
+   "name": "parse_id_string",
+   "size": 412
+  },
+  "0x1106c": {
+   "name": "bm_get_id_list",
+   "size": 212
+  },
+  "0x11140": {
+   "name": "sub_11140",
+   "size": 208
+  },
+  "0x11210": {
+   "name": "sub_11210",
+   "size": 936
+  },
+  "0x115b8": {
+   "name": "sub_115b8",
+   "size": 1076
+  },
+  "0x119ec": {
+   "name": "set_wl_guest_qos_list",
+   "size": 44
+  },
+  "0x11a18": {
+   "name": "getEachIP",
+   "size": 280
+  },
+  "0x11b30": {
+   "name": "getIPType",
+   "size": 312
+  },
+  "0x11c68": {
+   "name": "getNetworkIPLen",
+   "size": 400
+  },
+  "0x11df8": {
+   "name": "initIpAddrInfo",
+   "size": 3960
+  },
+  "0x12d70": {
+   "name": "check_ip_is_same_net",
+   "size": 180
+  },
+  "0x12e24": {
+   "name": "ifaddrs_ip_increase",
+   "size": 948
+  },
+  "0x131d8": {
+   "name": "sub_131d8",
+   "size": 260
+  },
+  "0x132dc": {
+   "name": "check_ip_conflict",
+   "size": 912
+  },
+  "0x1366c": {
+   "name": "wan_lan_same_deal",
+   "size": 2856
+  },
+  "0x14194": {
+   "name": "wan_lan_check",
+   "size": 88
+  },
+  "0x141ec": {
+   "name": "bcm_strtoul",
+   "size": 700
+  },
+  "0x144a8": {
+   "name": "bcm_atoi",
+   "size": 48
+  },
+  "0x144d8": {
+   "name": "bcmstrstr",
+   "size": 212
+  },
+  "0x145ac": {
+   "name": "bcmstrcat",
+   "size": 136
+  },
+  "0x14634": {
+   "name": "bcmstrncat",
+   "size": 168
+  },
+  "0x146dc": {
+   "name": "bcmstrtok",
+   "size": 636
+  },
+  "0x14958": {
+   "name": "bcmstricmp",
+   "size": 356
+  },
+  "0x14abc": {
+   "name": "bcmstrnicmp",
+   "size": 404
+  },
+  "0x14c50": {
+   "name": "bcm_ether_atoe",
+   "size": 176
+  },
+  "0x14d00": {
+   "name": "bcm_ether_ntoa",
+   "size": 168
+  },
+  "0x14da8": {
+   "name": "bcm_ip_ntoa",
+   "size": 128
+  },
+  "0x14e28": {
+   "name": "hndcrc8",
+   "size": 152
+  },
+  "0x14ec0": {
+   "name": "hndcrc16",
+   "size": 176
+  },
+  "0x14f70": {
+   "name": "hndcrc32",
+   "size": 160
+  },
+  "0x15010": {
+   "name": "bcm_next_tlv",
+   "size": 216
+  },
+  "0x150e8": {
+   "name": "bcm_parse_tlvs",
+   "size": 188
+  },
+  "0x151a4": {
+   "name": "bcm_parse_ordered_tlvs",
+   "size": 216
+  },
+  "0x1527c": {
+   "name": "prhex",
+   "size": 404
+  },
+  "0x15410": {
+   "name": "bcm_crypto_algo_name",
+   "size": 92
+  },
+  "0x1546c": {
+   "name": "bcm_chipname",
+   "size": 132
+  },
+  "0x154f0": {
+   "name": "bcm_brev_str",
+   "size": 192
+  },
+  "0x155b0": {
+   "name": "printbig",
+   "size": 200
+  },
+  "0x15678": {
+   "name": "bcmdumpfields",
+   "size": 256
+  },
+  "0x15778": {
+   "name": "bcm_mkiovar",
+   "size": 160
+  },
+  "0x15818": {
+   "name": "bcm_qdbm_to_mw",
+   "size": 196
+  },
+  "0x158dc": {
+   "name": "bcm_mw_to_qdbm",
+   "size": 336
+  },
+  "0x15a2c": {
+   "name": "bcm_bitcount",
+   "size": 168
+  },
+  "0x15ad4": {
+   "name": "sub_15ad4",
+   "size": 168
+  },
+  "0x15b7c": {
+   "name": "sub_15b7c",
+   "size": 32
+  },
+  "0x15b9c": {
+   "name": "sub_15b9c",
+   "size": 136
+  },
+  "0x15c24": {
+   "name": "sub_15c24",
+   "size": 60
+  },
+  "0x15c60": {
+   "name": "sub_15c60",
+   "size": 1124
+  },
+  "0x160c4": {
+   "name": "sub_160c4",
+   "size": 1020
+  }
+ },
+ "edges": [
+  [
+   "0x32f0",
+   "import:__cxa_finalize"
+  ],
+  [
+   "0x32f0",
+   "import:__deregister_frame_info"
+  ],
+  [
+   "0x33e0",
+   "import:fopen"
+  ],
+  [
+   "0x33e0",
+   "import:printf"
+  ],
+  [
+   "0x33e0",
+   "import:fputs"
+  ],
+  [
+   "0x33e0",
+   "import:fclose"
+  ],
+  [
+   "0x3468",
+   "import:memset"
+  ],
+  [
+   "0x3468",
+   "import:ftok"
+  ],
+  [
+   "0x3468",
+   "import:msgget"
+  ],
+  [
+   "0x3468",
+   "import:printf"
+  ],
+  [
+   "0x3468",
+   "import:vsnprintf"
+  ],
+  [
+   "0x3468",
+   "local:0x33e0"
+  ],
+  [
+   "0x3468",
+   "import:msgsnd"
+  ],
+  [
+   "0x3570",
+   "import:fopen"
+  ],
+  [
+   "0x3570",
+   "import:memset"
+  ],
+  [
+   "0x3570",
+   "import:sprintf"
+  ],
+  [
+   "0x3570",
+   "import:GetValue"
+  ],
+  [
+   "0x3570",
+   "import:atoi"
+  ],
+  [
+   "0x3570",
+   "import:memset"
+  ],
+  [
+   "0x3570",
+   "import:sprintf"
+  ],
+  [
+   "0x3570",
+   "import:GetValue"
+  ],
+  [
+   "0x3570",
+   "import:memset"
+  ],
+  [
+   "0x3570",
+   "import:sprintf"
+  ],
+  [
+   "0x3570",
+   "import:GetValue"
+  ],
+  [
+   "0x3570",
+   "import:memset"
+  ],
+  [
+   "0x3570",
+   "import:sprintf"
+  ],
+  [
+   "0x3570",
+   "import:GetValue"
+  ],
+  [
+   "0x3570",
+   "import:memset"
+  ],
+  [
+   "0x3570",
+   "import:sprintf"
+  ],
+  [
+   "0x3570",
+   "import:GetValue"
+  ],
+  [
+   "0x3570",
+   "import:memset"
+  ],
+  [
+   "0x3570",
+   "import:sprintf"
+  ],
+  [
+   "0x3570",
+   "import:GetValue"
+  ],
+  [
+   "0x3570",
+   "import:memset"
+  ],
+  [
+   "0x3570",
+   "import:sprintf"
+  ],
+  [
+   "0x3570",
+   "import:GetValue"
+  ],
+  [
+   "0x3570",
+   "import:GetValue"
+  ],
+  [
+   "0x3570",
+   "import:GetValue"
+  ],
+  [
+   "0x3570",
+   "import:GetValue"
+  ],
+  [
+   "0x3570",
+   "import:GetValue"
+  ],
+  [
+   "0x3570",
+   "import:GetValue"
+  ],
+  [
+   "0x3570",
+   "import:GetValue"
+  ],
+  [
+   "0x3570",
+   "import:strcmp"
+  ],
+  [
+   "0x3570",
+   "import:fprintf"
+  ],
+  [
+   "0x3570",
+   "import:fprintf"
+  ],
+  [
+   "0x3570",
+   "import:fclose"
+  ],
+  [
+   "0x3a50",
+   "import:memset"
+  ],
+  [
+   "0x3a50",
+   "import:sprintf"
+  ],
+  [
+   "0x3a50",
+   "import:opendir"
+  ],
+  [
+   "0x3a50",
+   "import:closedir"
+  ],
+  [
+   "0x3b10",
+   "import:opendir"
+  ],
+  [
+   "0x3b10",
+   "import:readdir"
+  ],
+  [
+   "0x3b10",
+   "import:closedir"
+  ],
+  [
+   "0x3b10",
+   "import:memset"
+  ],
+  [
+   "0x3b10",
+   "import:atoi"
+  ],
+  [
+   "0x3b10",
+   "import:sprintf"
+  ],
+  [
+   "0x3b10",
+   "import:stat"
+  ],
+  [
+   "0x3b10",
+   "import:sprintf"
+  ],
+  [
+   "0x3b10",
+   "import:fopen"
+  ],
+  [
+   "0x3b10",
+   "import:fgets"
+  ],
+  [
+   "0x3b10",
+   "import:fclose"
+  ],
+  [
+   "0x3b10",
+   "import:strrchr"
+  ],
+  [
+   "0x3b10",
+   "import:memset"
+  ],
+  [
+   "0x3b10",
+   "import:sscanf"
+  ],
+  [
+   "0x3b10",
+   "import:strcasecmp"
+  ],
+  [
+   "0x3b10",
+   "import:closedir"
+  ],
+  [
+   "0x3df0",
+   "local:0x3b10"
+  ],
+  [
+   "0x3df0",
+   "import:usleep"
+  ],
+  [
+   "0x3e5c",
+   "local:0x3df0"
+  ],
+  [
+   "0x3e98",
+   "local:0x3df0"
+  ],
+  [
+   "0x3e98",
+   "import:kill"
+  ],
+  [
+   "0x3ee8",
+   "import:fopen"
+  ],
+  [
+   "0x3ee8",
+   "import:time"
+  ],
+  [
+   "0x3ee8",
+   "import:ctime"
+  ],
+  [
+   "0x3ee8",
+   "import:fprintf"
+  ],
+  [
+   "0x3ee8",
+   "import:fclose"
+  ],
+  [
+   "0x3f9c",
+   "import:popen"
+  ],
+  [
+   "0x3f9c",
+   "import:perror"
+  ],
+  [
+   "0x3f9c",
+   "import:memset"
+  ],
+  [
+   "0x3f9c",
+   "import:fgets"
+  ],
+  [
+   "0x3f9c",
+   "import:strlen"
+  ],
+  [
+   "0x3f9c",
+   "import:memcpy"
+  ],
+  [
+   "0x3f9c",
+   "import:pclose"
+  ],
+  [
+   "0x40f0",
+   "import:memset"
+  ],
+  [
+   "0x40f0",
+   "import:memset"
+  ],
+  [
+   "0x40f0",
+   "import:vsnprintf"
+  ],
+  [
+   "0x40f0",
+   "import:stat"
+  ],
+  [
+   "0x40f0",
+   "import:puts"
+  ],
+  [
+   "0x40f0",
+   "import:system"
+  ],
+  [
+   "0x41e0",
+   "import:socket"
+  ],
+  [
+   "0x41e0",
+   "import:strncpy"
+  ],
+  [
+   "0x41e0",
+   "import:ioctl"
+  ],
+  [
+   "0x41e0",
+   "import:close"
+  ],
+  [
+   "0x41e0",
+   "import:close"
+  ],
+  [
+   "0x4278",
+   "import:strlen"
+  ],
+  [
+   "0x43bc",
+   "import:memset"
+  ],
+  [
+   "0x43bc",
+   "import:fopen"
+  ],
+  [
+   "0x43bc",
+   "import:usleep"
+  ],
+  [
+   "0x43bc",
+   "import:fopen"
+  ],
+  [
+   "0x43bc",
+   "local:0x4278"
+  ],
+  [
+   "0x43bc",
+   "import:strlen"
+  ],
+  [
+   "0x43bc",
+   "import:strncmp"
+  ],
+  [
+   "0x43bc",
+   "import:strlen"
+  ],
+  [
+   "0x43bc",
+   "import:strlen"
+  ],
+  [
+   "0x43bc",
+   "import:strlen"
+  ],
+  [
+   "0x43bc",
+   "import:strncpy"
+  ],
+  [
+   "0x43bc",
+   "import:strlen"
+  ],
+  [
+   "0x43bc",
+   "import:strlen"
+  ],
+  [
+   "0x43bc",
+   "import:fclose"
+  ],
+  [
+   "0x43bc",
+   "import:fgets"
+  ],
+  [
+   "0x43bc",
+   "import:fclose"
+  ],
+  [
+   "0x457c",
+   "import:inet_addr"
+  ],
+  [
+   "0x45fc",
+   "import:inet_addr"
+  ],
+  [
+   "0x45fc",
+   "import:inet_addr"
+  ],
+  [
+   "0x45fc",
+   "import:sprintf"
+  ],
+  [
+   "0x45fc",
+   "import:strcpy"
+  ],
+  [
+   "0x46c4",
+   "import:memset"
+  ],
+  [
+   "0x46c4",
+   "import:memset"
+  ],
+  [
+   "0x46c4",
+   "import:memcpy"
+  ],
+  [
+   "0x46c4",
+   "import:GetValue"
+  ],
+  [
+   "0x46c4",
+   "import:strcpy"
+  ],
+  [
+   "0x4770",
+   "import:memset"
+  ],
+  [
+   "0x4770",
+   "import:memset"
+  ],
+  [
+   "0x4770",
+   "import:memcpy"
+  ],
+  [
+   "0x4770",
+   "import:GetValue"
+  ],
+  [
+   "0x4770",
+   "import:strcmp"
+  ],
+  [
+   "0x4770",
+   "import:strcmp"
+  ],
+  [
+   "0x4770",
+   "import:strcmp"
+  ],
+  [
+   "0x4894",
+   "import:get_eth_name"
+  ],
+  [
+   "0x48b0",
+   "import:memset"
+  ],
+  [
+   "0x48b0",
+   "import:memset"
+  ],
+  [
+   "0x48b0",
+   "import:sprintf"
+  ],
+  [
+   "0x48b0",
+   "import:GetValue"
+  ],
+  [
+   "0x48b0",
+   "import:atoi"
+  ],
+  [
+   "0x4960",
+   "import:get_eth_name"
+  ],
+  [
+   "0x4960",
+   "import:get_eth_name"
+  ],
+  [
+   "0x4960",
+   "import:get_eth_name"
+  ],
+  [
+   "0x4960",
+   "import:get_eth_name"
+  ],
+  [
+   "0x4aec",
+   "import:socket"
+  ],
+  [
+   "0x4aec",
+   "import:strncpy"
+  ],
+  [
+   "0x4aec",
+   "import:ioctl"
+  ],
+  [
+   "0x4aec",
+   "import:close"
+  ],
+  [
+   "0x4aec",
+   "import:inet_ntoa"
+  ],
+  [
+   "0x4aec",
+   "import:strcpy"
+  ],
+  [
+   "0x4aec",
+   "import:close"
+  ],
+  [
+   "0x4bb0",
+   "import:socket"
+  ],
+  [
+   "0x4bb0",
+   "import:strncpy"
+  ],
+  [
+   "0x4bb0",
+   "import:ioctl"
+  ],
+  [
+   "0x4bb0",
+   "import:close"
+  ],
+  [
+   "0x4bb0",
+   "import:inet_ntoa"
+  ],
+  [
+   "0x4bb0",
+   "import:strcpy"
+  ],
+  [
+   "0x4bb0",
+   "import:close"
+  ],
+  [
+   "0x4c74",
+   "import:socket"
+  ],
+  [
+   "0x4c74",
+   "import:strncpy"
+  ],
+  [
+   "0x4c74",
+   "import:ioctl"
+  ],
+  [
+   "0x4c74",
+   "import:close"
+  ],
+  [
+   "0x4c74",
+   "import:memcpy"
+  ],
+  [
+   "0x4c74",
+   "import:close"
+  ],
+  [
+   "0x4d30",
+   "local:0x4894"
+  ],
+  [
+   "0x4d30",
+   "local:0x4aec"
+  ],
+  [
+   "0x4d78",
+   "local:0x40f0"
+  ],
+  [
+   "0x4f28",
+   "import:open"
+  ],
+  [
+   "0x4f28",
+   "import:puts"
+  ],
+  [
+   "0x4f28",
+   "import:ioctl"
+  ],
+  [
+   "0x4f28",
+   "import:close"
+  ],
+  [
+   "0x4fd0",
+   "import:open"
+  ],
+  [
+   "0x4fd0",
+   "import:puts"
+  ],
+  [
+   "0x4fd0",
+   "import:ioctl"
+  ],
+  [
+   "0x4fd0",
+   "import:close"
+  ],
+  [
+   "0x5054",
+   "import:open"
+  ],
+  [
+   "0x5054",
+   "import:puts"
+  ],
+  [
+   "0x5054",
+   "local:0x4db4"
+  ],
+  [
+   "0x5054",
+   "import:ioctl"
+  ],
+  [
+   "0x5054",
+   "import:close"
+  ],
+  [
+   "0x510c",
+   "import:__assert"
+  ],
+  [
+   "0x510c",
+   "import:malloc"
+  ],
+  [
+   "0x510c",
+   "import:puts"
+  ],
+  [
+   "0x510c",
+   "import:fopen"
+  ],
+  [
+   "0x510c",
+   "import:printf"
+  ],
+  [
+   "0x510c",
+   "import:fopen"
+  ],
+  [
+   "0x510c",
+   "import:printf"
+  ],
+  [
+   "0x510c",
+   "import:fgets"
+  ],
+  [
+   "0x510c",
+   "import:strncmp"
+  ],
+  [
+   "0x510c",
+   "import:strncmp"
+  ],
+  [
+   "0x510c",
+   "import:strncmp"
+  ],
+  [
+   "0x510c",
+   "import:strlen"
+  ],
+  [
+   "0x510c",
+   "import:fprintf"
+  ],
+  [
+   "0x510c",
+   "import:printf"
+  ],
+  [
+   "0x510c",
+   "import:strlen"
+  ],
+  [
+   "0x510c",
+   "import:strstr"
+  ],
+  [
+   "0x510c",
+   "import:fflush"
+  ],
+  [
+   "0x510c",
+   "import:fclose"
+  ],
+  [
+   "0x510c",
+   "import:strncmp"
+  ],
+  [
+   "0x510c",
+   "import:strncmp"
+  ],
+  [
+   "0x510c",
+   "import:strncmp"
+  ],
+  [
+   "0x510c",
+   "import:strncmp"
+  ],
+  [
+   "0x510c",
+   "import:fopen"
+  ],
+  [
+   "0x510c",
+   "import:printf"
+  ],
+  [
+   "0x510c",
+   "import:fprintf"
+  ],
+  [
+   "0x510c",
+   "import:fgets"
+  ],
+  [
+   "0x510c",
+   "import:fclose"
+  ],
+  [
+   "0x510c",
+   "import:fclose"
+  ],
+  [
+   "0x510c",
+   "import:free"
+  ],
+  [
+   "0x570c",
+   "import:fopen"
+  ],
+  [
+   "0x570c",
+   "import:puts"
+  ],
+  [
+   "0x570c",
+   "import:fscanf"
+  ],
+  [
+   "0x570c",
+   "import:fscanf"
+  ],
+  [
+   "0x570c",
+   "import:fscanf"
+  ],
+  [
+   "0x570c",
+   "import:printf"
+  ],
+  [
+   "0x570c",
+   "import:fclose"
+  ],
+  [
+   "0x570c",
+   "import:fclose"
+  ],
+  [
+   "0x5880",
+   "import:fopen"
+  ],
+  [
+   "0x5880",
+   "import:printf"
+  ],
+  [
+   "0x5880",
+   "import:fgets"
+  ],
+  [
+   "0x5880",
+   "import:fclose"
+  ],
+  [
+   "0x5880",
+   "import:strncmp"
+  ],
+  [
+   "0x5948",
+   "import:fopen"
+  ],
+  [
+   "0x5948",
+   "import:fopen"
+  ],
+  [
+   "0x5948",
+   "import:fclose"
+  ],
+  [
+   "0x5948",
+   "import:fgets"
+  ],
+  [
+   "0x5948",
+   "import:strncmp"
+  ],
+  [
+   "0x5948",
+   "import:fclose"
+  ],
+  [
+   "0x5948",
+   "import:fclose"
+  ],
+  [
+   "0x5948",
+   "import:fgets"
+  ],
+  [
+   "0x5948",
+   "import:fgets"
+  ],
+  [
+   "0x5948",
+   "import:fgets"
+  ],
+  [
+   "0x5948",
+   "import:fclose"
+  ],
+  [
+   "0x5948",
+   "import:fclose"
+  ],
+  [
+   "0x5948",
+   "import:sscanf"
+  ],
+  [
+   "0x5948",
+   "import:sscanf"
+  ],
+  [
+   "0x5b9c",
+   "local:0xb338"
+  ],
+  [
+   "0x5b9c",
+   "local:0x5948"
+  ],
+  [
+   "0x5b9c",
+   "local:0xae20"
+  ],
+  [
+   "0x5b9c",
+   "import:unlink"
+  ],
+  [
+   "0x5b9c",
+   "import:link"
+  ],
+  [
+   "0x5b9c",
+   "import:unlink"
+  ],
+  [
+   "0x5b9c",
+   "import:link"
+  ],
+  [
+   "0x5b9c",
+   "import:puts"
+  ],
+  [
+   "0x5b9c",
+   "local:0xae20"
+  ],
+  [
+   "0x5b9c",
+   "import:puts"
+  ],
+  [
+   "0x5b9c",
+   "import:unlink"
+  ],
+  [
+   "0x5b9c",
+   "import:link"
+  ],
+  [
+   "0x5b9c",
+   "local:0x510c"
+  ],
+  [
+   "0x5b9c",
+   "import:unlink"
+  ],
+  [
+   "0x5d3c",
+   "import:open"
+  ],
+  [
+   "0x5d3c",
+   "import:puts"
+  ],
+  [
+   "0x5d3c",
+   "import:ioctl"
+  ],
+  [
+   "0x5d3c",
+   "import:close"
+  ],
+  [
+   "0x5dcc",
+   "import:memset"
+  ],
+  [
+   "0x5dcc",
+   "import:fopen"
+  ],
+  [
+   "0x5dcc",
+   "import:puts"
+  ],
+  [
+   "0x5dcc",
+   "import:fread"
+  ],
+  [
+   "0x5dcc",
+   "import:puts"
+  ],
+  [
+   "0x5dcc",
+   "import:fclose"
+  ],
+  [
+   "0x5dcc",
+   "import:fclose"
+  ],
+  [
+   "0x5dcc",
+   "import:memcpy"
+  ],
+  [
+   "0x5dcc",
+   "import:memcpy"
+  ],
+  [
+   "0x5fbc",
+   "import:memset"
+  ],
+  [
+   "0x5fbc",
+   "import:open"
+  ],
+  [
+   "0x5fbc",
+   "import:read"
+  ],
+  [
+   "0x5fbc",
+   "import:close"
+  ],
+  [
+   "0x5fbc",
+   "import:atoi"
+  ],
+  [
+   "0x5fbc",
+   "import:close"
+  ],
+  [
+   "0x6074",
+   "import:inet_addr"
+  ],
+  [
+   "0x6074",
+   "import:inet_addr"
+  ],
+  [
+   "0x6074",
+   "import:inet_addr"
+  ],
+  [
+   "0x60dc",
+   "import:memset"
+  ],
+  [
+   "0x60dc",
+   "import:memset"
+  ],
+  [
+   "0x60dc",
+   "import:memset"
+  ],
+  [
+   "0x60dc",
+   "import:memset"
+  ],
+  [
+   "0x60dc",
+   "import:memset"
+  ],
+  [
+   "0x60dc",
+   "import:memset"
+  ],
+  [
+   "0x60dc",
+   "import:memset"
+  ],
+  [
+   "0x60dc",
+   "import:memset"
+  ],
+  [
+   "0x60dc",
+   "import:memset"
+  ],
+  [
+   "0x60dc",
+   "import:memset"
+  ],
+  [
+   "0x60dc",
+   "import:memset"
+  ],
+  [
+   "0x60dc",
+   "import:memset"
+  ],
+  [
+   "0x60dc",
+   "import:GetValue"
+  ],
+  [
+   "0x60dc",
+   "import:atoi"
+  ],
+  [
+   "0x60dc",
+   "import:inet_addr"
+  ],
+  [
+   "0x60dc",
+   "import:inet_addr"
+  ],
+  [
+   "0x60dc",
+   "import:inet_addr"
+  ],
+  [
+   "0x60dc",
+   "import:inet_addr"
+  ],
+  [
+   "0x60dc",
+   "import:GetValue"
+  ],
+  [
+   "0x60dc",
+   "import:inet_addr"
+  ],
+  [
+   "0x60dc",
+   "import:GetValue"
+  ],
+  [
+   "0x60dc",
+   "import:inet_addr"
+  ],
+  [
+   "0x60dc",
+   "import:strcmp"
+  ],
+  [
+   "0x60dc",
+   "import:puts"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:htonl"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:htonl"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:htonl"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:htonl"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:htonl"
+  ],
+  [
+   "0x60dc",
+   "import:inet_ntoa"
+  ],
+  [
+   "0x60dc",
+   "import:strcpy"
+  ],
+  [
+   "0x60dc",
+   "import:SetValue"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:htonl"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:htonl"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:htonl"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:htonl"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:htonl"
+  ],
+  [
+   "0x60dc",
+   "import:inet_ntoa"
+  ],
+  [
+   "0x60dc",
+   "import:strcpy"
+  ],
+  [
+   "0x60dc",
+   "import:SetValue"
+  ],
+  [
+   "0x60dc",
+   "import:SetValue"
+  ],
+  [
+   "0x60dc",
+   "import:strcmp"
+  ],
+  [
+   "0x60dc",
+   "import:puts"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:htonl"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:htonl"
+  ],
+  [
+   "0x60dc",
+   "import:inet_ntoa"
+  ],
+  [
+   "0x60dc",
+   "import:strcpy"
+  ],
+  [
+   "0x60dc",
+   "import:SetValue"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:htonl"
+  ],
+  [
+   "0x60dc",
+   "import:ntohl"
+  ],
+  [
+   "0x60dc",
+   "import:htonl"
+  ],
+  [
+   "0x60dc",
+   "import:inet_ntoa"
+  ],
+  [
+   "0x60dc",
+   "import:strcpy"
+  ],
+  [
+   "0x60dc",
+   "import:SetValue"
+  ],
+  [
+   "0x60dc",
+   "import:SetValue"
+  ],
+  [
+   "0x60dc",
+   "import:strcmp"
+  ],
+  [
+   "0x60dc",
+   "import:strcmp"
+  ],
+  [
+   "0x60dc",
+   "import:GetValue"
+  ],
+  [
+   "0x60dc",
+   "import:atoi"
+  ],
+  [
+   "0x60dc",
+   "import:sprintf"
+  ],
+  [
+   "0x60dc",
+   "import:GetValue"
+  ],
+  [
+   "0x60dc",
+   "import:sscanf"
+  ],
+  [
+   "0x60dc",
+   "import:inet_addr"
+  ],
+  [
+   "0x60dc",
+   "import:inet_ntoa"
+  ],
+  [
+   "0x60dc",
+   "import:strcpy"
+  ],
+  [
+   "0x60dc",
+   "import:sprintf"
+  ],
+  [
+   "0x60dc",
+   "import:SetValue"
+  ],
+  [
+   "0x60dc",
+   "import:strcmp"
+  ],
+  [
+   "0x60dc",
+   "import:strcmp"
+  ],
+  [
+   "0x60dc",
+   "import:sprintf"
+  ],
+  [
+   "0x60dc",
+   "import:GetValue"
+  ],
+  [
+   "0x60dc",
+   "import:inet_addr"
+  ],
+  [
+   "0x60dc",
+   "import:inet_ntoa"
+  ],
+  [
+   "0x60dc",
+   "import:strcpy"
+  ],
+  [
+   "0x60dc",
+   "import:SetValue"
+  ],
+  [
+   "0x60dc",
+   "local:0x6074"
+  ],
+  [
+   "0x60dc",
+   "import:sprintf"
+  ],
+  [
+   "0x60dc",
+   "import:SetValue"
+  ],
+  [
+   "0x60dc",
+   "import:strcmp"
+  ],
+  [
+   "0x60dc",
+   "import:strcmp"
+  ],
+  [
+   "0x60dc",
+   "import:GetValue"
+  ],
+  [
+   "0x60dc",
+   "import:atoi"
+  ],
+  [
+   "0x60dc",
+   "import:sprintf"
+  ],
+  [
+   "0x60dc",
+   "import:GetValue"
+  ],
+  [
+   "0x60dc",
+   "import:sscanf"
+  ],
+  [
+   "0x60dc",
+   "import:strstr"
+  ],
+  [
+   "0x60dc",
+   "import:strlen"
+  ],
+  [
+   "0x60dc",
+   "import:inet_addr"
+  ],
+  [
+   "0x60dc",
+   "import:inet_ntoa"
+  ],
+  [
+   "0x60dc",
+   "import:strcpy"
+  ],
+  [
+   "0x60dc",
+   "import:sprintf"
+  ],
+  [
+   "0x60dc",
+   "import:SetValue"
+  ],
+  [
+   "0x6d44",
+   "import:inet_addr"
+  ],
+  [
+   "0x6d44",
+   "import:inet_addr"
+  ],
+  [
+   "0x6d44",
+   "import:inet_addr"
+  ],
+  [
+   "0x6d44",
+   "import:inet_addr"
+  ],
+  [
+   "0x6dc8",
+   "import:fopen"
+  ],
+  [
+   "0x6dc8",
+   "import:fopen"
+  ],
+  [
+   "0x6dc8",
+   "import:vfprintf"
+  ],
+  [
+   "0x6dc8",
+   "import:fclose"
+  ],
+  [
+   "0x6e88",
+   "import:GetValue"
+  ],
+  [
+   "0x6e88",
+   "import:atoi"
+  ],
+  [
+   "0x6efc",
+   "import:strtoul"
+  ],
+  [
+   "0x6efc",
+   "import:strlen"
+  ],
+  [
+   "0x7204",
+   "import:memset"
+  ],
+  [
+   "0x7204",
+   "import:fopen"
+  ],
+  [
+   "0x7204",
+   "import:sscanf"
+  ],
+  [
+   "0x7204",
+   "import:strcmp"
+  ],
+  [
+   "0x7204",
+   "import:strcmp"
+  ],
+  [
+   "0x7204",
+   "import:fgets"
+  ],
+  [
+   "0x7204",
+   "local:0x40f0"
+  ],
+  [
+   "0x7204",
+   "import:fclose"
+  ],
+  [
+   "0x7450",
+   "local:0x4d30"
+  ],
+  [
+   "0x7450",
+   "import:sleep"
+  ],
+  [
+   "0x7450",
+   "import:printf"
+  ],
+  [
+   "0x7450",
+   "import:sleep"
+  ],
+  [
+   "0x7514",
+   "import:memset"
+  ],
+  [
+   "0x7514",
+   "import:memset"
+  ],
+  [
+   "0x7514",
+   "import:fopen"
+  ],
+  [
+   "0x7514",
+   "import:strlen"
+  ],
+  [
+   "0x7514",
+   "import:memcmp"
+  ],
+  [
+   "0x7514",
+   "import:strlen"
+  ],
+  [
+   "0x7514",
+   "import:strlen"
+  ],
+  [
+   "0x7514",
+   "import:strncpy"
+  ],
+  [
+   "0x7514",
+   "import:fclose"
+  ],
+  [
+   "0x7514",
+   "import:fgets"
+  ],
+  [
+   "0x7514",
+   "import:fclose"
+  ],
+  [
+   "0x7688",
+   "import:memset"
+  ],
+  [
+   "0x7688",
+   "import:sprintf"
+  ],
+  [
+   "0x7688",
+   "import:strlen"
+  ],
+  [
+   "0x7688",
+   "import:puts"
+  ],
+  [
+   "0x7688",
+   "import:sprintf"
+  ],
+  [
+   "0x7688",
+   "import:printf"
+  ],
+  [
+   "0x7688",
+   "local:0x40f0"
+  ],
+  [
+   "0x7790",
+   "import:memset"
+  ],
+  [
+   "0x7790",
+   "import:sprintf"
+  ],
+  [
+   "0x7790",
+   "import:strlen"
+  ],
+  [
+   "0x7790",
+   "import:puts"
+  ],
+  [
+   "0x7790",
+   "import:sprintf"
+  ],
+  [
+   "0x7790",
+   "import:printf"
+  ],
+  [
+   "0x7790",
+   "local:0x40f0"
+  ],
+  [
+   "0x7888",
+   "import:memset"
+  ],
+  [
+   "0x7888",
+   "import:sprintf"
+  ],
+  [
+   "0x7888",
+   "import:strlen"
+  ],
+  [
+   "0x7888",
+   "import:puts"
+  ],
+  [
+   "0x7888",
+   "import:sprintf"
+  ],
+  [
+   "0x7888",
+   "import:printf"
+  ],
+  [
+   "0x7888",
+   "local:0x40f0"
+  ],
+  [
+   "0x7980",
+   "import:memset"
+  ],
+  [
+   "0x7980",
+   "import:sprintf"
+  ],
+  [
+   "0x7980",
+   "import:sprintf"
+  ],
+  [
+   "0x7980",
+   "local:0x7888"
+  ],
+  [
+   "0x7a54",
+   "import:memset"
+  ],
+  [
+   "0x7a54",
+   "import:memset"
+  ],
+  [
+   "0x7a54",
+   "import:getrlimit"
+  ],
+  [
+   "0x7a54",
+   "import:printf"
+  ],
+  [
+   "0x7a54",
+   "import:memset"
+  ],
+  [
+   "0x7a54",
+   "import:setrlimit"
+  ],
+  [
+   "0x7a54",
+   "import:printf"
+  ],
+  [
+   "0x7a54",
+   "import:sprintf"
+  ],
+  [
+   "0x7a54",
+   "local:0x40f0"
+  ],
+  [
+   "0x7a54",
+   "import:perror"
+  ],
+  [
+   "0x7a54",
+   "import:memset"
+  ],
+  [
+   "0x7a54",
+   "import:getrlimit"
+  ],
+  [
+   "0x7a54",
+   "import:printf"
+  ],
+  [
+   "0x7c40",
+   "import:sleep"
+  ],
+  [
+   "0x7c40",
+   "import:set_sys_reboot_by_gpio"
+  ],
+  [
+   "0x7d54",
+   "import:strcpy"
+  ],
+  [
+   "0x7d54",
+   "import:setsockopt"
+  ],
+  [
+   "0x7d54",
+   "import:perror"
+  ],
+  [
+   "0x7d54",
+   "import:printf"
+  ],
+  [
+   "0x7e08",
+   "import:getprotobyname"
+  ],
+  [
+   "0x7e08",
+   "import:socket"
+  ],
+  [
+   "0x7e08",
+   "import:perror"
+  ],
+  [
+   "0x7e08",
+   "local:0x7d54"
+  ],
+  [
+   "0x7e08",
+   "import:getuid"
+  ],
+  [
+   "0x7e08",
+   "import:setuid"
+  ],
+  [
+   "0x7ec8",
+   "import:getpid"
+  ],
+  [
+   "0x7ec8",
+   "local:0x7e08"
+  ],
+  [
+   "0x7ec8",
+   "import:perror"
+  ],
+  [
+   "0x7ec8",
+   "import:memset"
+  ],
+  [
+   "0x7ec8",
+   "import:close"
+  ],
+  [
+   "0x7ec8",
+   "import:gethostbyname"
+  ],
+  [
+   "0x7ec8",
+   "import:perror"
+  ],
+  [
+   "0x7ec8",
+   "import:close"
+  ],
+  [
+   "0x7ec8",
+   "import:memcpy"
+  ],
+  [
+   "0x7ec8",
+   "import:memset"
+  ],
+  [
+   "0x7ec8",
+   "import:htons"
+  ],
+  [
+   "0x7ec8",
+   "local:0x7c60"
+  ],
+  [
+   "0x7ec8",
+   "import:sendto"
+  ],
+  [
+   "0x7ec8",
+   "import:perror"
+  ],
+  [
+   "0x7ec8",
+   "import:puts"
+  ],
+  [
+   "0x7ec8",
+   "import:close"
+  ],
+  [
+   "0x7ec8",
+   "import:select"
+  ],
+  [
+   "0x7ec8",
+   "import:recvfrom"
+  ],
+  [
+   "0x7ec8",
+   "import:close"
+  ],
+  [
+   "0x7ec8",
+   "import:printf"
+  ],
+  [
+   "0x7ec8",
+   "import:printf"
+  ],
+  [
+   "0x7ec8",
+   "import:close"
+  ],
+  [
+   "0x7ec8",
+   "import:printf"
+  ],
+  [
+   "0x7ec8",
+   "import:close"
+  ],
+  [
+   "0x7ec8",
+   "import:printf"
+  ],
+  [
+   "0x7ec8",
+   "import:close"
+  ],
+  [
+   "0x82f0",
+   "local:0x7ec8"
+  ],
+  [
+   "0x8320",
+   "local:0x7ec8"
+  ],
+  [
+   "0x8490",
+   "local:0x8490"
+  ],
+  [
+   "0x8490",
+   "local:0x8490"
+  ],
+  [
+   "0x86f8",
+   "local:0x8490"
+  ],
+  [
+   "0x887c",
+   "import:puts"
+  ],
+  [
+   "0x887c",
+   "local:0x86f8"
+  ],
+  [
+   "0x8ad8",
+   "local:0x83c4"
+  ],
+  [
+   "0x8ad8",
+   "local:0x887c"
+  ],
+  [
+   "0x8ad8",
+   "local:0x88ac"
+  ],
+  [
+   "0x8c88",
+   "import:memcpy"
+  ],
+  [
+   "0x8e2c",
+   "local:0x8b44"
+  ],
+  [
+   "0x8ec8",
+   "local:0x8358"
+  ],
+  [
+   "0x8ec8",
+   "import:memcpy"
+  ],
+  [
+   "0x8ec8",
+   "import:memcpy"
+  ],
+  [
+   "0x8ec8",
+   "import:memcpy"
+  ],
+  [
+   "0x8ec8",
+   "import:memcpy"
+  ],
+  [
+   "0x8ec8",
+   "local:0x89cc"
+  ],
+  [
+   "0x8ec8",
+   "import:memcpy"
+  ],
+  [
+   "0x9268",
+   "local:0x8b44"
+  ],
+  [
+   "0x9268",
+   "import:memcpy"
+  ],
+  [
+   "0x9268",
+   "import:memcpy"
+  ],
+  [
+   "0x9268",
+   "local:0x8ad8"
+  ],
+  [
+   "0x9268",
+   "import:memcpy"
+  ],
+  [
+   "0x9268",
+   "import:memcpy"
+  ],
+  [
+   "0x952c",
+   "local:0x8e2c"
+  ],
+  [
+   "0x95a8",
+   "local:0x8d3c"
+  ],
+  [
+   "0x9648",
+   "import:memset"
+  ],
+  [
+   "0x9648",
+   "import:strlen"
+  ],
+  [
+   "0x9648",
+   "local:0x8c88"
+  ],
+  [
+   "0x9648",
+   "local:0x952c"
+  ],
+  [
+   "0x9648",
+   "local:0x95a8"
+  ],
+  [
+   "0x975c",
+   "import:strcmp"
+  ],
+  [
+   "0x975c",
+   "import:strlen"
+  ],
+  [
+   "0x975c",
+   "local:0x8ec8"
+  ],
+  [
+   "0x975c",
+   "import:strcmp"
+  ],
+  [
+   "0x975c",
+   "import:strlen"
+  ],
+  [
+   "0x975c",
+   "local:0x9268"
+  ],
+  [
+   "0x9838",
+   "import:select"
+  ],
+  [
+   "0x98b4",
+   "local:0x9838"
+  ],
+  [
+   "0x98dc",
+   "local:0x9838"
+  ],
+  [
+   "0x9914",
+   "import:sprintf"
+  ],
+  [
+   "0x9914",
+   "import:bcm_nvram_set"
+  ],
+  [
+   "0x9914",
+   "import:bcm_nvram_commit"
+  ],
+  [
+   "0x99e4",
+   "import:printf"
+  ],
+  [
+   "0x99e4",
+   "local:0x40f0"
+  ],
+  [
+   "0x99e4",
+   "import:printf"
+  ],
+  [
+   "0x99e4",
+   "local:0x40f0"
+  ],
+  [
+   "0x9a70",
+   "import:time"
+  ],
+  [
+   "0x9a70",
+   "import:srand"
+  ],
+  [
+   "0x9a70",
+   "import:rand"
+  ],
+  [
+   "0x9a70",
+   "local:0x15b7c"
+  ],
+  [
+   "0x9a70",
+   "import:rand"
+  ],
+  [
+   "0x9a70",
+   "local:0x15b7c"
+  ],
+  [
+   "0x9a70",
+   "local:0x15b7c"
+  ],
+  [
+   "0x9a70",
+   "import:htonl"
+  ],
+  [
+   "0x9a70",
+   "import:inet_ntoa"
+  ],
+  [
+   "0x9a70",
+   "import:strcpy"
+  ],
+  [
+   "0x9d44",
+   "local:0x40f0"
+  ],
+  [
+   "0x9d44",
+   "import:GetValue"
+  ],
+  [
+   "0x9d44",
+   "local:0x40f0"
+  ],
+  [
+   "0x9d44",
+   "local:0x40f0"
+  ],
+  [
+   "0x9d44",
+   "local:0x40f0"
+  ],
+  [
+   "0x9d44",
+   "local:0x40f0"
+  ],
+  [
+   "0x9e50",
+   "import:memcmp"
+  ],
+  [
+   "0x9e50",
+   "import:lseek"
+  ],
+  [
+   "0x9eb0",
+   "import:memset"
+  ],
+  [
+   "0x9eb0",
+   "import:fopen"
+  ],
+  [
+   "0x9eb0",
+   "import:memset"
+  ],
+  [
+   "0x9eb0",
+   "import:sscanf"
+  ],
+  [
+   "0x9eb0",
+   "import:sscanf"
+  ],
+  [
+   "0x9eb0",
+   "import:strcmp"
+  ],
+  [
+   "0x9eb0",
+   "import:snprintf"
+  ],
+  [
+   "0x9eb0",
+   "import:open"
+  ],
+  [
+   "0x9eb0",
+   "import:snprintf"
+  ],
+  [
+   "0x9eb0",
+   "import:open"
+  ],
+  [
+   "0x9eb0",
+   "import:fclose"
+  ],
+  [
+   "0x9eb0",
+   "import:fgets"
+  ],
+  [
+   "0x9eb0",
+   "import:fclose"
+  ],
+  [
+   "0xa074",
+   "local:0x9eb0"
+  ],
+  [
+   "0xa074",
+   "import:fwrite"
+  ],
+  [
+   "0xa074",
+   "import:ioctl"
+  ],
+  [
+   "0xa074",
+   "import:fwrite"
+  ],
+  [
+   "0xa074",
+   "import:close"
+  ],
+  [
+   "0xa074",
+   "import:fprintf"
+  ],
+  [
+   "0xa074",
+   "import:close"
+  ],
+  [
+   "0xa074",
+   "import:close"
+  ],
+  [
+   "0xa074",
+   "local:0x9eb0"
+  ],
+  [
+   "0xa074",
+   "import:fwrite"
+  ],
+  [
+   "0xa074",
+   "import:lseek"
+  ],
+  [
+   "0xa074",
+   "import:printf"
+  ],
+  [
+   "0xa074",
+   "import:close"
+  ],
+  [
+   "0xa074",
+   "import:read"
+  ],
+  [
+   "0xa074",
+   "import:printf"
+  ],
+  [
+   "0xa074",
+   "import:fwrite"
+  ],
+  [
+   "0xa074",
+   "import:close"
+  ],
+  [
+   "0xa074",
+   "import:close"
+  ],
+  [
+   "0xa2e8",
+   "local:0x9eb0"
+  ],
+  [
+   "0xa2e8",
+   "import:fwrite"
+  ],
+  [
+   "0xa2e8",
+   "import:ioctl"
+  ],
+  [
+   "0xa2e8",
+   "import:fwrite"
+  ],
+  [
+   "0xa2e8",
+   "import:close"
+  ],
+  [
+   "0xa2e8",
+   "import:close"
+  ],
+  [
+   "0xa3d8",
+   "local:0x9eb0"
+  ],
+  [
+   "0xa3d8",
+   "import:fwrite"
+  ],
+  [
+   "0xa3d8",
+   "import:ioctl"
+  ],
+  [
+   "0xa3d8",
+   "import:fwrite"
+  ],
+  [
+   "0xa3d8",
+   "import:close"
+  ],
+  [
+   "0xa3d8",
+   "import:fprintf"
+  ],
+  [
+   "0xa3d8",
+   "import:close"
+  ],
+  [
+   "0xa3d8",
+   "local:0xa98c"
+  ],
+  [
+   "0xa3d8",
+   "import:close"
+  ],
+  [
+   "0xa3d8",
+   "import:malloc"
+  ],
+  [
+   "0xa3d8",
+   "import:fwrite"
+  ],
+  [
+   "0xa3d8",
+   "import:close"
+  ],
+  [
+   "0xa3d8",
+   "import:lseek"
+  ],
+  [
+   "0xa3d8",
+   "import:printf"
+  ],
+  [
+   "0xa3d8",
+   "import:close"
+  ],
+  [
+   "0xa3d8",
+   "import:free"
+  ],
+  [
+   "0xa3d8",
+   "import:read"
+  ],
+  [
+   "0xa3d8",
+   "import:fwrite"
+  ],
+  [
+   "0xa3d8",
+   "import:close"
+  ],
+  [
+   "0xa3d8",
+   "import:free"
+  ],
+  [
+   "0xa3d8",
+   "import:memcpy"
+  ],
+  [
+   "0xa3d8",
+   "import:ioctl"
+  ],
+  [
+   "0xa3d8",
+   "import:fwrite"
+  ],
+  [
+   "0xa3d8",
+   "import:close"
+  ],
+  [
+   "0xa3d8",
+   "import:free"
+  ],
+  [
+   "0xa3d8",
+   "import:lseek"
+  ],
+  [
+   "0xa3d8",
+   "import:printf"
+  ],
+  [
+   "0xa3d8",
+   "import:close"
+  ],
+  [
+   "0xa3d8",
+   "import:free"
+  ],
+  [
+   "0xa3d8",
+   "import:write"
+  ],
+  [
+   "0xa3d8",
+   "import:fwrite"
+  ],
+  [
+   "0xa3d8",
+   "import:close"
+  ],
+  [
+   "0xa3d8",
+   "import:free"
+  ],
+  [
+   "0xa3d8",
+   "import:free"
+  ],
+  [
+   "0xa3d8",
+   "import:ioctl"
+  ],
+  [
+   "0xa3d8",
+   "import:fwrite"
+  ],
+  [
+   "0xa3d8",
+   "import:close"
+  ],
+  [
+   "0xa3d8",
+   "import:write"
+  ],
+  [
+   "0xa3d8",
+   "import:fwrite"
+  ],
+  [
+   "0xa3d8",
+   "import:close"
+  ],
+  [
+   "0xa3d8",
+   "import:close"
+  ],
+  [
+   "0xa98c",
+   "local:0x9eb0"
+  ],
+  [
+   "0xa98c",
+   "import:printf"
+  ],
+  [
+   "0xa98c",
+   "import:ioctl"
+  ],
+  [
+   "0xa98c",
+   "import:puts"
+  ],
+  [
+   "0xa98c",
+   "import:close"
+  ],
+  [
+   "0xa98c",
+   "import:ioctl"
+  ],
+  [
+   "0xa98c",
+   "import:__errno_location"
+  ],
+  [
+   "0xa98c",
+   "import:strerror"
+  ],
+  [
+   "0xa98c",
+   "import:fprintf"
+  ],
+  [
+   "0xa98c",
+   "import:fflush"
+  ],
+  [
+   "0xa98c",
+   "import:close"
+  ],
+  [
+   "0xa98c",
+   "local:0x15b9c"
+  ],
+  [
+   "0xa98c",
+   "import:printf"
+  ],
+  [
+   "0xa98c",
+   "import:fflush"
+  ],
+  [
+   "0xa98c",
+   "import:putchar"
+  ],
+  [
+   "0xa98c",
+   "import:close"
+  ],
+  [
+   "0xabb8",
+   "local:0x9eb0"
+  ],
+  [
+   "0xabb8",
+   "import:printf"
+  ],
+  [
+   "0xabb8",
+   "import:ioctl"
+  ],
+  [
+   "0xabb8",
+   "import:puts"
+  ],
+  [
+   "0xabb8",
+   "import:close"
+  ],
+  [
+   "0xabb8",
+   "local:0x15ad4"
+  ],
+  [
+   "0xabb8",
+   "import:ioctl"
+  ],
+  [
+   "0xabb8",
+   "import:__errno_location"
+  ],
+  [
+   "0xabb8",
+   "import:strerror"
+  ],
+  [
+   "0xabb8",
+   "import:fprintf"
+  ],
+  [
+   "0xabb8",
+   "import:fflush"
+  ],
+  [
+   "0xabb8",
+   "import:close"
+  ],
+  [
+   "0xabb8",
+   "local:0x15b9c"
+  ],
+  [
+   "0xabb8",
+   "import:printf"
+  ],
+  [
+   "0xabb8",
+   "import:fflush"
+  ],
+  [
+   "0xabb8",
+   "import:putchar"
+  ],
+  [
+   "0xabb8",
+   "import:close"
+  ],
+  [
+   "0xae20",
+   "import:open"
+  ],
+  [
+   "0xae20",
+   "import:printf"
+  ],
+  [
+   "0xae20",
+   "local:0x9eb0"
+  ],
+  [
+   "0xae20",
+   "import:printf"
+  ],
+  [
+   "0xae20",
+   "import:ioctl"
+  ],
+  [
+   "0xae20",
+   "import:puts"
+  ],
+  [
+   "0xae20",
+   "import:puts"
+  ],
+  [
+   "0xae20",
+   "import:printf"
+  ],
+  [
+   "0xae20",
+   "import:malloc"
+  ],
+  [
+   "0xae20",
+   "import:puts"
+  ],
+  [
+   "0xae20",
+   "import:malloc"
+  ],
+  [
+   "0xae20",
+   "import:puts"
+  ],
+  [
+   "0xae20",
+   "import:memset"
+  ],
+  [
+   "0xae20",
+   "import:memset"
+  ],
+  [
+   "0xae20",
+   "import:read"
+  ],
+  [
+   "0xae20",
+   "import:puts"
+  ],
+  [
+   "0xae20",
+   "import:read"
+  ],
+  [
+   "0xae20",
+   "import:printf"
+  ],
+  [
+   "0xae20",
+   "import:compress"
+  ],
+  [
+   "0xae20",
+   "import:printf"
+  ],
+  [
+   "0xae20",
+   "import:printf"
+  ],
+  [
+   "0xae20",
+   "import:fprintf"
+  ],
+  [
+   "0xae20",
+   "import:crc32"
+  ],
+  [
+   "0xae20",
+   "import:htonl"
+  ],
+  [
+   "0xae20",
+   "import:htonl"
+  ],
+  [
+   "0xae20",
+   "import:htonl"
+  ],
+  [
+   "0xae20",
+   "import:printf"
+  ],
+  [
+   "0xae20",
+   "import:printf"
+  ],
+  [
+   "0xae20",
+   "local:0xa98c"
+  ],
+  [
+   "0xae20",
+   "import:puts"
+  ],
+  [
+   "0xae20",
+   "import:lseek"
+  ],
+  [
+   "0xae20",
+   "import:write"
+  ],
+  [
+   "0xae20",
+   "import:puts"
+  ],
+  [
+   "0xae20",
+   "import:printf"
+  ],
+  [
+   "0xae20",
+   "import:close"
+  ],
+  [
+   "0xae20",
+   "import:close"
+  ],
+  [
+   "0xae20",
+   "import:free"
+  ],
+  [
+   "0xae20",
+   "import:free"
+  ],
+  [
+   "0xb338",
+   "import:open"
+  ],
+  [
+   "0xb338",
+   "import:printf"
+  ],
+  [
+   "0xb338",
+   "local:0x9eb0"
+  ],
+  [
+   "0xb338",
+   "import:printf"
+  ],
+  [
+   "0xb338",
+   "import:ioctl"
+  ],
+  [
+   "0xb338",
+   "import:puts"
+  ],
+  [
+   "0xb338",
+   "import:puts"
+  ],
+  [
+   "0xb338",
+   "import:printf"
+  ],
+  [
+   "0xb338",
+   "import:malloc"
+  ],
+  [
+   "0xb338",
+   "import:printf"
+  ],
+  [
+   "0xb338",
+   "import:malloc"
+  ],
+  [
+   "0xb338",
+   "import:printf"
+  ],
+  [
+   "0xb338",
+   "import:memset"
+  ],
+  [
+   "0xb338",
+   "import:memset"
+  ],
+  [
+   "0xb338",
+   "import:lseek"
+  ],
+  [
+   "0xb338",
+   "import:lseek"
+  ],
+  [
+   "0xb338",
+   "import:read"
+  ],
+  [
+   "0xb338",
+   "import:ntohl"
+  ],
+  [
+   "0xb338",
+   "import:memcmp"
+  ],
+  [
+   "0xb338",
+   "import:printf"
+  ],
+  [
+   "0xb338",
+   "import:ntohl"
+  ],
+  [
+   "0xb338",
+   "import:ntohl"
+  ],
+  [
+   "0xb338",
+   "import:printf"
+  ],
+  [
+   "0xb338",
+   "import:crc32"
+  ],
+  [
+   "0xb338",
+   "import:ntohl"
+  ],
+  [
+   "0xb338",
+   "import:ntohl"
+  ],
+  [
+   "0xb338",
+   "import:printf"
+  ],
+  [
+   "0xb338",
+   "import:ntohl"
+  ],
+  [
+   "0xb338",
+   "import:uncompress"
+  ],
+  [
+   "0xb338",
+   "import:printf"
+  ],
+  [
+   "0xb338",
+   "import:fprintf"
+  ],
+  [
+   "0xb338",
+   "import:ntohl"
+  ],
+  [
+   "0xb338",
+   "import:write"
+  ],
+  [
+   "0xb338",
+   "import:ntohl"
+  ],
+  [
+   "0xb338",
+   "import:puts"
+  ],
+  [
+   "0xb338",
+   "import:close"
+  ],
+  [
+   "0xb338",
+   "import:close"
+  ],
+  [
+   "0xb338",
+   "import:free"
+  ],
+  [
+   "0xb338",
+   "import:free"
+  ],
+  [
+   "0xb8ac",
+   "import:memset"
+  ],
+  [
+   "0xb8ac",
+   "local:0x9eb0"
+  ],
+  [
+   "0xb8ac",
+   "import:printf"
+  ],
+  [
+   "0xb8ac",
+   "import:read"
+  ],
+  [
+   "0xb8ac",
+   "import:puts"
+  ],
+  [
+   "0xb8ac",
+   "local:0xa98c"
+  ],
+  [
+   "0xb8ac",
+   "import:puts"
+  ],
+  [
+   "0xb8ac",
+   "import:memcpy"
+  ],
+  [
+   "0xb8ac",
+   "import:lseek"
+  ],
+  [
+   "0xb8ac",
+   "import:write"
+  ],
+  [
+   "0xb8ac",
+   "import:puts"
+  ],
+  [
+   "0xb8ac",
+   "import:close"
+  ],
+  [
+   "0xba8c",
+   "local:0x9eb0"
+  ],
+  [
+   "0xba8c",
+   "import:printf"
+  ],
+  [
+   "0xba8c",
+   "import:lseek"
+  ],
+  [
+   "0xba8c",
+   "import:read"
+  ],
+  [
+   "0xba8c",
+   "import:puts"
+  ],
+  [
+   "0xba8c",
+   "import:close"
+  ],
+  [
+   "0xba8c",
+   "import:close"
+  ],
+  [
+   "0xbb50",
+   "local:0x9eb0"
+  ],
+  [
+   "0xbb50",
+   "import:fwrite"
+  ],
+  [
+   "0xbb50",
+   "import:lseek"
+  ],
+  [
+   "0xbb50",
+   "import:read"
+  ],
+  [
+   "0xbb50",
+   "import:close"
+  ],
+  [
+   "0xbc3c",
+   "import:open"
+  ],
+  [
+   "0xbc3c",
+   "import:malloc"
+  ],
+  [
+   "0xbc3c",
+   "import:close"
+  ],
+  [
+   "0xbc3c",
+   "import:memset"
+  ],
+  [
+   "0xbc3c",
+   "import:read"
+  ],
+  [
+   "0xbc3c",
+   "import:crc32"
+  ],
+  [
+   "0xbc3c",
+   "import:close"
+  ],
+  [
+   "0xbc3c",
+   "import:free"
+  ],
+  [
+   "0xbc3c",
+   "import:close"
+  ],
+  [
+   "0xbc3c",
+   "import:free"
+  ],
+  [
+   "0xbd80",
+   "import:memset"
+  ],
+  [
+   "0xbd80",
+   "local:0x9eb0"
+  ],
+  [
+   "0xbd80",
+   "import:open"
+  ],
+  [
+   "0xbd80",
+   "import:read"
+  ],
+  [
+   "0xbd80",
+   "import:ntohl"
+  ],
+  [
+   "0xbd80",
+   "import:write"
+  ],
+  [
+   "0xbd80",
+   "import:read"
+  ],
+  [
+   "0xbd80",
+   "local:0xbc3c"
+  ],
+  [
+   "0xbd80",
+   "import:puts"
+  ],
+  [
+   "0xbd80",
+   "local:0x40f0"
+  ],
+  [
+   "0xbd80",
+   "import:unlink"
+  ],
+  [
+   "0xbd80",
+   "import:unlink"
+  ],
+  [
+   "0xbd80",
+   "import:close"
+  ],
+  [
+   "0xbd80",
+   "import:close"
+  ],
+  [
+   "0xbd80",
+   "import:close"
+  ],
+  [
+   "0xbd80",
+   "import:close"
+  ],
+  [
+   "0xc040",
+   "import:puts"
+  ],
+  [
+   "0xc040",
+   "import:memset"
+  ],
+  [
+   "0xc040",
+   "local:0xb338"
+  ],
+  [
+   "0xc040",
+   "import:printf"
+  ],
+  [
+   "0xc040",
+   "local:0x40f0"
+  ],
+  [
+   "0xc040",
+   "local:0x40f0"
+  ],
+  [
+   "0xc040",
+   "import:sprintf"
+  ],
+  [
+   "0xc040",
+   "local:0x40f0"
+  ],
+  [
+   "0xc17c",
+   "import:memset"
+  ],
+  [
+   "0xc17c",
+   "import:open"
+  ],
+  [
+   "0xc17c",
+   "import:printf"
+  ],
+  [
+   "0xc17c",
+   "import:fstat"
+  ],
+  [
+   "0xc17c",
+   "import:puts"
+  ],
+  [
+   "0xc17c",
+   "import:read"
+  ],
+  [
+   "0xc17c",
+   "import:printf"
+  ],
+  [
+   "0xc17c",
+   "import:ntohl"
+  ],
+  [
+   "0xc17c",
+   "import:ntohl"
+  ],
+  [
+   "0xc17c",
+   "import:ntohl"
+  ],
+  [
+   "0xc17c",
+   "import:ntohl"
+  ],
+  [
+   "0xc17c",
+   "import:ntohl"
+  ],
+  [
+   "0xc17c",
+   "import:close"
+  ],
+  [
+   "0xc17c",
+   "import:close"
+  ],
+  [
+   "0xc410",
+   "import:memset"
+  ],
+  [
+   "0xc410",
+   "import:open"
+  ],
+  [
+   "0xc410",
+   "import:printf"
+  ],
+  [
+   "0xc410",
+   "import:stat"
+  ],
+  [
+   "0xc410",
+   "import:open"
+  ],
+  [
+   "0xc410",
+   "import:printf"
+  ],
+  [
+   "0xc410",
+   "import:open"
+  ],
+  [
+   "0xc410",
+   "import:printf"
+  ],
+  [
+   "0xc410",
+   "import:read"
+  ],
+  [
+   "0xc410",
+   "import:write"
+  ],
+  [
+   "0xc410",
+   "import:ntohl"
+  ],
+  [
+   "0xc410",
+   "import:ntohl"
+  ],
+  [
+   "0xc410",
+   "import:write"
+  ],
+  [
+   "0xc410",
+   "import:read"
+  ],
+  [
+   "0xc410",
+   "import:close"
+  ],
+  [
+   "0xc410",
+   "import:read"
+  ],
+  [
+   "0xc410",
+   "import:read"
+  ],
+  [
+   "0xc410",
+   "import:write"
+  ],
+  [
+   "0xc410",
+   "import:ntohl"
+  ],
+  [
+   "0xc410",
+   "import:write"
+  ],
+  [
+   "0xc410",
+   "import:read"
+  ],
+  [
+   "0xc410",
+   "import:ntohl"
+  ],
+  [
+   "0xc410",
+   "import:ntohl"
+  ],
+  [
+   "0xc410",
+   "import:lseek"
+  ],
+  [
+   "0xc410",
+   "import:read"
+  ],
+  [
+   "0xc410",
+   "import:open"
+  ],
+  [
+   "0xc410",
+   "import:printf"
+  ],
+  [
+   "0xc410",
+   "import:ntohl"
+  ],
+  [
+   "0xc410",
+   "import:malloc"
+  ],
+  [
+   "0xc410",
+   "import:printf"
+  ],
+  [
+   "0xc410",
+   "import:read"
+  ],
+  [
+   "0xc410",
+   "import:crc32"
+  ],
+  [
+   "0xc410",
+   "import:ntohl"
+  ],
+  [
+   "0xc410",
+   "import:write"
+  ],
+  [
+   "0xc410",
+   "import:free"
+  ],
+  [
+   "0xc410",
+   "import:close"
+  ],
+  [
+   "0xc410",
+   "local:0xcf90"
+  ],
+  [
+   "0xc410",
+   "import:close"
+  ],
+  [
+   "0xc410",
+   "import:close"
+  ],
+  [
+   "0xc410",
+   "import:close"
+  ],
+  [
+   "0xc410",
+   "import:close"
+  ],
+  [
+   "0xc410",
+   "import:free"
+  ],
+  [
+   "0xcbb8",
+   "import:memset"
+  ],
+  [
+   "0xcbb8",
+   "import:memset"
+  ],
+  [
+   "0xcbb8",
+   "import:open"
+  ],
+  [
+   "0xcbb8",
+   "import:printf"
+  ],
+  [
+   "0xcbb8",
+   "import:read"
+  ],
+  [
+   "0xcbb8",
+   "import:ntohl"
+  ],
+  [
+   "0xcbb8",
+   "import:read"
+  ],
+  [
+   "0xcbb8",
+   "import:crc32"
+  ],
+  [
+   "0xcbb8",
+   "import:ntohl"
+  ],
+  [
+   "0xcbb8",
+   "import:read"
+  ],
+  [
+   "0xcbb8",
+   "import:ntohl"
+  ],
+  [
+   "0xcbb8",
+   "import:read"
+  ],
+  [
+   "0xcbb8",
+   "import:crc32"
+  ],
+  [
+   "0xcbb8",
+   "import:ntohl"
+  ],
+  [
+   "0xcbb8",
+   "import:printf"
+  ],
+  [
+   "0xcbb8",
+   "import:close"
+  ],
+  [
+   "0xcbb8",
+   "import:close"
+  ],
+  [
+   "0xcf90",
+   "import:stat"
+  ],
+  [
+   "0xcf90",
+   "import:printf"
+  ],
+  [
+   "0xcf90",
+   "local:0x9eb0"
+  ],
+  [
+   "0xcf90",
+   "import:printf"
+  ],
+  [
+   "0xcf90",
+   "import:ioctl"
+  ],
+  [
+   "0xcf90",
+   "import:puts"
+  ],
+  [
+   "0xcf90",
+   "local:0x9eb0"
+  ],
+  [
+   "0xcf90",
+   "import:printf"
+  ],
+  [
+   "0xcf90",
+   "import:ioctl"
+  ],
+  [
+   "0xcf90",
+   "import:printf"
+  ],
+  [
+   "0xcf90",
+   "local:0x9eb0"
+  ],
+  [
+   "0xcf90",
+   "import:printf"
+  ],
+  [
+   "0xcf90",
+   "import:ioctl"
+  ],
+  [
+   "0xcf90",
+   "import:printf"
+  ],
+  [
+   "0xcf90",
+   "local:0x9eb0"
+  ],
+  [
+   "0xcf90",
+   "import:printf"
+  ],
+  [
+   "0xcf90",
+   "import:ioctl"
+  ],
+  [
+   "0xcf90",
+   "import:printf"
+  ],
+  [
+   "0xcf90",
+   "import:printf"
+  ],
+  [
+   "0xcf90",
+   "import:printf"
+  ],
+  [
+   "0xcf90",
+   "import:printf"
+  ],
+  [
+   "0xcf90",
+   "import:printf"
+  ],
+  [
+   "0xcf90",
+   "import:printf"
+  ],
+  [
+   "0xcf90",
+   "import:close"
+  ],
+  [
+   "0xcf90",
+   "import:close"
+  ],
+  [
+   "0xcf90",
+   "import:close"
+  ],
+  [
+   "0xd430",
+   "import:memset"
+  ],
+  [
+   "0xd430",
+   "import:open"
+  ],
+  [
+   "0xd430",
+   "import:printf"
+  ],
+  [
+   "0xd430",
+   "local:0x9eb0"
+  ],
+  [
+   "0xd430",
+   "import:printf"
+  ],
+  [
+   "0xd430",
+   "import:read"
+  ],
+  [
+   "0xd430",
+   "import:ntohl"
+  ],
+  [
+   "0xd430",
+   "local:0x9eb0"
+  ],
+  [
+   "0xd430",
+   "import:printf"
+  ],
+  [
+   "0xd430",
+   "import:read"
+  ],
+  [
+   "0xd430",
+   "import:ntohl"
+  ],
+  [
+   "0xd430",
+   "import:close"
+  ],
+  [
+   "0xd430",
+   "import:close"
+  ],
+  [
+   "0xd430",
+   "import:close"
+  ],
+  [
+   "0xd430",
+   "import:close"
+  ],
+  [
+   "0xd69c",
+   "import:memset"
+  ],
+  [
+   "0xd69c",
+   "import:stat"
+  ],
+  [
+   "0xd69c",
+   "import:printf"
+  ],
+  [
+   "0xd69c",
+   "import:open"
+  ],
+  [
+   "0xd69c",
+   "import:printf"
+  ],
+  [
+   "0xd69c",
+   "local:0x9eb0"
+  ],
+  [
+   "0xd69c",
+   "import:printf"
+  ],
+  [
+   "0xd69c",
+   "import:strcmp"
+  ],
+  [
+   "0xd69c",
+   "local:0xa98c"
+  ],
+  [
+   "0xd69c",
+   "local:0xabb8"
+  ],
+  [
+   "0xd69c",
+   "import:puts"
+  ],
+  [
+   "0xd69c",
+   "local:0x9e50"
+  ],
+  [
+   "0xd69c",
+   "import:read"
+  ],
+  [
+   "0xd69c",
+   "import:write"
+  ],
+  [
+   "0xd69c",
+   "import:puts"
+  ],
+  [
+   "0xd69c",
+   "import:printf"
+  ],
+  [
+   "0xd69c",
+   "import:close"
+  ],
+  [
+   "0xd69c",
+   "import:close"
+  ],
+  [
+   "0xd69c",
+   "import:close"
+  ],
+  [
+   "0xd69c",
+   "import:close"
+  ],
+  [
+   "0xd9b8",
+   "local:0xc17c"
+  ],
+  [
+   "0xd9b8",
+   "local:0xc410"
+  ],
+  [
+   "0xd9b8",
+   "import:unlink"
+  ],
+  [
+   "0xd9b8",
+   "local:0xd430"
+  ],
+  [
+   "0xd9b8",
+   "local:0xd430"
+  ],
+  [
+   "0xd9b8",
+   "local:0xcbb8"
+  ],
+  [
+   "0xd9b8",
+   "local:0xcbb8"
+  ],
+  [
+   "0xd9b8",
+   "local:0xcf90"
+  ],
+  [
+   "0xd9b8",
+   "local:0xcf90"
+  ],
+  [
+   "0xd9b8",
+   "local:0xd430"
+  ],
+  [
+   "0xd9b8",
+   "local:0xcbb8"
+  ],
+  [
+   "0xd9b8",
+   "local:0xcf90"
+  ],
+  [
+   "0xd9b8",
+   "local:0xd430"
+  ],
+  [
+   "0xd9b8",
+   "local:0xcbb8"
+  ],
+  [
+   "0xd9b8",
+   "local:0xcf90"
+  ],
+  [
+   "0xd9b8",
+   "import:memset"
+  ],
+  [
+   "0xd9b8",
+   "local:0xd430"
+  ],
+  [
+   "0xd9b8",
+   "local:0xcbb8"
+  ],
+  [
+   "0xd9b8",
+   "local:0xcf90"
+  ],
+  [
+   "0xd9b8",
+   "import:fopen"
+  ],
+  [
+   "0xd9b8",
+   "import:printf"
+  ],
+  [
+   "0xd9b8",
+   "import:fopen"
+  ],
+  [
+   "0xd9b8",
+   "import:printf"
+  ],
+  [
+   "0xd9b8",
+   "import:fclose"
+  ],
+  [
+   "0xd9b8",
+   "import:fseek"
+  ],
+  [
+   "0xd9b8",
+   "import:fwrite"
+  ],
+  [
+   "0xd9b8",
+   "import:fread"
+  ],
+  [
+   "0xd9b8",
+   "import:fclose"
+  ],
+  [
+   "0xd9b8",
+   "import:fclose"
+  ],
+  [
+   "0xd9b8",
+   "local:0x40f0"
+  ],
+  [
+   "0xd9b8",
+   "local:0x40f0"
+  ],
+  [
+   "0xd9b8",
+   "import:sleep"
+  ],
+  [
+   "0xd9b8",
+   "local:0x5948"
+  ],
+  [
+   "0xd9b8",
+   "local:0xcf90"
+  ],
+  [
+   "0xd9b8",
+   "local:0xcbb8"
+  ],
+  [
+   "0xd9b8",
+   "import:stat"
+  ],
+  [
+   "0xd9b8",
+   "import:unlink"
+  ],
+  [
+   "0xd9b8",
+   "import:unlink"
+  ],
+  [
+   "0xd9b8",
+   "import:unlink"
+  ],
+  [
+   "0xdf6c",
+   "local:0xc17c"
+  ],
+  [
+   "0xdf6c",
+   "local:0xc410"
+  ],
+  [
+   "0xdf6c",
+   "local:0xd430"
+  ],
+  [
+   "0xdf6c",
+   "local:0xd430"
+  ],
+  [
+   "0xdf6c",
+   "local:0xcbb8"
+  ],
+  [
+   "0xdf6c",
+   "local:0xcbb8"
+  ],
+  [
+   "0xdf6c",
+   "local:0xcf90"
+  ],
+  [
+   "0xdf6c",
+   "local:0xcf90"
+  ],
+  [
+   "0xdf6c",
+   "local:0xd430"
+  ],
+  [
+   "0xdf6c",
+   "local:0xcbb8"
+  ],
+  [
+   "0xdf6c",
+   "local:0xcf90"
+  ],
+  [
+   "0xdf6c",
+   "local:0xd430"
+  ],
+  [
+   "0xdf6c",
+   "local:0xcbb8"
+  ],
+  [
+   "0xdf6c",
+   "local:0xcf90"
+  ],
+  [
+   "0xdf6c",
+   "import:memset"
+  ],
+  [
+   "0xdf6c",
+   "local:0xd430"
+  ],
+  [
+   "0xdf6c",
+   "local:0xcbb8"
+  ],
+  [
+   "0xdf6c",
+   "local:0xcf90"
+  ],
+  [
+   "0xdf6c",
+   "import:fopen"
+  ],
+  [
+   "0xdf6c",
+   "import:printf"
+  ],
+  [
+   "0xdf6c",
+   "import:fopen"
+  ],
+  [
+   "0xdf6c",
+   "import:printf"
+  ],
+  [
+   "0xdf6c",
+   "import:fclose"
+  ],
+  [
+   "0xdf6c",
+   "import:fseek"
+  ],
+  [
+   "0xdf6c",
+   "import:fwrite"
+  ],
+  [
+   "0xdf6c",
+   "import:fread"
+  ],
+  [
+   "0xdf6c",
+   "import:fclose"
+  ],
+  [
+   "0xdf6c",
+   "import:fclose"
+  ],
+  [
+   "0xdf6c",
+   "local:0x40f0"
+  ],
+  [
+   "0xdf6c",
+   "local:0x40f0"
+  ],
+  [
+   "0xdf6c",
+   "import:sleep"
+  ],
+  [
+   "0xdf6c",
+   "local:0x5948"
+  ],
+  [
+   "0xdf6c",
+   "local:0xcf90"
+  ],
+  [
+   "0xdf6c",
+   "local:0xcbb8"
+  ],
+  [
+   "0xdf6c",
+   "import:unlink"
+  ],
+  [
+   "0xdf6c",
+   "import:unlink"
+  ],
+  [
+   "0xdf6c",
+   "import:unlink"
+  ],
+  [
+   "0xdf6c",
+   "import:stat"
+  ],
+  [
+   "0xdf6c",
+   "import:unlink"
+  ],
+  [
+   "0xdf6c",
+   "import:unlink"
+  ],
+  [
+   "0xdf6c",
+   "import:unlink"
+  ],
+  [
+   "0xe54c",
+   "local:0x9eb0"
+  ],
+  [
+   "0xe54c",
+   "import:printf"
+  ],
+  [
+   "0xe54c",
+   "import:malloc"
+  ],
+  [
+   "0xe54c",
+   "import:puts"
+  ],
+  [
+   "0xe54c",
+   "import:close"
+  ],
+  [
+   "0xe54c",
+   "import:memset"
+  ],
+  [
+   "0xe54c",
+   "import:read"
+  ],
+  [
+   "0xe54c",
+   "import:free"
+  ],
+  [
+   "0xe54c",
+   "import:close"
+  ],
+  [
+   "0xe54c",
+   "import:crc32"
+  ],
+  [
+   "0xe54c",
+   "import:free"
+  ],
+  [
+   "0xe54c",
+   "import:sprintf"
+  ],
+  [
+   "0xe54c",
+   "import:sprintf"
+  ],
+  [
+   "0xe54c",
+   "import:bcm_nvram_set"
+  ],
+  [
+   "0xe54c",
+   "import:bcm_nvram_set"
+  ],
+  [
+   "0xe54c",
+   "import:bcm_nvram_commit"
+  ],
+  [
+   "0xe54c",
+   "import:close"
+  ],
+  [
+   "0xe758",
+   "import:memset"
+  ],
+  [
+   "0xe758",
+   "import:printf"
+  ],
+  [
+   "0xe758",
+   "local:0xd69c"
+  ],
+  [
+   "0xe758",
+   "local:0xd69c"
+  ],
+  [
+   "0xe758",
+   "local:0xd69c"
+  ],
+  [
+   "0xe758",
+   "local:0xe54c"
+  ],
+  [
+   "0xe758",
+   "local:0xd69c"
+  ],
+  [
+   "0xe758",
+   "local:0xd69c"
+  ],
+  [
+   "0xe758",
+   "import:printf"
+  ],
+  [
+   "0xe758",
+   "local:0xae20"
+  ],
+  [
+   "0xe758",
+   "import:printf"
+  ],
+  [
+   "0xe758",
+   "import:open"
+  ],
+  [
+   "0xe758",
+   "import:printf"
+  ],
+  [
+   "0xe758",
+   "import:lseek"
+  ],
+  [
+   "0xe758",
+   "import:open"
+  ],
+  [
+   "0xe758",
+   "import:printf"
+  ],
+  [
+   "0xe758",
+   "import:write"
+  ],
+  [
+   "0xe758",
+   "import:read"
+  ],
+  [
+   "0xe758",
+   "import:close"
+  ],
+  [
+   "0xe758",
+   "import:close"
+  ],
+  [
+   "0xe758",
+   "local:0xd69c"
+  ],
+  [
+   "0xe758",
+   "local:0xe54c"
+  ],
+  [
+   "0xe758",
+   "import:unlink"
+  ],
+  [
+   "0xe758",
+   "import:unlink"
+  ],
+  [
+   "0xe758",
+   "import:unlink"
+  ],
+  [
+   "0xe758",
+   "import:unlink"
+  ],
+  [
+   "0xe758",
+   "import:unlink"
+  ],
+  [
+   "0xe758",
+   "import:unlink"
+  ],
+  [
+   "0xe758",
+   "import:unlink"
+  ],
+  [
+   "0xe758",
+   "import:unlink"
+  ],
+  [
+   "0xeb7c",
+   "import:memset"
+  ],
+  [
+   "0xeb7c",
+   "import:fopen"
+  ],
+  [
+   "0xeb7c",
+   "import:sscanf"
+  ],
+  [
+   "0xeb7c",
+   "import:strlen"
+  ],
+  [
+   "0xeb7c",
+   "import:memcmp"
+  ],
+  [
+   "0xeb7c",
+   "import:fgets"
+  ],
+  [
+   "0xeb7c",
+   "import:fclose"
+  ],
+  [
+   "0xeb7c",
+   "import:printf"
+  ],
+  [
+   "0xecec",
+   "import:stat"
+  ],
+  [
+   "0xecec",
+   "local:0x9eb0"
+  ],
+  [
+   "0xecec",
+   "import:printf"
+  ],
+  [
+   "0xecec",
+   "import:open"
+  ],
+  [
+   "0xecec",
+   "import:printf"
+  ],
+  [
+   "0xecec",
+   "import:ioctl"
+  ],
+  [
+   "0xecec",
+   "import:puts"
+  ],
+  [
+   "0xecec",
+   "import:close"
+  ],
+  [
+   "0xecec",
+   "import:close"
+  ],
+  [
+   "0xee48",
+   "local:0x9eb0"
+  ],
+  [
+   "0xee48",
+   "import:ioctl"
+  ],
+  [
+   "0xee48",
+   "import:puts"
+  ],
+  [
+   "0xee48",
+   "import:perror"
+  ],
+  [
+   "0xee48",
+   "import:close"
+  ],
+  [
+   "0xee48",
+   "import:close"
+  ],
+  [
+   "0xef28",
+   "import:memset"
+  ],
+  [
+   "0xef28",
+   "import:sprintf"
+  ],
+  [
+   "0xef28",
+   "import:unlink"
+  ],
+  [
+   "0xef28",
+   "import:socket"
+  ],
+  [
+   "0xef28",
+   "import:socket"
+  ],
+  [
+   "0xef28",
+   "import:memset"
+  ],
+  [
+   "0xef28",
+   "import:strlen"
+  ],
+  [
+   "0xef28",
+   "import:strncpy"
+  ],
+  [
+   "0xef28",
+   "import:strlen"
+  ],
+  [
+   "0xef28",
+   "import:bind"
+  ],
+  [
+   "0xef28",
+   "import:perror"
+  ],
+  [
+   "0xef28",
+   "import:listen"
+  ],
+  [
+   "0xef28",
+   "import:perror"
+  ],
+  [
+   "0xef28",
+   "import:connect"
+  ],
+  [
+   "0xef28",
+   "import:perror"
+  ],
+  [
+   "0xef28",
+   "import:accept"
+  ],
+  [
+   "0xef28",
+   "import:perror"
+  ],
+  [
+   "0xf258",
+   "import:select"
+  ],
+  [
+   "0xf258",
+   "import:select"
+  ],
+  [
+   "0xf258",
+   "import:read"
+  ],
+  [
+   "0xf258",
+   "import:__errno_location"
+  ],
+  [
+   "0xf258",
+   "import:printf"
+  ],
+  [
+   "0xf478",
+   "import:write"
+  ],
+  [
+   "0xf578",
+   "import:memcpy"
+  ],
+  [
+   "0xf578",
+   "import:memcpy"
+  ],
+  [
+   "0xf578",
+   "import:htonl"
+  ],
+  [
+   "0xf578",
+   "import:htonl"
+  ],
+  [
+   "0xf578",
+   "import:memcpy"
+  ],
+  [
+   "0xf578",
+   "import:memcpy"
+  ],
+  [
+   "0xf6cc",
+   "import:memset"
+  ],
+  [
+   "0xf6cc",
+   "import:memset"
+  ],
+  [
+   "0xf83c",
+   "import:time"
+  ],
+  [
+   "0xf83c",
+   "import:memset"
+  ],
+  [
+   "0xf83c",
+   "import:memset"
+  ],
+  [
+   "0xf83c",
+   "import:sendto"
+  ],
+  [
+   "0xf958",
+   "import:recvmsg"
+  ],
+  [
+   "0xf958",
+   "import:__errno_location"
+  ],
+  [
+   "0xfa3c",
+   "import:getpid"
+  ],
+  [
+   "0xfa3c",
+   "import:realloc"
+  ],
+  [
+   "0xfa3c",
+   "local:0xf958"
+  ],
+  [
+   "0xfa3c",
+   "import:__errno_location"
+  ],
+  [
+   "0xfa3c",
+   "import:__errno_location"
+  ],
+  [
+   "0xfa3c",
+   "import:__errno_location"
+  ],
+  [
+   "0xfa3c",
+   "import:free"
+  ],
+  [
+   "0xfa3c",
+   "import:__errno_location"
+  ],
+  [
+   "0xfce8",
+   "local:0xf83c"
+  ],
+  [
+   "0xfce8",
+   "import:time"
+  ],
+  [
+   "0xfce8",
+   "local:0xfa3c"
+  ],
+  [
+   "0xfce8",
+   "import:malloc"
+  ],
+  [
+   "0xfce8",
+   "import:__errno_location"
+  ],
+  [
+   "0xfce8",
+   "import:free"
+  ],
+  [
+   "0xfce8",
+   "import:__errno_location"
+  ],
+  [
+   "0xfea4",
+   "import:__errno_location"
+  ],
+  [
+   "0xfea4",
+   "import:free"
+  ],
+  [
+   "0xfea4",
+   "import:free"
+  ],
+  [
+   "0xfea4",
+   "import:__errno_location"
+  ],
+  [
+   "0xff44",
+   "import:__errno_location"
+  ],
+  [
+   "0xff44",
+   "import:free"
+  ],
+  [
+   "0xff44",
+   "import:free"
+  ],
+  [
+   "0xff44",
+   "import:__errno_location"
+  ],
+  [
+   "0xffa8",
+   "import:__errno_location"
+  ],
+  [
+   "0xffa8",
+   "import:close"
+  ],
+  [
+   "0xffa8",
+   "import:__errno_location"
+  ],
+  [
+   "0xfff4",
+   "import:socket"
+  ],
+  [
+   "0xfff4",
+   "import:memset"
+  ],
+  [
+   "0xfff4",
+   "import:bind"
+  ],
+  [
+   "0xfff4",
+   "local:0xffa8"
+  ],
+  [
+   "0x10084",
+   "import:getpid"
+  ],
+  [
+   "0x10084",
+   "local:0xfff4"
+  ],
+  [
+   "0x10084",
+   "local:0xfce8"
+  ],
+  [
+   "0x10084",
+   "local:0xfea4"
+  ],
+  [
+   "0x10084",
+   "local:0xffa8"
+  ],
+  [
+   "0x10084",
+   "local:0xfce8"
+  ],
+  [
+   "0x10084",
+   "local:0xfea4"
+  ],
+  [
+   "0x10084",
+   "local:0xffa8"
+  ],
+  [
+   "0x10084",
+   "import:calloc"
+  ],
+  [
+   "0x10084",
+   "import:calloc"
+  ],
+  [
+   "0x10084",
+   "local:0xff44"
+  ],
+  [
+   "0x10084",
+   "local:0xff44"
+  ],
+  [
+   "0x10084",
+   "import:memset"
+  ],
+  [
+   "0x10084",
+   "local:0xf4cc"
+  ],
+  [
+   "0x10084",
+   "import:memset"
+  ],
+  [
+   "0x10084",
+   "local:0xf578"
+  ],
+  [
+   "0x10084",
+   "import:strncpy"
+  ],
+  [
+   "0x10084",
+   "import:memcpy"
+  ],
+  [
+   "0x10084",
+   "import:strncpy"
+  ],
+  [
+   "0x10084",
+   "import:memcmp"
+  ],
+  [
+   "0x10084",
+   "local:0xf4cc"
+  ],
+  [
+   "0x10084",
+   "local:0xf4cc"
+  ],
+  [
+   "0x10084",
+   "local:0xf578"
+  ],
+  [
+   "0x10084",
+   "local:0xf4cc"
+  ],
+  [
+   "0x10084",
+   "local:0xf4cc"
+  ],
+  [
+   "0x10084",
+   "local:0xf578"
+  ],
+  [
+   "0x10084",
+   "local:0xf4cc"
+  ],
+  [
+   "0x10084",
+   "local:0xf6cc"
+  ],
+  [
+   "0x10084",
+   "local:0xff44"
+  ],
+  [
+   "0x10084",
+   "local:0xfea4"
+  ],
+  [
+   "0x10084",
+   "local:0xffa8"
+  ],
+  [
+   "0x10eb0",
+   "import:free"
+  ],
+  [
+   "0x10ed0",
+   "import:__assert"
+  ],
+  [
+   "0x10ed0",
+   "import:strtok_r"
+  ],
+  [
+   "0x10ed0",
+   "import:atoi"
+  ],
+  [
+   "0x10ed0",
+   "import:puts"
+  ],
+  [
+   "0x10ed0",
+   "import:strtok_r"
+  ],
+  [
+   "0x1106c",
+   "import:memset"
+  ],
+  [
+   "0x1106c",
+   "import:bzero"
+  ],
+  [
+   "0x1106c",
+   "import:GetValue"
+  ],
+  [
+   "0x1106c",
+   "import:printf"
+  ],
+  [
+   "0x1106c",
+   "local:0x10ed0"
+  ],
+  [
+   "0x11140",
+   "local:0x1106c"
+  ],
+  [
+   "0x11210",
+   "import:memset"
+  ],
+  [
+   "0x11210",
+   "import:memset"
+  ],
+  [
+   "0x11210",
+   "import:memset"
+  ],
+  [
+   "0x11210",
+   "import:memset"
+  ],
+  [
+   "0x11210",
+   "import:GetValue"
+  ],
+  [
+   "0x11210",
+   "import:GetValue"
+  ],
+  [
+   "0x11210",
+   "import:memset"
+  ],
+  [
+   "0x11210",
+   "import:memcpy"
+  ],
+  [
+   "0x11210",
+   "local:0x11140"
+  ],
+  [
+   "0x11210",
+   "import:printf"
+  ],
+  [
+   "0x11210",
+   "import:sprintf"
+  ],
+  [
+   "0x11210",
+   "import:sprintf"
+  ],
+  [
+   "0x11210",
+   "import:sprintf"
+  ],
+  [
+   "0x11210",
+   "import:SetValue"
+  ],
+  [
+   "0x11210",
+   "import:GetValue"
+  ],
+  [
+   "0x11210",
+   "import:snprintf"
+  ],
+  [
+   "0x11210",
+   "import:strlen"
+  ],
+  [
+   "0x11210",
+   "import:memcpy"
+  ],
+  [
+   "0x11210",
+   "import:snprintf"
+  ],
+  [
+   "0x11210",
+   "import:strcat"
+  ],
+  [
+   "0x11210",
+   "import:SetValue"
+  ],
+  [
+   "0x115b8",
+   "import:memset"
+  ],
+  [
+   "0x115b8",
+   "import:memset"
+  ],
+  [
+   "0x115b8",
+   "import:memset"
+  ],
+  [
+   "0x115b8",
+   "local:0x1106c"
+  ],
+  [
+   "0x115b8",
+   "import:puts"
+  ],
+  [
+   "0x115b8",
+   "import:snprintf"
+  ],
+  [
+   "0x115b8",
+   "import:GetValue"
+  ],
+  [
+   "0x115b8",
+   "import:sscanf"
+  ],
+  [
+   "0x115b8",
+   "import:strlen"
+  ],
+  [
+   "0x115b8",
+   "import:strncasecmp"
+  ],
+  [
+   "0x115b8",
+   "import:UnSetValue"
+  ],
+  [
+   "0x115b8",
+   "import:puts"
+  ],
+  [
+   "0x115b8",
+   "import:GetValue"
+  ],
+  [
+   "0x115b8",
+   "import:sprintf"
+  ],
+  [
+   "0x115b8",
+   "import:strstr"
+  ],
+  [
+   "0x115b8",
+   "import:printf"
+  ],
+  [
+   "0x115b8",
+   "import:strchr"
+  ],
+  [
+   "0x115b8",
+   "import:snprintf"
+  ],
+  [
+   "0x115b8",
+   "import:snprintf"
+  ],
+  [
+   "0x115b8",
+   "import:strlen"
+  ],
+  [
+   "0x115b8",
+   "import:SetValue"
+  ],
+  [
+   "0x119ec",
+   "local:0x115b8"
+  ],
+  [
+   "0x119ec",
+   "local:0x11210"
+  ],
+  [
+   "0x11a18",
+   "import:sscanf"
+  ],
+  [
+   "0x11a18",
+   "import:atoi"
+  ],
+  [
+   "0x11a18",
+   "import:atoi"
+  ],
+  [
+   "0x11a18",
+   "import:atoi"
+  ],
+  [
+   "0x11a18",
+   "import:atoi"
+  ],
+  [
+   "0x11b30",
+   "import:sscanf"
+  ],
+  [
+   "0x11b30",
+   "import:strcmp"
+  ],
+  [
+   "0x11b30",
+   "import:strcmp"
+  ],
+  [
+   "0x11b30",
+   "import:strcmp"
+  ],
+  [
+   "0x11c68",
+   "import:strlen"
+  ],
+  [
+   "0x11c68",
+   "import:strlen"
+  ],
+  [
+   "0x11c68",
+   "import:strlen"
+  ],
+  [
+   "0x11c68",
+   "import:strlen"
+  ],
+  [
+   "0x11c68",
+   "import:strlen"
+  ],
+  [
+   "0x11c68",
+   "import:strlen"
+  ],
+  [
+   "0x11c68",
+   "import:strlen"
+  ],
+  [
+   "0x11c68",
+   "import:strlen"
+  ],
+  [
+   "0x11c68",
+   "import:strlen"
+  ],
+  [
+   "0x11c68",
+   "import:strlen"
+  ],
+  [
+   "0x11df8",
+   "import:memcpy"
+  ],
+  [
+   "0x11df8",
+   "import:strcpy"
+  ],
+  [
+   "0x11df8",
+   "import:inet_addr"
+  ],
+  [
+   "0x11df8",
+   "import:strcpy"
+  ],
+  [
+   "0x11df8",
+   "import:inet_addr"
+  ],
+  [
+   "0x11df8",
+   "local:0x11a18"
+  ],
+  [
+   "0x11df8",
+   "local:0x11a18"
+  ],
+  [
+   "0x11df8",
+   "local:0x11b30"
+  ],
+  [
+   "0x11df8",
+   "import:GetValue"
+  ],
+  [
+   "0x11df8",
+   "import:GetValue"
+  ],
+  [
+   "0x11df8",
+   "import:inet_addr"
+  ],
+  [
+   "0x11df8",
+   "import:GetValue"
+  ],
+  [
+   "0x11df8",
+   "import:inet_addr"
+  ],
+  [
+   "0x11df8",
+   "local:0x11a18"
+  ],
+  [
+   "0x11df8",
+   "local:0x11a18"
+  ],
+  [
+   "0x11df8",
+   "local:0x11b30"
+  ],
+  [
+   "0x11df8",
+   "local:0x11c68"
+  ],
+  [
+   "0x11df8",
+   "import:GetValue"
+  ],
+  [
+   "0x11df8",
+   "import:GetValue"
+  ],
+  [
+   "0x11df8",
+   "import:inet_addr"
+  ],
+  [
+   "0x11df8",
+   "import:GetValue"
+  ],
+  [
+   "0x11df8",
+   "import:inet_addr"
+  ],
+  [
+   "0x11df8",
+   "local:0x11a18"
+  ],
+  [
+   "0x11df8",
+   "local:0x11a18"
+  ],
+  [
+   "0x11df8",
+   "local:0x11b30"
+  ],
+  [
+   "0x11df8",
+   "local:0x11c68"
+  ],
+  [
+   "0x11df8",
+   "import:GetValue"
+  ],
+  [
+   "0x11df8",
+   "import:strcmp"
+  ],
+  [
+   "0x11df8",
+   "import:GetValue"
+  ],
+  [
+   "0x11df8",
+   "import:memcpy"
+  ],
+  [
+   "0x11df8",
+   "import:inet_addr"
+  ],
+  [
+   "0x11df8",
+   "import:memcpy"
+  ],
+  [
+   "0x11df8",
+   "import:inet_addr"
+  ],
+  [
+   "0x11df8",
+   "local:0x11a18"
+  ],
+  [
+   "0x11df8",
+   "local:0x11a18"
+  ],
+  [
+   "0x11df8",
+   "local:0x11b30"
+  ],
+  [
+   "0x11df8",
+   "local:0x11c68"
+  ],
+  [
+   "0x11df8",
+   "import:memcpy"
+  ],
+  [
+   "0x11df8",
+   "import:GetValue"
+  ],
+  [
+   "0x11df8",
+   "import:inet_addr"
+  ],
+  [
+   "0x11df8",
+   "import:GetValue"
+  ],
+  [
+   "0x11df8",
+   "import:inet_addr"
+  ],
+  [
+   "0x11df8",
+   "local:0x11a18"
+  ],
+  [
+   "0x11df8",
+   "local:0x11a18"
+  ],
+  [
+   "0x11df8",
+   "local:0x11b30"
+  ],
+  [
+   "0x11df8",
+   "local:0x11c68"
+  ],
+  [
+   "0x12d70",
+   "import:inet_addr"
+  ],
+  [
+   "0x12d70",
+   "import:inet_addr"
+  ],
+  [
+   "0x12d70",
+   "import:inet_addr"
+  ],
+  [
+   "0x12d70",
+   "import:inet_addr"
+  ],
+  [
+   "0x12d70",
+   "import:ntohl"
+  ],
+  [
+   "0x12d70",
+   "import:ntohl"
+  ],
+  [
+   "0x12e24",
+   "import:inet_addr"
+  ],
+  [
+   "0x12e24",
+   "import:inet_addr"
+  ],
+  [
+   "0x12e24",
+   "import:ntohl"
+  ],
+  [
+   "0x12e24",
+   "import:ntohl"
+  ],
+  [
+   "0x12e24",
+   "import:ntohl"
+  ],
+  [
+   "0x12e24",
+   "import:ntohl"
+  ],
+  [
+   "0x12e24",
+   "import:strncpy"
+  ],
+  [
+   "0x12e24",
+   "import:ntohl"
+  ],
+  [
+   "0x12e24",
+   "import:ntohl"
+  ],
+  [
+   "0x12e24",
+   "local:0x15b7c"
+  ],
+  [
+   "0x12e24",
+   "import:ntohl"
+  ],
+  [
+   "0x12e24",
+   "local:0x15b7c"
+  ],
+  [
+   "0x12e24",
+   "import:ntohl"
+  ],
+  [
+   "0x12e24",
+   "local:0x15b7c"
+  ],
+  [
+   "0x12e24",
+   "import:htonl"
+  ],
+  [
+   "0x12e24",
+   "import:inet_ntoa"
+  ],
+  [
+   "0x12e24",
+   "import:strncpy"
+  ],
+  [
+   "0x131d8",
+   "local:0x12d70"
+  ],
+  [
+   "0x132dc",
+   "local:0x131d8"
+  ],
+  [
+   "0x132dc",
+   "import:inet_addr"
+  ],
+  [
+   "0x132dc",
+   "import:ntohl"
+  ],
+  [
+   "0x132dc",
+   "import:inet_addr"
+  ],
+  [
+   "0x132dc",
+   "import:ntohl"
+  ],
+  [
+   "0x132dc",
+   "import:strncpy"
+  ],
+  [
+   "0x132dc",
+   "import:strncpy"
+  ],
+  [
+   "0x132dc",
+   "local:0x9a70"
+  ],
+  [
+   "0x132dc",
+   "local:0x12e24"
+  ],
+  [
+   "0x132dc",
+   "import:strncpy"
+  ],
+  [
+   "0x132dc",
+   "local:0x131d8"
+  ],
+  [
+   "0x132dc",
+   "import:inet_addr"
+  ],
+  [
+   "0x132dc",
+   "import:ntohl"
+  ],
+  [
+   "0x132dc",
+   "import:inet_addr"
+  ],
+  [
+   "0x132dc",
+   "import:ntohl"
+  ],
+  [
+   "0x132dc",
+   "import:strncpy"
+  ],
+  [
+   "0x132dc",
+   "import:strncpy"
+  ],
+  [
+   "0x132dc",
+   "local:0x9a70"
+  ],
+  [
+   "0x132dc",
+   "local:0x12e24"
+  ],
+  [
+   "0x132dc",
+   "import:strncpy"
+  ],
+  [
+   "0x132dc",
+   "local:0x131d8"
+  ],
+  [
+   "0x1366c",
+   "import:memset"
+  ],
+  [
+   "0x1366c",
+   "import:memset"
+  ],
+  [
+   "0x1366c",
+   "import:memset"
+  ],
+  [
+   "0x1366c",
+   "import:strcpy"
+  ],
+  [
+   "0x1366c",
+   "import:memset"
+  ],
+  [
+   "0x1366c",
+   "local:0x132dc"
+  ],
+  [
+   "0x1366c",
+   "import:SetValue"
+  ],
+  [
+   "0x1366c",
+   "local:0x60dc"
+  ],
+  [
+   "0x1366c",
+   "import:sprintf"
+  ],
+  [
+   "0x1366c",
+   "local:0x7888"
+  ],
+  [
+   "0x1366c",
+   "import:sprintf"
+  ],
+  [
+   "0x1366c",
+   "local:0x7888"
+  ],
+  [
+   "0x1366c",
+   "local:0x3468"
+  ],
+  [
+   "0x1366c",
+   "import:printf"
+  ],
+  [
+   "0x1366c",
+   "import:strcpy"
+  ],
+  [
+   "0x1366c",
+   "import:sscanf"
+  ],
+  [
+   "0x1366c",
+   "import:GetValue"
+  ],
+  [
+   "0x1366c",
+   "import:sscanf"
+  ],
+  [
+   "0x1366c",
+   "import:GetValue"
+  ],
+  [
+   "0x1366c",
+   "import:sscanf"
+  ],
+  [
+   "0x1366c",
+   "import:sprintf"
+  ],
+  [
+   "0x1366c",
+   "import:sprintf"
+  ],
+  [
+   "0x1366c",
+   "import:SetValue"
+  ],
+  [
+   "0x1366c",
+   "import:SetValue"
+  ],
+  [
+   "0x1366c",
+   "import:SetValue"
+  ],
+  [
+   "0x1366c",
+   "import:SetValue"
+  ],
+  [
+   "0x1366c",
+   "import:GetValue"
+  ],
+  [
+   "0x1366c",
+   "local:0x119ec"
+  ],
+  [
+   "0x1366c",
+   "import:sprintf"
+  ],
+  [
+   "0x1366c",
+   "local:0x7888"
+  ],
+  [
+   "0x1366c",
+   "import:sprintf"
+  ],
+  [
+   "0x1366c",
+   "local:0x7888"
+  ],
+  [
+   "0x1366c",
+   "local:0x40f0"
+  ],
+  [
+   "0x1366c",
+   "import:printf"
+  ],
+  [
+   "0x1366c",
+   "import:strcpy"
+  ],
+  [
+   "0x1366c",
+   "import:GetValue"
+  ],
+  [
+   "0x1366c",
+   "import:sscanf"
+  ],
+  [
+   "0x1366c",
+   "import:sscanf"
+  ],
+  [
+   "0x1366c",
+   "import:sscanf"
+  ],
+  [
+   "0x1366c",
+   "import:sprintf"
+  ],
+  [
+   "0x1366c",
+   "import:SetValue"
+  ],
+  [
+   "0x1366c",
+   "import:SetValue"
+  ],
+  [
+   "0x1366c",
+   "import:sprintf"
+  ],
+  [
+   "0x1366c",
+   "local:0x7888"
+  ],
+  [
+   "0x1366c",
+   "import:printf"
+  ],
+  [
+   "0x1366c",
+   "import:strcpy"
+  ],
+  [
+   "0x1366c",
+   "import:SetValue"
+  ],
+  [
+   "0x1366c",
+   "import:strcpy"
+  ],
+  [
+   "0x1366c",
+   "local:0x9d44"
+  ],
+  [
+   "0x1366c",
+   "import:CommitCfm"
+  ],
+  [
+   "0x14194",
+   "local:0x11df8"
+  ],
+  [
+   "0x14194",
+   "local:0x1366c"
+  ],
+  [
+   "0x144a8",
+   "local:0x141ec"
+  ],
+  [
+   "0x144d8",
+   "import:strlen"
+  ],
+  [
+   "0x144d8",
+   "import:strlen"
+  ],
+  [
+   "0x144d8",
+   "import:memcmp"
+  ],
+  [
+   "0x145ac",
+   "import:strlen"
+  ],
+  [
+   "0x14634",
+   "import:strlen"
+  ],
+  [
+   "0x14c50",
+   "local:0x141ec"
+  ],
+  [
+   "0x14d00",
+   "import:snprintf"
+  ],
+  [
+   "0x14da8",
+   "import:snprintf"
+  ],
+  [
+   "0x1527c",
+   "import:printf"
+  ],
+  [
+   "0x1527c",
+   "import:snprintf"
+  ],
+  [
+   "0x1527c",
+   "import:snprintf"
+  ],
+  [
+   "0x1527c",
+   "import:puts"
+  ],
+  [
+   "0x1527c",
+   "import:puts"
+  ],
+  [
+   "0x1546c",
+   "import:snprintf"
+  ],
+  [
+   "0x154f0",
+   "import:snprintf"
+  ],
+  [
+   "0x154f0",
+   "import:snprintf"
+  ],
+  [
+   "0x155b0",
+   "import:strlen"
+  ],
+  [
+   "0x155b0",
+   "import:printf"
+  ],
+  [
+   "0x155b0",
+   "import:puts"
+  ],
+  [
+   "0x15678",
+   "import:snprintf"
+  ],
+  [
+   "0x15778",
+   "import:strlen"
+  ],
+  [
+   "0x15778",
+   "import:strncpy"
+  ],
+  [
+   "0x15778",
+   "import:memcpy"
+  ],
+  [
+   "0x15818",
+   "local:0x15ad4"
+  ],
+  [
+   "0x15b7c",
+   "local:0x15ad4"
+  ],
+  [
+   "0x15b9c",
+   "local:0x15c24"
+  ],
+  [
+   "0x15b9c",
+   "import:raise"
+  ],
+  [
+   "0x15b9c",
+   "local:0x15c60"
+  ],
+  [
+   "0x15c24",
+   "local:0x160c4"
+  ],
+  [
+   "0x15c60",
+   "local:0x15b7c"
+  ],
+  [
+   "0x15c60",
+   "local:0x15ad4"
+  ],
+  [
+   "0x15c60",
+   "local:0x15b7c"
+  ],
+  [
+   "0x15c60",
+   "local:0x15ad4"
+  ],
+  [
+   "0x15c60",
+   "local:0x15ad4"
+  ],
+  [
+   "0x15c60",
+   "local:0x15b7c"
+  ],
+  [
+   "0x15c60",
+   "local:0x15ad4"
+  ],
+  [
+   "0x15c60",
+   "local:0x15b7c"
+  ],
+  [
+   "0x15c60",
+   "local:0x15ad4"
+  ],
+  [
+   "0x15c60",
+   "local:0x15b7c"
+  ],
+  [
+   "0x15c60",
+   "local:0x15ad4"
+  ],
+  [
+   "0x15c60",
+   "local:0x15b7c"
+  ],
+  [
+   "0x15c60",
+   "local:0x15ad4"
+  ],
+  [
+   "0x15c60",
+   "local:0x15b7c"
+  ],
+  [
+   "0x15c60",
+   "local:0x15ad4"
+  ],
+  [
+   "0x15c60",
+   "local:0x15b7c"
+  ],
+  [
+   "0x15c60",
+   "local:0x15ad4"
+  ],
+  [
+   "0x160c4",
+   "local:0x15b7c"
+  ],
+  [
+   "0x160c4",
+   "local:0x15ad4"
+  ],
+  [
+   "0x160c4",
+   "local:0x15b7c"
+  ],
+  [
+   "0x160c4",
+   "local:0x15ad4"
+  ],
+  [
+   "0x160c4",
+   "local:0x15ad4"
+  ],
+  [
+   "0x160c4",
+   "local:0x15b7c"
+  ],
+  [
+   "0x160c4",
+   "local:0x15ad4"
+  ],
+  [
+   "0x160c4",
+   "local:0x15b7c"
+  ],
+  [
+   "0x160c4",
+   "local:0x15ad4"
+  ],
+  [
+   "0x160c4",
+   "local:0x15b7c"
+  ],
+  [
+   "0x160c4",
+   "local:0x15ad4"
+  ],
+  [
+   "0x160c4",
+   "local:0x15b7c"
+  ],
+  [
+   "0x160c4",
+   "local:0x15ad4"
+  ],
+  [
+   "0x160c4",
+   "local:0x15b7c"
+  ],
+  [
+   "0x160c4",
+   "local:0x15ad4"
+  ],
+  [
+   "0x160c4",
+   "local:0x15b7c"
+  ],
+  [
+   "0x160c4",
+   "local:0x15ad4"
+  ]
+ ],
+ "sink_calls": [
+  {
+   "func": "tdSyslog",
+   "func_addr": "0x3468",
+   "addr": "0x3514",
+   "sink": "vsnprintf",
+   "args": {}
+  },
+  {
+   "func": "saveWanIp",
+   "func_addr": "0x3570",
+   "addr": "0x36cc",
+   "sink": "sprintf",
+   "args": {
+    "r1": "wan%d.connecttype",
+    "r3": "wan%d.connecttype"
+   }
+  },
+  {
+   "func": "saveWanIp",
+   "func_addr": "0x3570",
+   "addr": "0x372c",
+   "sink": "sprintf",
+   "args": {
+    "r1": "wan%d.dhcp.dns.auto",
+    "r3": "wan%d.dhcp.dns.auto"
+   }
+  },
+  {
+   "func": "saveWanIp",
+   "func_addr": "0x3570",
+   "addr": "0x3770",
+   "sink": "sprintf",
+   "args": {
+    "r1": "wan%d.dhcp.dns.hand1",
+    "r3": "wan%d.dhcp.dns.hand1"
+   }
+  },
+  {
+   "func": "saveWanIp",
+   "func_addr": "0x3570",
+   "addr": "0x37b4",
+   "sink": "sprintf",
+   "args": {
+    "r1": "wan%d.dhcp.dns.hand2",
+    "r3": "wan%d.dhcp.dns.hand2"
+   }
+  },
+  {
+   "func": "saveWanIp",
+   "func_addr": "0x3570",
+   "addr": "0x3814",
+   "sink": "sprintf",
+   "args": {
+    "r1": "wan%d.pppoe.dns.auto",
+    "r3": "wan%d.pppoe.dns.auto"
+   }
+  },
+  {
+   "func": "saveWanIp",
+   "func_addr": "0x3570",
+   "addr": "0x3858",
+   "sink": "sprintf",
+   "args": {
+    "r1": "wan%d.pppoe.dns.hand1",
+    "r3": "wan%d.pppoe.dns.hand1"
+   }
+  },
+  {
+   "func": "saveWanIp",
+   "func_addr": "0x3570",
+   "addr": "0x389c",
+   "sink": "sprintf",
+   "args": {
+    "r1": "wan%d.pppoe.dns.hand2",
+    "r3": "wan%d.pppoe.dns.hand2"
+   }
+  },
+  {
+   "func": "check_proc_pid",
+   "func_addr": "0x3a50",
+   "addr": "0x3ab4",
+   "sink": "sprintf",
+   "args": {
+    "r1": "/proc/%d"
+   }
+  },
+  {
+   "func": "get_proc_pid_self",
+   "func_addr": "0x3b10",
+   "addr": "0x3c1c",
+   "sink": "sprintf",
+   "args": {
+    "r1": "/proc/%d",
+    "r3": "/proc/%d"
+   }
+  },
+  {
+   "func": "get_proc_pid_self",
+   "func_addr": "0x3b10",
+   "addr": "0x3c64",
+   "sink": "sprintf",
+   "args": {
+    "r1": "/proc/%d/stat",
+    "r3": "/proc/%d/stat"
+   }
+  },
+  {
+   "func": "doShell",
+   "func_addr": "0x3f9c",
+   "addr": "0x4094",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "doSystemCmd",
+   "func_addr": "0x40f0",
+   "addr": "0x416c",
+   "sink": "vsnprintf",
+   "args": {}
+  },
+  {
+   "func": "doSystemCmd",
+   "func_addr": "0x40f0",
+   "addr": "0x41b8",
+   "sink": "system",
+   "args": {}
+  },
+  {
+   "func": "getIfAddr",
+   "func_addr": "0x41e0",
+   "addr": "0x4224",
+   "sink": "strncpy",
+   "args": {}
+  },
+  {
+   "func": "GetIniFileValue",
+   "func_addr": "0x43bc",
+   "addr": "0x44e8",
+   "sink": "strncpy",
+   "args": {}
+  },
+  {
+   "func": "get_network_addr",
+   "func_addr": "0x45fc",
+   "addr": "0x46a0",
+   "sink": "sprintf",
+   "args": {
+    "r1": "%u.%u.%u.%u"
+   }
+  },
+  {
+   "func": "get_network_addr",
+   "func_addr": "0x45fc",
+   "addr": "0x46b0",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "getWispIfName",
+   "func_addr": "0x46c4",
+   "addr": "0x4720",
+   "sink": "memcpy",
+   "args": {
+    "r1": "wl.wisp.ifname",
+    "r3": "wl.wisp.ifname"
+   }
+  },
+  {
+   "func": "getWispIfName",
+   "func_addr": "0x46c4",
+   "addr": "0x474c",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "getWispWanConnType",
+   "func_addr": "0x4770",
+   "addr": "0x47cc",
+   "sink": "memcpy",
+   "args": {
+    "r1": "wl.wisp.access_mode",
+    "r3": "wl.wisp.access_mode"
+   }
+  },
+  {
+   "func": "getWanConnType",
+   "func_addr": "0x48b0",
+   "addr": "0x4910",
+   "sink": "sprintf",
+   "args": {
+    "r1": "wan%d.connecttype",
+    "r3": "wan%d.connecttype"
+   }
+  },
+  {
+   "func": "getIfIp",
+   "func_addr": "0x4aec",
+   "addr": "0x4b44",
+   "sink": "strncpy",
+   "args": {}
+  },
+  {
+   "func": "getIfIp",
+   "func_addr": "0x4aec",
+   "addr": "0x4b94",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "getIfNetmask",
+   "func_addr": "0x4bb0",
+   "addr": "0x4c08",
+   "sink": "strncpy",
+   "args": {}
+  },
+  {
+   "func": "getIfNetmask",
+   "func_addr": "0x4bb0",
+   "addr": "0x4c58",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "getIfNetMac",
+   "func_addr": "0x4c74",
+   "addr": "0x4ccc",
+   "sink": "strncpy",
+   "args": {}
+  },
+  {
+   "func": "getIfNetMac",
+   "func_addr": "0x4c74",
+   "addr": "0x4d14",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "PostMsgToNetctrl",
+   "func_addr": "0x4d78",
+   "addr": "0x4da0",
+   "sink": "doSystemCmd",
+   "args": {
+    "r0": "cfm Post netctrl %d",
+    "r3": "cfm Post netctrl %d"
+   }
+  },
+  {
+   "func": "getlinkinfo",
+   "func_addr": "0x5dcc",
+   "addr": "0x5ee8",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "getlinkinfo",
+   "func_addr": "0x5dcc",
+   "addr": "0x5f10",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "changelanip",
+   "func_addr": "0x60dc",
+   "addr": "0x6498",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "changelanip",
+   "func_addr": "0x60dc",
+   "addr": "0x65f8",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "changelanip",
+   "func_addr": "0x60dc",
+   "addr": "0x66f0",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "changelanip",
+   "func_addr": "0x60dc",
+   "addr": "0x6788",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "changelanip",
+   "func_addr": "0x60dc",
+   "addr": "0x683c",
+   "sink": "sprintf",
+   "args": {
+    "r1": "dhcps.Staticip%d",
+    "r3": "dhcps.Staticip%d"
+   }
+  },
+  {
+   "func": "changelanip",
+   "func_addr": "0x60dc",
+   "addr": "0x68f4",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "changelanip",
+   "func_addr": "0x60dc",
+   "addr": "0x6934",
+   "sink": "sprintf",
+   "args": {
+    "r1": "%s%s"
+   }
+  },
+  {
+   "func": "changelanip",
+   "func_addr": "0x60dc",
+   "addr": "0x69c4",
+   "sink": "sprintf",
+   "args": {
+    "r1": "wan%d.dmzip",
+    "r3": "wan%d.dmzip"
+   }
+  },
+  {
+   "func": "changelanip",
+   "func_addr": "0x60dc",
+   "addr": "0x6a44",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "changelanip",
+   "func_addr": "0x60dc",
+   "addr": "0x6aa4",
+   "sink": "sprintf",
+   "args": {
+    "r1": "wan%d.dmzen",
+    "r3": "wan%d.dmzen"
+   }
+  },
+  {
+   "func": "changelanip",
+   "func_addr": "0x60dc",
+   "addr": "0x6b6c",
+   "sink": "sprintf",
+   "args": {
+    "r1": "adv.virtualser.list%d",
+    "r3": "adv.virtualser.list%d"
+   }
+  },
+  {
+   "func": "changelanip",
+   "func_addr": "0x60dc",
+   "addr": "0x6c78",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "changelanip",
+   "func_addr": "0x60dc",
+   "addr": "0x6ca4",
+   "sink": "sprintf",
+   "args": {
+    "r1": "%s%s%s"
+   }
+  },
+  {
+   "func": "add_route_table",
+   "func_addr": "0x7204",
+   "addr": "0x7400",
+   "sink": "doSystemCmd",
+   "args": {
+    "r0": "echo '%d\t%s' >> %s",
+    "r3": "/etc/iproute2/rt_tables"
+   }
+  },
+  {
+   "func": "getDefaultMib",
+   "func_addr": "0x7514",
+   "addr": "0x7628",
+   "sink": "strncpy",
+   "args": {}
+  },
+  {
+   "func": "netctrl_send_msg_to_time_check",
+   "func_addr": "0x7688",
+   "addr": "0x76e8",
+   "sink": "sprintf",
+   "args": {
+    "r1": "cfm Post time_check %d?relate_module_id=%d"
+   }
+  },
+  {
+   "func": "netctrl_send_msg_to_time_check",
+   "func_addr": "0x7688",
+   "addr": "0x7740",
+   "sink": "sprintf",
+   "args": {
+    "r1": "cfm Post time_check %d?relate_module_id=%d,%s"
+   }
+  },
+  {
+   "func": "netctrl_send_msg_to_time_check",
+   "func_addr": "0x7688",
+   "addr": "0x7768",
+   "sink": "doSystemCmd",
+   "args": {}
+  },
+  {
+   "func": "send_msg_to_time_check",
+   "func_addr": "0x7790",
+   "addr": "0x77e8",
+   "sink": "sprintf",
+   "args": {
+    "r1": "cfm Post time_check %d",
+    "r3": "cfm Post time_check %d"
+   }
+  },
+  {
+   "func": "send_msg_to_time_check",
+   "func_addr": "0x7790",
+   "addr": "0x7838",
+   "sink": "sprintf",
+   "args": {
+    "r1": "cfm Post time_check %d?%s"
+   }
+  },
+  {
+   "func": "send_msg_to_time_check",
+   "func_addr": "0x7790",
+   "addr": "0x7860",
+   "sink": "doSystemCmd",
+   "args": {}
+  },
+  {
+   "func": "send_msg_to_netctrl",
+   "func_addr": "0x7888",
+   "addr": "0x78e0",
+   "sink": "sprintf",
+   "args": {
+    "r1": "cfm Post netctrl %d",
+    "r3": "cfm Post netctrl %d"
+   }
+  },
+  {
+   "func": "send_msg_to_netctrl",
+   "func_addr": "0x7888",
+   "addr": "0x7930",
+   "sink": "sprintf",
+   "args": {
+    "r1": "cfm Post netctrl %d?%s"
+   }
+  },
+  {
+   "func": "send_msg_to_netctrl",
+   "func_addr": "0x7888",
+   "addr": "0x7958",
+   "sink": "doSystemCmd",
+   "args": {}
+  },
+  {
+   "func": "send_wifi_msg_handle",
+   "func_addr": "0x7980",
+   "addr": "0x7a0c",
+   "sink": "sprintf",
+   "args": {
+    "r1": "op=%d,wl_rate=%d"
+   }
+  },
+  {
+   "func": "send_wifi_msg_handle",
+   "func_addr": "0x7980",
+   "addr": "0x7a30",
+   "sink": "sprintf",
+   "args": {
+    "r1": "op=%d,wl_rate=%d"
+   }
+  },
+  {
+   "func": "init_core_dump",
+   "func_addr": "0x7a54",
+   "addr": "0x7b88",
+   "sink": "sprintf",
+   "args": {
+    "r1": "%s > /proc/sys/kernel/core_pattern"
+   }
+  },
+  {
+   "func": "init_core_dump",
+   "func_addr": "0x7a54",
+   "addr": "0x7ba0",
+   "sink": "doSystemCmd",
+   "args": {
+    "r0": "echo %s > /proc/sys/kernel/core_pattern",
+    "r2": "echo %s > /proc/sys/kernel/core_pattern"
+   }
+  },
+  {
+   "func": "sub_7d54",
+   "func_addr": "0x7d54",
+   "addr": "0x7d98",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "sub_7ec8",
+   "func_addr": "0x7ec8",
+   "addr": "0x7fb4",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "sub_8c88",
+   "func_addr": "0x8c88",
+   "addr": "0x8cf8",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "sub_8ec8",
+   "func_addr": "0x8ec8",
+   "addr": "0x8ff4",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "sub_8ec8",
+   "func_addr": "0x8ec8",
+   "addr": "0x902c",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "sub_8ec8",
+   "func_addr": "0x8ec8",
+   "addr": "0x9068",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "sub_8ec8",
+   "func_addr": "0x8ec8",
+   "addr": "0x9144",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "sub_8ec8",
+   "func_addr": "0x8ec8",
+   "addr": "0x91b0",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "sub_9268",
+   "func_addr": "0x9268",
+   "addr": "0x92f0",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "sub_9268",
+   "func_addr": "0x9268",
+   "addr": "0x93a8",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "sub_9268",
+   "func_addr": "0x9268",
+   "addr": "0x94a4",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "sub_9268",
+   "func_addr": "0x9268",
+   "addr": "0x94f0",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "sys_pktc_disable",
+   "func_addr": "0x9914",
+   "addr": "0x99a8",
+   "sink": "sprintf",
+   "args": {
+    "r1": "%d",
+    "r3": "%d"
+   }
+  },
+  {
+   "func": "flush_dns_cache",
+   "func_addr": "0x99e4",
+   "addr": "0x9a20",
+   "sink": "doSystemCmd",
+   "args": {
+    "r0": "killall -SIGUSR2 dnrd",
+    "r3": "killall -SIGUSR2 dnrd"
+   }
+  },
+  {
+   "func": "flush_dns_cache",
+   "func_addr": "0x99e4",
+   "addr": "0x9a50",
+   "sink": "doSystemCmd",
+   "args": {
+    "r0": "killall -SIGUSR2 dnrd-guest",
+    "r3": "killall -SIGUSR2 dnrd-guest"
+   }
+  },
+  {
+   "func": "private_ipaddress_generator",
+   "func_addr": "0x9a70",
+   "addr": "0x9d14",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "lan_wan_conflict_restart_dhttpd",
+   "func_addr": "0x9d44",
+   "addr": "0x9d98",
+   "sink": "doSystemCmd",
+   "args": {
+    "r0": "killall -9 dhttpd",
+    "r3": "killall -9 dhttpd"
+   }
+  },
+  {
+   "func": "lan_wan_conflict_restart_dhttpd",
+   "func_addr": "0x9d44",
+   "addr": "0x9dcc",
+   "sink": "doSystemCmd",
+   "args": {
+    "r0": "ifconfig %s down",
+    "r1": "br0:dname",
+    "r3": "br0:dname"
+   }
+  },
+  {
+   "func": "lan_wan_conflict_restart_dhttpd",
+   "func_addr": "0x9d44",
+   "addr": "0x9de8",
+   "sink": "doSystemCmd",
+   "args": {
+    "r0": "ifconfig %s up",
+    "r1": "br0:dname",
+    "r3": "br0:dname"
+   }
+  },
+  {
+   "func": "lan_wan_conflict_restart_dhttpd",
+   "func_addr": "0x9d44",
+   "addr": "0x9e0c",
+   "sink": "doSystemCmd",
+   "args": {
+    "r0": "ifconfig %s %s netmask 255.255.255.255",
+    "r1": "br0:dname"
+   }
+  },
+  {
+   "func": "lan_wan_conflict_restart_dhttpd",
+   "func_addr": "0x9d44",
+   "addr": "0x9e1c",
+   "sink": "doSystemCmd",
+   "args": {
+    "r0": "dhttpd &",
+    "r3": "dhttpd &"
+   }
+  },
+  {
+   "func": "mtd_open",
+   "func_addr": "0x9eb0",
+   "addr": "0x9fb8",
+   "sink": "snprintf",
+   "args": {
+    "r2": "/dev/mtd%d"
+   }
+  },
+  {
+   "func": "mtd_open",
+   "func_addr": "0x9eb0",
+   "addr": "0x9ff8",
+   "sink": "snprintf",
+   "args": {
+    "r2": "/dev/mtd/%d"
+   }
+  },
+  {
+   "func": "flash_write",
+   "func_addr": "0xa3d8",
+   "addr": "0xa6d4",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "write_mac_to_flash",
+   "func_addr": "0xb8ac",
+   "addr": "0xb9fc",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "init_web_from_flash",
+   "func_addr": "0xbd80",
+   "addr": "0xbf98",
+   "sink": "doSystemCmd",
+   "args": {
+    "r0": "/bin/lzma d %s %s && /bin/unmkpkg -u %s / > /dev/null ",
+    "r1": "/var/webfs.lzma",
+    "r2": "/var/webfs",
+    "r3": "/var/webfs"
+   }
+  },
+  {
+   "func": "init_webimage_from_flash",
+   "func_addr": "0xc040",
+   "addr": "0xc0d4",
+   "sink": "doSystemCmd",
+   "args": {
+    "r0": "tar -C %s -xvf %s",
+    "r1": "/webroot/images/webpush/",
+    "r2": "/var/webpicture.tar",
+    "r3": "/var/webpicture.tar"
+   }
+  },
+  {
+   "func": "init_webimage_from_flash",
+   "func_addr": "0xc040",
+   "addr": "0xc104",
+   "sink": "doSystemCmd",
+   "args": {
+    "r0": "cp %s%s* %s",
+    "r1": "/webroot/images/webpush/",
+    "r2": "webroot/images/webpush/",
+    "r3": "/webroot/images/webpush/"
+   }
+  },
+  {
+   "func": "init_webimage_from_flash",
+   "func_addr": "0xc040",
+   "addr": "0xc130",
+   "sink": "sprintf",
+   "args": {
+    "r1": "rm -rf %s%s",
+    "r2": "/webroot/images/webpush/",
+    "r3": "webroot"
+   }
+  },
+  {
+   "func": "init_webimage_from_flash",
+   "func_addr": "0xc040",
+   "addr": "0xc13c",
+   "sink": "doSystemCmd",
+   "args": {}
+  },
+  {
+   "func": "check_fw",
+   "func_addr": "0xd9b8",
+   "addr": "0xddec",
+   "sink": "doSystemCmd",
+   "args": {
+    "r0": "/bin/mv %s %s ",
+    "r1": "/etc/policy.cfg",
+    "r2": "/etc/policy.old",
+    "r3": "/etc/policy.old"
+   }
+  },
+  {
+   "func": "check_fw",
+   "func_addr": "0xd9b8",
+   "addr": "0xde14",
+   "sink": "doSystemCmd",
+   "args": {
+    "r0": "/bin/lzma d %s %s",
+    "r1": "/etc/policy.cfg.lzma",
+    "r2": "/etc/policy.cfg",
+    "r3": "/etc/policy.cfg"
+   }
+  },
+  {
+   "func": "check_fw_only",
+   "func_addr": "0xdf6c",
+   "addr": "0xe398",
+   "sink": "doSystemCmd",
+   "args": {
+    "r0": "/bin/mv %s %s ",
+    "r1": "/etc/policy.cfg",
+    "r2": "/etc/policy.old",
+    "r3": "/etc/policy.old"
+   }
+  },
+  {
+   "func": "check_fw_only",
+   "func_addr": "0xdf6c",
+   "addr": "0xe3c0",
+   "sink": "doSystemCmd",
+   "args": {
+    "r0": "/bin/lzma d %s %s",
+    "r1": "/etc/policy.cfg.lzma",
+    "r2": "/etc/policy.cfg",
+    "r3": "/etc/policy.cfg"
+   }
+  },
+  {
+   "func": "sub_e54c",
+   "func_addr": "0xe54c",
+   "addr": "0xe6ac",
+   "sink": "sprintf",
+   "args": {
+    "r1": "%x",
+    "r3": "%x"
+   }
+  },
+  {
+   "func": "sub_e54c",
+   "func_addr": "0xe54c",
+   "addr": "0xe6d8",
+   "sink": "sprintf",
+   "args": {
+    "r1": "%x"
+   }
+  },
+  {
+   "func": "init_inner_msg",
+   "func_addr": "0xef28",
+   "addr": "0xefa0",
+   "sink": "sprintf",
+   "args": {
+    "r1": "%s.%s",
+    "r2": "/var/inner_msg"
+   }
+  },
+  {
+   "func": "init_inner_msg",
+   "func_addr": "0xef28",
+   "addr": "0xf084",
+   "sink": "strncpy",
+   "args": {}
+  },
+  {
+   "func": "sub_f578",
+   "func_addr": "0xf578",
+   "addr": "0xf5d0",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "sub_f578",
+   "func_addr": "0xf578",
+   "addr": "0xf5ec",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "sub_f578",
+   "func_addr": "0xf578",
+   "addr": "0xf670",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "sub_f578",
+   "func_addr": "0xf578",
+   "addr": "0xf69c",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "getifaddrs",
+   "func_addr": "0x10084",
+   "addr": "0x10804",
+   "sink": "strncpy",
+   "args": {}
+  },
+  {
+   "func": "getifaddrs",
+   "func_addr": "0x10084",
+   "addr": "0x10884",
+   "sink": "memcpy",
+   "args": {}
+  },
+  {
+   "func": "getifaddrs",
+   "func_addr": "0x10084",
+   "addr": "0x109b0",
+   "sink": "strncpy",
+   "args": {}
+  },
+  {
+   "func": "sub_11210",
+   "func_addr": "0x11210",
+   "addr": "0x113c4",
+   "sink": "memcpy",
+   "args": {
+    "r1": "00:00:00:00:00:00",
+    "r3": "00:00:00:00:00:00"
+   }
+  },
+  {
+   "func": "sub_11210",
+   "func_addr": "0x11210",
+   "addr": "0x11430",
+   "sink": "sprintf",
+   "args": {
+    "r1": "%d;%s;%s;%s"
+   }
+  },
+  {
+   "func": "sub_11210",
+   "func_addr": "0x11210",
+   "addr": "0x1144c",
+   "sink": "sprintf",
+   "args": {
+    "r1": "bandwidth.mode.list%d",
+    "r3": "bandwidth.mode.list%d"
+   }
+  },
+  {
+   "func": "sub_11210",
+   "func_addr": "0x11210",
+   "addr": "0x11470",
+   "sink": "sprintf",
+   "args": {
+    "r1": "%s;1;0;0;1;%s;%s"
+   }
+  },
+  {
+   "func": "sub_11210",
+   "func_addr": "0x11210",
+   "addr": "0x114cc",
+   "sink": "snprintf",
+   "args": {
+    "r2": "%d"
+   }
+  },
+  {
+   "func": "sub_11210",
+   "func_addr": "0x11210",
+   "addr": "0x11534",
+   "sink": "memcpy",
+   "args": {
+    "r1": ",",
+    "r3": ","
+   }
+  },
+  {
+   "func": "sub_11210",
+   "func_addr": "0x11210",
+   "addr": "0x11554",
+   "sink": "snprintf",
+   "args": {
+    "r2": "%d"
+   }
+  },
+  {
+   "func": "sub_11210",
+   "func_addr": "0x11210",
+   "addr": "0x11568",
+   "sink": "strcat",
+   "args": {}
+  },
+  {
+   "func": "sub_115b8",
+   "func_addr": "0x115b8",
+   "addr": "0x11770",
+   "sink": "snprintf",
+   "args": {
+    "r2": "bandwidth.mode.list%d"
+   }
+  },
+  {
+   "func": "sub_115b8",
+   "func_addr": "0x115b8",
+   "addr": "0x11884",
+   "sink": "sprintf",
+   "args": {
+    "r1": "%d",
+    "r3": "%d"
+   }
+  },
+  {
+   "func": "sub_115b8",
+   "func_addr": "0x115b8",
+   "addr": "0x11938",
+   "sink": "snprintf",
+   "args": {
+    "r2": "%s%s"
+   }
+  },
+  {
+   "func": "sub_115b8",
+   "func_addr": "0x115b8",
+   "addr": "0x1195c",
+   "sink": "snprintf",
+   "args": {
+    "r2": "%s"
+   }
+  },
+  {
+   "func": "initIpAddrInfo",
+   "func_addr": "0x11df8",
+   "addr": "0x11f44",
+   "sink": "memcpy",
+   "args": {
+    "r1": "1",
+    "r3": "1"
+   }
+  },
+  {
+   "func": "initIpAddrInfo",
+   "func_addr": "0x11df8",
+   "addr": "0x11f6c",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "initIpAddrInfo",
+   "func_addr": "0x11df8",
+   "addr": "0x11fdc",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "initIpAddrInfo",
+   "func_addr": "0x11df8",
+   "addr": "0x127b8",
+   "sink": "memcpy",
+   "args": {
+    "r1": "0.0.0.0",
+    "r3": "0.0.0.0"
+   }
+  },
+  {
+   "func": "initIpAddrInfo",
+   "func_addr": "0x11df8",
+   "addr": "0x12830",
+   "sink": "memcpy",
+   "args": {
+    "r1": "255.255.255.0",
+    "r3": "255.255.255.0"
+   }
+  },
+  {
+   "func": "initIpAddrInfo",
+   "func_addr": "0x11df8",
+   "addr": "0x12a50",
+   "sink": "memcpy",
+   "args": {
+    "r1": "1",
+    "r3": "1"
+   }
+  },
+  {
+   "func": "ifaddrs_ip_increase",
+   "func_addr": "0x12e24",
+   "addr": "0x12f48",
+   "sink": "strncpy",
+   "args": {}
+  },
+  {
+   "func": "ifaddrs_ip_increase",
+   "func_addr": "0x12e24",
+   "addr": "0x131c4",
+   "sink": "strncpy",
+   "args": {}
+  },
+  {
+   "func": "check_ip_conflict",
+   "func_addr": "0x132dc",
+   "addr": "0x133ec",
+   "sink": "strncpy",
+   "args": {}
+  },
+  {
+   "func": "check_ip_conflict",
+   "func_addr": "0x132dc",
+   "addr": "0x1340c",
+   "sink": "strncpy",
+   "args": {}
+  },
+  {
+   "func": "check_ip_conflict",
+   "func_addr": "0x132dc",
+   "addr": "0x13488",
+   "sink": "strncpy",
+   "args": {}
+  },
+  {
+   "func": "check_ip_conflict",
+   "func_addr": "0x132dc",
+   "addr": "0x13560",
+   "sink": "strncpy",
+   "args": {}
+  },
+  {
+   "func": "check_ip_conflict",
+   "func_addr": "0x132dc",
+   "addr": "0x13594",
+   "sink": "strncpy",
+   "args": {}
+  },
+  {
+   "func": "check_ip_conflict",
+   "func_addr": "0x132dc",
+   "addr": "0x135f8",
+   "sink": "strncpy",
+   "args": {}
+  },
+  {
+   "func": "wan_lan_same_deal",
+   "func_addr": "0x1366c",
+   "addr": "0x13b14",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "wan_lan_same_deal",
+   "func_addr": "0x1366c",
+   "addr": "0x13bdc",
+   "sink": "sprintf",
+   "args": {
+    "r1": "op=%d",
+    "r3": "op=%d"
+   }
+  },
+  {
+   "func": "wan_lan_same_deal",
+   "func_addr": "0x1366c",
+   "addr": "0x13c08",
+   "sink": "sprintf",
+   "args": {
+    "r1": "op=%d,index=1",
+    "r3": "op=%d,index=1"
+   }
+  },
+  {
+   "func": "wan_lan_same_deal",
+   "func_addr": "0x1366c",
+   "addr": "0x13c6c",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "wan_lan_same_deal",
+   "func_addr": "0x1366c",
+   "addr": "0x13d90",
+   "sink": "sprintf",
+   "args": {
+    "r1": "%s.%s.%s.%s"
+   }
+  },
+  {
+   "func": "wan_lan_same_deal",
+   "func_addr": "0x1366c",
+   "addr": "0x13dc8",
+   "sink": "sprintf",
+   "args": {
+    "r1": "%s.%s.%s.%s"
+   }
+  },
+  {
+   "func": "wan_lan_same_deal",
+   "func_addr": "0x1366c",
+   "addr": "0x13e74",
+   "sink": "sprintf",
+   "args": {
+    "r1": "op=%d",
+    "r3": "op=%d"
+   }
+  },
+  {
+   "func": "wan_lan_same_deal",
+   "func_addr": "0x1366c",
+   "addr": "0x13ea0",
+   "sink": "sprintf",
+   "args": {
+    "r1": "op=%d,index=1",
+    "r3": "op=%d,index=1"
+   }
+  },
+  {
+   "func": "wan_lan_same_deal",
+   "func_addr": "0x1366c",
+   "addr": "0x13ec8",
+   "sink": "doSystemCmd",
+   "args": {
+    "r0": "cfm Post netctrl %d?op=%d",
+    "r3": "cfm Post netctrl %d?op=%d"
+   }
+  },
+  {
+   "func": "wan_lan_same_deal",
+   "func_addr": "0x1366c",
+   "addr": "0x13f0c",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "wan_lan_same_deal",
+   "func_addr": "0x1366c",
+   "addr": "0x14004",
+   "sink": "sprintf",
+   "args": {
+    "r1": "%s.%s.%s.%s-%s"
+   }
+  },
+  {
+   "func": "wan_lan_same_deal",
+   "func_addr": "0x1366c",
+   "addr": "0x14050",
+   "sink": "sprintf",
+   "args": {
+    "r1": "op=%d",
+    "r3": "op=%d"
+   }
+  },
+  {
+   "func": "wan_lan_same_deal",
+   "func_addr": "0x1366c",
+   "addr": "0x140a4",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "wan_lan_same_deal",
+   "func_addr": "0x1366c",
+   "addr": "0x140e4",
+   "sink": "strcpy",
+   "args": {}
+  },
+  {
+   "func": "bcm_ether_ntoa",
+   "func_addr": "0x14d00",
+   "addr": "0x14d8c",
+   "sink": "snprintf",
+   "args": {
+    "r2": "%02x:%02x:%02x:%02x:%02x:%02x"
+   }
+  },
+  {
+   "func": "bcm_ip_ntoa",
+   "func_addr": "0x14da8",
+   "addr": "0x14e0c",
+   "sink": "snprintf",
+   "args": {
+    "r2": "%d.%d.%d.%d"
+   }
+  },
+  {
+   "func": "prhex",
+   "func_addr": "0x1527c",
+   "addr": "0x15314",
+   "sink": "snprintf",
+   "args": {
+    "r2": "  %04d: "
+   }
+  },
+  {
+   "func": "prhex",
+   "func_addr": "0x1527c",
+   "addr": "0x1536c",
+   "sink": "snprintf",
+   "args": {
+    "r2": "%02x "
+   }
+  },
+  {
+   "func": "bcm_chipname",
+   "func_addr": "0x1546c",
+   "addr": "0x154d0",
+   "sink": "snprintf",
+   "args": {}
+  },
+  {
+   "func": "bcm_brev_str",
+   "func_addr": "0x154f0",
+   "addr": "0x15544",
+   "sink": "snprintf",
+   "args": {
+    "r2": "%d.%d"
+   }
+  },
+  {
+   "func": "bcm_brev_str",
+   "func_addr": "0x154f0",
+   "addr": "0x15590",
+   "sink": "snprintf",
+   "args": {}
+  },
+  {
+   "func": "bcmdumpfields",
+   "func_addr": "0x15678",
+   "addr": "0x156e8",
+   "sink": "snprintf",
+   "args": {}
+  },
+  {
+   "func": "bcm_mkiovar",
+   "func_addr": "0x15778",
+   "addr": "0x157d8",
+   "sink": "strncpy",
+   "args": {}
+  },
+  {
+   "func": "bcm_mkiovar",
+   "func_addr": "0x15778",
+   "addr": "0x157f4",
+   "sink": "memcpy",
+   "args": {}
+  }
+ ],
+ "plt_ok": true
+}

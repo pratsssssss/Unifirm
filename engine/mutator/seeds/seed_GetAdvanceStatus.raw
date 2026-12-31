@@ -1,0 +1,9 @@
+POST /goform/GetAdvanceStatus HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 269
+Connection: close
+Cookie: password=adminyxt1qw
+
+adv.ddns1.en=192.168.0.1&adv.qos.en=1&adv.staticroute.listnum=1&adv.upnp.en=1&adv.virtualser.listnum=1&iptv.enable=192.168.0.1&sys.powersleep.enable=1&sys.sched.led.type=0&sys.userpass=admin&ucloud.en=1&wan1.dmzen=1&wans.wanweben=1&wl2g.public.mode=0&wl5g.public.mode=0

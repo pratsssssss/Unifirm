@@ -1,0 +1,9 @@
+POST /goform/SetSchedLed HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 155
+Connection: close
+Cookie: password=adminyxt1qw
+
+nkgw.led.listnum=1&nkgw.led.offtime.list1=30&nkgw.led.ontime.list1=30&nkgw.led.state=1&sys.sched.led.closetype=0&sys.sched.led.time=30&sys.sched.led.type=0

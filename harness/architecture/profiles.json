@@ -1,0 +1,788 @@
+{
+  "schema_version": 2,
+  "profiles": [
+    {
+      "id": "arm32le",
+      "description": "ARM32 little-endian EABI5 using the validated uClibc runtime.",
+      "elf": {
+        "elf_class": 32,
+        "endianness": "little",
+        "machine": 40,
+        "file_types": [
+          2,
+          3
+        ],
+        "abi": "eabi5",
+        "float_abi": "unspecified"
+      },
+      "qemu_cpu_target": "arm",
+      "runner_env": "SAPTANG_AFL_PATH_ARM32",
+      "runtime": {
+        "kind": "sysroot-if-dynamic",
+        "prefix_env": "SAPTANG_ARM32_SYSROOT",
+        "interpreter": "/lib/ld-uClibc.so.0",
+        "required_files": [
+          "lib/libc.so.0"
+        ]
+      },
+      "build_profile": "arm"
+    },
+    {
+      "id": "mips32le-r1-o32-static",
+      "description": "Static MIPS32LE Release 1/o32 profile for the validated soft and 32-bit-FPU variants.",
+      "runner_family": "mips32le",
+      "elf": {
+        "elf_class": 32,
+        "endianness": "little",
+        "machine": 8,
+        "file_types": [
+          2
+        ]
+      },
+      "qemu_cpu_target": "mipsel",
+      "runner_env": "SAPTANG_AFL_PATH_MIPS32LE",
+      "runtime": {
+        "kind": "static-only"
+      },
+      "build_profile": "mipsel",
+      "linking": "static",
+      "elf_variants": [
+        {
+          "abi": "o32",
+          "isa": "mips32r1",
+          "float_abi": "soft",
+          "mips_gpr_size": 1,
+          "mips_cpr1_size": 0,
+          "mips_cpr2_size": 0
+        },
+        {
+          "abi": "o32",
+          "isa": "mips32r1",
+          "float_abi": "double",
+          "mips_gpr_size": 1,
+          "mips_cpr1_size": 1,
+          "mips_cpr2_size": 0
+        }
+      ],
+      "runner_manifest": {
+        "architecture": "mips",
+        "elf_class": 32,
+        "endianness": "little",
+        "isa": [
+          "mips32r1"
+        ],
+        "abi": [
+          "o32"
+        ],
+        "float_abi": [
+          "soft",
+          "double"
+        ],
+        "elf_types": [
+          2
+        ],
+        "linking": [
+          "static"
+        ]
+      }
+    },
+    {
+      "id": "mips32le-r2-o32-static",
+      "description": "Static MIPS32LE o32 smoke-compatible profile; only listed ISA/FP tuples are validated.",
+      "runner_family": "mips32le",
+      "elf": {
+        "elf_class": 32,
+        "endianness": "little",
+        "machine": 8,
+        "file_types": [
+          2
+        ]
+      },
+      "qemu_cpu_target": "mipsel",
+      "runner_env": "SAPTANG_AFL_PATH_MIPS32LE",
+      "runtime": {
+        "kind": "static-only"
+      },
+      "build_profile": "mipsel",
+      "linking": "static",
+      "elf_variants": [
+        {
+          "abi": "o32",
+          "isa": "mips32r2",
+          "float_abi": "soft",
+          "mips_gpr_size": 1,
+          "mips_cpr1_size": 0,
+          "mips_cpr2_size": 0
+        },
+        {
+          "abi": "o32",
+          "isa": "mips32r2",
+          "float_abi": "double",
+          "mips_gpr_size": 1,
+          "mips_cpr1_size": 1,
+          "mips_cpr2_size": 0
+        },
+        {
+          "abi": "o32",
+          "isa": "mips32r2",
+          "float_abi": "single",
+          "mips_gpr_size": 1,
+          "mips_cpr1_size": 1,
+          "mips_cpr2_size": 0
+        },
+        {
+          "abi": "o32",
+          "isa": "mips32r2",
+          "float_abi": "fpxx",
+          "mips_gpr_size": 1,
+          "mips_cpr1_size": 1,
+          "mips_cpr2_size": 0
+        }
+      ],
+      "runner_manifest": {
+        "architecture": "mips",
+        "elf_class": 32,
+        "endianness": "little",
+        "isa": [
+          "mips32r2"
+        ],
+        "abi": [
+          "o32"
+        ],
+        "float_abi": [
+          "soft",
+          "double",
+          "single",
+          "fpxx"
+        ],
+        "elf_types": [
+          2
+        ],
+        "linking": [
+          "static"
+        ]
+      }
+    },
+    {
+      "id": "mips32le-r2-o32-dynamic",
+      "description": "Dynamic MIPS32LE o32 R2/double-FP target using a validated Debian cross sysroot; ET_EXEC and dynamic PIE are accepted.",
+      "runner_family": "mips32le",
+      "elf": {
+        "elf_class": 32,
+        "endianness": "little",
+        "machine": 8,
+        "file_types": [
+          2,
+          3
+        ]
+      },
+      "qemu_cpu_target": "mipsel",
+      "runner_env": "SAPTANG_AFL_PATH_MIPS32LE",
+      "runtime": {
+        "kind": "mips-sysroot",
+        "prefix_env": "SAPTANG_MIPS32LE_SYSROOT",
+        "interpreter": "/lib/ld.so.1",
+        "library_paths": [
+          "/lib",
+          "/usr/lib"
+        ],
+        "abi": [
+          "o32"
+        ],
+        "isa": [
+          "mips32r2"
+        ],
+        "float_abi": [
+          "fpxx"
+        ]
+      },
+      "build_profile": "mipsel",
+      "linking": "dynamic",
+      "elf_variants": [
+        {
+          "abi": "o32",
+          "isa": "mips32r2",
+          "float_abi": "fpxx",
+          "mips_gpr_size": 1,
+          "mips_cpr1_size": 1,
+          "mips_cpr2_size": 0
+        }
+      ],
+      "runner_manifest": {
+        "architecture": "mips",
+        "elf_class": 32,
+        "endianness": "little",
+        "isa": [
+          "mips32r2"
+        ],
+        "abi": [
+          "o32"
+        ],
+        "float_abi": [
+          "fpxx"
+        ],
+        "elf_types": [
+          2,
+          3
+        ],
+        "linking": [
+          "dynamic"
+        ]
+      }
+    },
+    {
+      "id": "mips32le-r2-o32-mips16-soft-dynamic",
+      "description": "OpenWrt MIPS32LE Release 2/o32 MIPS16 soft-float dynamic targets using the firmware musl sysroot; validated with AFL++ QEMU on jsonfilter.",
+      "runner_family": "mips32le",
+      "elf": {
+        "elf_class": 32,
+        "endianness": "little",
+        "machine": 8,
+        "file_types": [
+          2
+        ]
+      },
+      "qemu_cpu_target": "mipsel",
+      "runner_env": "SAPTANG_AFL_PATH_MIPS32LE",
+      "runtime": {
+        "kind": "mips-sysroot",
+        "prefix_env": "SAPTANG_MIPS32LE_SYSROOT",
+        "interpreter": "/lib/ld-musl-mipsel-sf.so.1",
+        "library_paths": [
+          "/lib",
+          "/usr/lib"
+        ],
+        "abi": [
+          "o32"
+        ],
+        "isa": [
+          "mips32r2"
+        ],
+        "float_abi": [
+          "soft"
+        ]
+      },
+      "build_profile": "mipsel",
+      "linking": "dynamic",
+      "validated_mips_ases": {
+        "eflags": 67108864,
+        "isa_extension": 0,
+        "abi_flags": 1024
+      },
+      "elf_variants": [
+        {
+          "abi": "o32",
+          "isa": "mips32r2",
+          "float_abi": "soft",
+          "mips_gpr_size": 1,
+          "mips_cpr1_size": 0,
+          "mips_cpr2_size": 0,
+          "mips_eflags_ase": 67108864,
+          "mips_isa_ext": 0,
+          "mips_ases": 1024
+        }
+      ],
+      "runner_manifest": {
+        "architecture": "mips",
+        "elf_class": 32,
+        "endianness": "little",
+        "isa": [
+          "mips32r2"
+        ],
+        "abi": [
+          "o32"
+        ],
+        "float_abi": [
+          "soft"
+        ],
+        "elf_types": [
+          2
+        ],
+        "linking": [
+          "dynamic"
+        ],
+        "mips_eflags_ase": [
+          67108864
+        ],
+        "mips_isa_extensions": [
+          0
+        ],
+        "mips_abi_flags_ases": [
+          1024
+        ]
+      }
+    },
+    {
+      "id": "mips32le-r2-o32-mips16-soft-pie",
+      "description": "OpenWrt MIPS32LE Release 2/o32 MIPS16 soft-float position-independent executables (ET_DYN with PT_INTERP) on the firmware musl sysroot; same runtime/ABI/ASE validation as mips32le-r2-o32-mips16-soft-dynamic, only the ELF type differs. Validated with the AFL++ QEMU runner on dnsmasq and uhttpd (loaded at the runner's PIE base; crash PCs are made module-relative from the guest maps, triage/reporting/finalize.py). Used by the network-service targets (harness/architecture/targets.py).",
+      "runner_family": "mips32le",
+      "elf": {
+        "elf_class": 32,
+        "endianness": "little",
+        "machine": 8,
+        "file_types": [
+          3
+        ]
+      },
+      "qemu_cpu_target": "mipsel",
+      "runner_env": "SAPTANG_AFL_PATH_MIPS32LE",
+      "runtime": {
+        "kind": "mips-sysroot",
+        "prefix_env": "SAPTANG_MIPS32LE_SYSROOT",
+        "interpreter": "/lib/ld-musl-mipsel-sf.so.1",
+        "library_paths": [
+          "/lib",
+          "/usr/lib"
+        ],
+        "abi": [
+          "o32"
+        ],
+        "isa": [
+          "mips32r2"
+        ],
+        "float_abi": [
+          "soft"
+        ]
+      },
+      "build_profile": "mipsel",
+      "linking": "dynamic",
+      "validated_mips_ases": {
+        "eflags": 67108864,
+        "isa_extension": 0,
+        "abi_flags": 1024
+      },
+      "elf_variants": [
+        {
+          "abi": "o32",
+          "isa": "mips32r2",
+          "float_abi": "soft",
+          "mips_gpr_size": 1,
+          "mips_cpr1_size": 0,
+          "mips_cpr2_size": 0,
+          "mips_eflags_ase": 67108864,
+          "mips_isa_ext": 0,
+          "mips_ases": 1024
+        }
+      ],
+      "runner_manifest": {
+        "architecture": "mips",
+        "elf_class": 32,
+        "endianness": "little",
+        "isa": [
+          "mips32r2"
+        ],
+        "abi": [
+          "o32"
+        ],
+        "float_abi": [
+          "soft"
+        ],
+        "elf_types": [
+          3
+        ],
+        "linking": [
+          "dynamic"
+        ],
+        "mips_eflags_ase": [
+          67108864
+        ],
+        "mips_isa_extensions": [
+          0
+        ],
+        "mips_abi_flags_ases": [
+          1024
+        ]
+      },
+      "pie": true
+    },
+    {
+      "id": "mips32be-r2-o32-static",
+      "description": "Static MIPS32BE R2/o32 profile for the validated soft, FPXX, and single-float variants.",
+      "runner_family": "mips32be",
+      "elf": {
+        "elf_class": 32,
+        "endianness": "big",
+        "machine": 8,
+        "file_types": [
+          2
+        ]
+      },
+      "qemu_cpu_target": "mips",
+      "runner_env": "SAPTANG_AFL_PATH_MIPS32BE",
+      "runtime": {
+        "kind": "static-only"
+      },
+      "build_profile": "mips",
+      "linking": "static",
+      "elf_variants": [
+        {
+          "abi": "o32",
+          "isa": "mips32r2",
+          "float_abi": "soft",
+          "mips_gpr_size": 1,
+          "mips_cpr1_size": 0,
+          "mips_cpr2_size": 0
+        },
+        {
+          "abi": "o32",
+          "isa": "mips32r2",
+          "float_abi": "fpxx",
+          "mips_gpr_size": 1,
+          "mips_cpr1_size": 1,
+          "mips_cpr2_size": 0
+        },
+        {
+          "abi": "o32",
+          "isa": "mips32r2",
+          "float_abi": "single",
+          "mips_gpr_size": 1,
+          "mips_cpr1_size": 1,
+          "mips_cpr2_size": 0
+        }
+      ],
+      "runner_manifest": {
+        "architecture": "mips",
+        "elf_class": 32,
+        "endianness": "big",
+        "isa": [
+          "mips32r2"
+        ],
+        "abi": [
+          "o32"
+        ],
+        "float_abi": [
+          "soft",
+          "fpxx",
+          "single"
+        ],
+        "elf_types": [
+          2
+        ],
+        "linking": [
+          "static"
+        ]
+      }
+    },
+    {
+      "id": "mips32be-r2-o32-mips16-soft-dynamic",
+      "description": "MIPS32BE Release 2/o32 MIPS16 soft-float ET_EXEC targets using a firmware musl sysroot; validated with AFL++ QEMU instrumentation.",
+      "runner_family": "mips32be",
+      "elf": {
+        "elf_class": 32,
+        "endianness": "big",
+        "machine": 8,
+        "file_types": [
+          2
+        ]
+      },
+      "qemu_cpu_target": "mips",
+      "runner_env": "SAPTANG_AFL_PATH_MIPS32BE",
+      "runtime": {
+        "kind": "mips-sysroot",
+        "prefix_env": "SAPTANG_MIPS32BE_SYSROOT",
+        "interpreter": "/lib/ld-musl-mips-sf.so.1",
+        "library_paths": [
+          "/lib",
+          "/usr/lib"
+        ],
+        "abi": [
+          "o32"
+        ],
+        "isa": [
+          "mips32r2"
+        ],
+        "float_abi": [
+          "soft"
+        ]
+      },
+      "build_profile": "mips",
+      "linking": "dynamic",
+      "validated_mips_ases": {
+        "eflags": 67108864,
+        "isa_extension": 0,
+        "abi_flags": 1024
+      },
+      "elf_variants": [
+        {
+          "abi": "o32",
+          "isa": "mips32r2",
+          "float_abi": "soft",
+          "mips_gpr_size": 1,
+          "mips_cpr1_size": 0,
+          "mips_cpr2_size": 0,
+          "mips_eflags_ase": 67108864,
+          "mips_isa_ext": 0,
+          "mips_ases": 1024
+        }
+      ],
+      "runner_manifest": {
+        "architecture": "mips",
+        "elf_class": 32,
+        "endianness": "big",
+        "isa": [
+          "mips32r2"
+        ],
+        "abi": [
+          "o32"
+        ],
+        "float_abi": [
+          "soft"
+        ],
+        "elf_types": [
+          2
+        ],
+        "linking": [
+          "dynamic"
+        ],
+        "mips_eflags_ase": [
+          67108864
+        ],
+        "mips_isa_extensions": [
+          0
+        ],
+        "mips_abi_flags_ases": [
+          1024
+        ]
+      },
+      "runner_manifest_compatibility": {
+        "profile_id": "mips32be-r2-o32-static",
+        "runner_sha256": "550b82cf8eda89d41d4e5d4b60cba35e722c30456584768d965f5a04298034cb",
+        "afl_commit": "c340a022e2546488c15f85593d0f37e30eeaab3a",
+        "qemuafl_commit": "ef1cd9a8cb1522c918faab42805216f9a4054dda",
+        "qemu_cpu_target": "mips"
+      }
+    },
+    {
+      "id": "mips32be-r2-o32-mips16-soft-pie",
+      "description": "OpenWrt MIPS32BE Release 2/o32 MIPS16 soft-float position-independent executables (ET_DYN with PT_INTERP) on the firmware musl sysroot; same runtime/ABI/ASE validation as mips32be-r2-o32-mips16-soft-dynamic, only the ELF type differs. Validated with the AFL++ QEMU runner on dnsmasq and uhttpd (loaded at the runner's PIE base; crash PCs are made module-relative from the guest maps, triage/reporting/finalize.py). Used by the network-service targets (harness/architecture/targets.py).",
+      "runner_family": "mips32be",
+      "elf": {
+        "elf_class": 32,
+        "endianness": "big",
+        "machine": 8,
+        "file_types": [
+          3
+        ]
+      },
+      "qemu_cpu_target": "mips",
+      "runner_env": "SAPTANG_AFL_PATH_MIPS32BE",
+      "runtime": {
+        "kind": "mips-sysroot",
+        "prefix_env": "SAPTANG_MIPS32BE_SYSROOT",
+        "interpreter": "/lib/ld-musl-mips-sf.so.1",
+        "library_paths": [
+          "/lib",
+          "/usr/lib"
+        ],
+        "abi": [
+          "o32"
+        ],
+        "isa": [
+          "mips32r2"
+        ],
+        "float_abi": [
+          "soft"
+        ]
+      },
+      "build_profile": "mips",
+      "linking": "dynamic",
+      "validated_mips_ases": {
+        "eflags": 67108864,
+        "isa_extension": 0,
+        "abi_flags": 1024
+      },
+      "elf_variants": [
+        {
+          "abi": "o32",
+          "isa": "mips32r2",
+          "float_abi": "soft",
+          "mips_gpr_size": 1,
+          "mips_cpr1_size": 0,
+          "mips_cpr2_size": 0,
+          "mips_eflags_ase": 67108864,
+          "mips_isa_ext": 0,
+          "mips_ases": 1024
+        }
+      ],
+      "runner_manifest": {
+        "architecture": "mips",
+        "elf_class": 32,
+        "endianness": "big",
+        "isa": [
+          "mips32r2"
+        ],
+        "abi": [
+          "o32"
+        ],
+        "float_abi": [
+          "soft"
+        ],
+        "elf_types": [
+          3
+        ],
+        "linking": [
+          "dynamic"
+        ],
+        "mips_eflags_ase": [
+          67108864
+        ],
+        "mips_isa_extensions": [
+          0
+        ],
+        "mips_abi_flags_ases": [
+          1024
+        ]
+      },
+      "pie": true
+    },
+    {
+      "id": "mips32le-recognized",
+      "description": "MIPS32LE ELF configurations identified by metadata but without a validated execution capability.",
+      "recognition_only": true,
+      "elf": {
+        "elf_class": 32,
+        "endianness": "little",
+        "machine": 8
+      },
+      "recognized_values": {
+        "file_type": [
+          2,
+          3
+        ],
+        "abi": [
+          "unspecified",
+          "o32",
+          "o64",
+          "eabi32",
+          "eabi64",
+          "n32",
+          null
+        ],
+        "isa": [
+          "mips32r1",
+          "mips32r2",
+          "mips32r6",
+          "mips64",
+          "mips64r2",
+          "mips64r6",
+          null
+        ],
+        "float_abi": [
+          "any",
+          "double",
+          "single",
+          "soft",
+          "old64",
+          "fpxx",
+          "fp64",
+          "fp64a",
+          null
+        ]
+      }
+    },
+    {
+      "id": "mips32be-recognized",
+      "description": "MIPS32BE ELF configurations identified by metadata but without a validated execution capability.",
+      "recognition_only": true,
+      "elf": {
+        "elf_class": 32,
+        "endianness": "big",
+        "machine": 8
+      },
+      "recognized_values": {
+        "file_type": [
+          2,
+          3
+        ],
+        "abi": [
+          "unspecified",
+          "o32",
+          "o64",
+          "eabi32",
+          "eabi64",
+          "n32",
+          null
+        ],
+        "isa": [
+          "mips32r1",
+          "mips32r2",
+          "mips32r6",
+          "mips64",
+          "mips64r2",
+          "mips64r6",
+          null
+        ],
+        "float_abi": [
+          "any",
+          "double",
+          "single",
+          "soft",
+          "old64",
+          "fpxx",
+          "fp64",
+          "fp64a",
+          null
+        ]
+      }
+    },
+    {
+      "id": "mips32be-r1-o32-static",
+      "description": "Static MIPS32BE Release 1/o32 profile for validated soft and FP32 variants.",
+      "runner_family": "mips32be",
+      "elf": {
+        "elf_class": 32,
+        "endianness": "big",
+        "machine": 8,
+        "file_types": [
+          2
+        ]
+      },
+      "qemu_cpu_target": "mips",
+      "runner_env": "SAPTANG_AFL_PATH_MIPS32BE",
+      "runtime": {
+        "kind": "static-only"
+      },
+      "build_profile": "mips",
+      "linking": "static",
+      "elf_variants": [
+        {
+          "abi": "o32",
+          "isa": "mips32r1",
+          "float_abi": "soft",
+          "mips_gpr_size": 1,
+          "mips_cpr1_size": 0,
+          "mips_cpr2_size": 0
+        },
+        {
+          "abi": "o32",
+          "isa": "mips32r1",
+          "float_abi": "double",
+          "mips_gpr_size": 1,
+          "mips_cpr1_size": 1,
+          "mips_cpr2_size": 0
+        }
+      ],
+      "runner_manifest": {
+        "architecture": "mips",
+        "elf_class": 32,
+        "endianness": "big",
+        "isa": [
+          "mips32r1"
+        ],
+        "abi": [
+          "o32"
+        ],
+        "float_abi": [
+          "soft",
+          "double"
+        ],
+        "elf_types": [
+          2
+        ],
+        "linking": [
+          "static"
+        ]
+      }
+    }
+  ]
+}

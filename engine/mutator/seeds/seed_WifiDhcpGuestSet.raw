@@ -1,0 +1,9 @@
+POST /goform/WifiDhcpGuestSet HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 284
+Connection: close
+Cookie: password=adminyxt1qw
+
+wl.guest.dhcps_dns1=192.168.0.1&wl.guest.dhcps_dns2=192.168.0.1&wl.guest.dhcps_enable=1&wl.guest.dhcps_ip=192.168.0.1&wl.guest.dhcps_ipend=192.168.0.1&wl.guest.dhcps_ipstart=192.168.0.1&wl.guest.dhcps_lease=1&wl.guest.dhcps_mask=255.255.255.0&wl2g.public.enable=1&wl5g.public.enable=1

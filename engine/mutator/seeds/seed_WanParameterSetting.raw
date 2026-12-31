@@ -1,0 +1,9 @@
+POST /goform/WanParameterSetting HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 11
+Connection: close
+Cookie: password=adminyxt1qw
+
+wans.flag=1

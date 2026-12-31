@@ -1,0 +1,9 @@
+POST /goform/SetAutoQosInfo HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 29
+Connection: close
+Cookie: password=adminyxt1qw
+
+qos.auto.en=1&qos.auto.mode=0

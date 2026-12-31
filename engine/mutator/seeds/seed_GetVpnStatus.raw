@@ -1,0 +1,9 @@
+POST /goform/GetVpnStatus HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 120
+Connection: close
+Cookie: password=adminyxt1qw
+
+vpn.cli.l2tpEnable=1&vpn.cli.pptpEnable=1&vpn.ser.pptpdEnable=1&wan1.connecttype=0&wl2g.public.mode=0&wl5g.public.mode=0

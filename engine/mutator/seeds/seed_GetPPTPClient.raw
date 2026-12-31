@@ -1,0 +1,9 @@
+POST /goform/GetPPTPClient HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 355
+Connection: close
+Cookie: password=adminyxt1qw
+
+vpn.cli.l2tpEnable=1&vpn.cli.l2tpPPW=1&vpn.cli.l2tpPUN=1&vpn.cli.l2tpnetmsk=1&vpn.cli.l2tpnetseg=1&vpn.cli.l2tpservIP=192.168.0.1&vpn.cli.l2tpwanid=1&vpn.cli.pptpEnable=1&vpn.cli.pptpMPPE=1&vpn.cli.pptpMPPE.op=1&vpn.cli.pptpPPW=1&vpn.cli.pptpPUN=1&vpn.cli.pptpnetmsk=1&vpn.cli.pptpnetseg=1&vpn.cli.pptpservIP=192.168.0.1&vpn.cli.pptpwanid=1&vpn.cli.type=0

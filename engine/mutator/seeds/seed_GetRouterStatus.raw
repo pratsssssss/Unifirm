@@ -1,0 +1,9 @@
+POST /goform/GetRouterStatus HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 65
+Connection: close
+Cookie: password=adminyxt1qw
+
+cgi_debug=1&wans.flag=1&wl2g.public.enable=1&wl5g.public.enable=1

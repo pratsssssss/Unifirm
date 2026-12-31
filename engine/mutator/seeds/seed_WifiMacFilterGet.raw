@@ -1,0 +1,9 @@
+POST /goform/WifiMacFilterGet HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 197
+Connection: close
+Cookie: password=adminyxt1qw
+
+wl2g.ssidxx.maclist_num=Tenda_2024&wl2g.ssidxx.maclistyy=Tenda_2024&wl2g.ssidxx.macmode=Tenda_2024&wl5g.ssidxx.maclist_num=Tenda_2024&wl5g.ssidxx.maclistyy=Tenda_2024&wl5g.ssidxx.macmode=Tenda_2024

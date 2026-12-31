@@ -1,0 +1,9 @@
+POST /goform/WifiConfigGet HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 65
+Connection: close
+Cookie: password=adminyxt1qw
+
+wl2g.bss.wps.basic_have_config=1&wl5g.bss.wps.basic_have_config=1

@@ -1,0 +1,9 @@
+POST /goform/TendaGetGuestDhcpClients HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 41
+Connection: close
+Cookie: password=adminyxt1qw
+
+dhcps.gst.1.en=1&dhcps.gst.1.leasetime=30

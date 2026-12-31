@@ -1,0 +1,15 @@
+# run output and local state (never committed)
+Output/
+dashboard/.venv/
+dashboard/data/
+dashboard/frontend/node_modules/
+__pycache__/
+*.pyc
+# the LLM model (about 400 MB): fetched once by engine/llm_seeds/setup.sh
+engine/llm_seeds/model/
+# llama.cpp CPU build (about 60 MB): fetched/built once by engine/llm_seeds/setup.sh
+engine/llm_seeds/tools/
+# source material for the README (the committed copies live under docs/images/)
+/demo.mp4
+/image.png
+dashboard-server.log

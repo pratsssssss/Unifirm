@@ -1,0 +1,9 @@
+POST /goform/GetSysToolDDNS HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 133
+Connection: close
+Cookie: password=adminyxt1qw
+
+adv.ddns1.domain=192.168.0.1&adv.ddns1.en=192.168.0.1&adv.ddns1.pwd=192.168.0.1&adv.ddns1.type=192.168.0.1&adv.ddns1.user=192.168.0.1

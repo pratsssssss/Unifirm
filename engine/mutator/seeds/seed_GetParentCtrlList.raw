@@ -1,0 +1,9 @@
+POST /goform/GetParentCtrlList HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 31
+Connection: close
+Cookie: password=adminyxt1qw
+
+cgi_debug=1&parent.control.id=1

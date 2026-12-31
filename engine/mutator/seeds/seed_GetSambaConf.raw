@@ -1,0 +1,9 @@
+POST /goform/GetSambaConf HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 254
+Connection: close
+Cookie: password=adminyxt1qw
+
+extra_chkHz=1&sys.mode=0&usb.ftp.charset=1&usb.ftp.port=8080&usb.ftp.remote.acess=1&usb.ftp.remote.port=8080&usb.samba.guest.acess=1&usb.samba.guest.pwd=1&usb.samba.guest.user=admin&usb.samba.pwd=1&wan1.connecttype=0&wl2g.public.mode=0&wl5g.public.mode=0

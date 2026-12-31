@@ -1,0 +1,140 @@
+# STATE-GATE resolver output -- Tenda AC15 /bin/httpd
+# runtime key = static key after xx->index (sub_8f3d4) and .extra.->.ssid0. (cfmd alias)
+# columns: ENDPOINT  SINK_ADDR  VIA  RUNTIME_KEY  <= GATE(key op value [& ...])
+
+# gated endpoints: 12
+# total gated getter sinks: 91
+
+# ---- gate predicate summary (RUNTIME keys) ----
+#   AddMacfilterRule   : cgi_debug == 'on'  ||  wl2g.public.enable == '1'  ||  wl5g.public.enable == '1'
+#   AdvGetLanIp        : wans.flag == '2'
+#   DelMacfilterRule   : wl2g.public.enable != '1'  ||  wl5g.public.enable == '1'
+#   GetPPTPClient      : vpn.cli.type == 'l2tp'  ||  vpn.cli.type == 'pptp'
+#   GetPPTPServer      : wans.flag == '2'
+#   GetParentCtrlList  : cgi_debug == 'on'
+#   GetRouteStatic     : wans.flag > '1'
+#   GetSambaConf       : extra_chkHz != '0'
+#   SetMacFilterCfg    : cgi_debug == 'on'  ||  wl2g.public.enable == '1'  ||  wl5g.public.enable == '1'
+#   WifiBasicGet       : wl2g.ssid0.security == 'wep'  ||  wl2g.ssid0.security == 'wpapsk'  ||  wl5g.ssid0.security == 'wep'  ||  wl5g.ssid0.security == 'wpapsk'
+#   WifiClientList     : wl5g.public.enable != '0'
+#   WifiClientListAll  : wl2g.public.enable != '0'
+
+# ---- STATEFUL reconciliation (execution-resolved ground truth) ----
+#   AGREE = my ungated runtime key also seen at STATEFUL's GetValue leaf;
+#   EXTEND = gated key beyond STATEFUL's default-path reach (the point of this layer).
+
+== AddMacfilterRule  (/goform/AddMacfilterRule)  handler=formAddMacfilterRule ==
+  0xc3e64    GetValue   cgi_debug                          <= cgi_debug == 'on'
+  0xc3ff4    GetValue   cgi_debug                          <= cgi_debug == 'on'
+  0xc40f4    GetValue   cgi_debug                          <= cgi_debug == 'on'
+  0xc41cc    GetValue   wl2g.public.enable                 <= cgi_debug == 'on'
+  0xc423c    GetValue   cgi_debug                          <= cgi_debug == 'on' & wl2g.public.enable == '1'
+  0xc4328    GetValue   wl5g.public.enable                 <= cgi_debug == 'on'
+  0xc4398    GetValue   cgi_debug                          <= cgi_debug == 'on' & wl5g.public.enable == '1'
+
+== AdvGetLanIp  (/goform/AdvGetLanIp)  handler=formAdvGetLanIp ==
+  0x55088    GetValue   wan2.connecttype                   <= wans.flag == '2'
+  0x55170    GetValue   cgi_debug                          <= wans.flag == '2'
+
+== DelMacfilterRule  (/goform/DelMacfilterRule)  handler=formDelMacfilterRule ==
+  0xc54ac    GetValue   cgi_debug                          <= wl2g.public.enable != '1'
+  0xc5708    GetValue   cgi_debug                          <= wl5g.public.enable == '1'
+
+== GetPPTPClient  (/goform/GetPPTPClient)  handler=formGetPPTPClient ==
+  0xba818    GetValue   vpn.cli.pptpEnable                 <= vpn.cli.type == 'pptp'
+  0xba830    GetValue   vpn.cli.pptpwanid                  <= vpn.cli.type == 'pptp'
+  0xba848    GetValue   vpn.cli.pptpMPPE                   <= vpn.cli.type == 'pptp'
+  0xba860    GetValue   vpn.cli.pptpMPPE.op                <= vpn.cli.type == 'pptp'
+  0xba878    GetValue   vpn.cli.pptpPUN                    <= vpn.cli.type == 'pptp'
+  0xba890    GetValue   vpn.cli.pptpPPW                    <= vpn.cli.type == 'pptp'
+  0xba8a8    GetValue   vpn.cli.pptpservIP                 <= vpn.cli.type == 'pptp'
+  0xba8c0    GetValue   vpn.cli.pptpnetseg                 <= vpn.cli.type == 'pptp'
+  0xba8d8    GetValue   vpn.cli.pptpnetmsk                 <= vpn.cli.type == 'pptp'
+  0xbac30    GetValue   vpn.cli.l2tpEnable                 <= vpn.cli.type == 'l2tp'
+  0xbac48    GetValue   vpn.cli.l2tpwanid                  <= vpn.cli.type == 'l2tp'
+  0xbac60    GetValue   vpn.cli.pptpMPPE                   <= vpn.cli.type == 'l2tp'
+  0xbac78    GetValue   vpn.cli.pptpMPPE.op                <= vpn.cli.type == 'l2tp'
+  0xbac90    GetValue   vpn.cli.l2tpPUN                    <= vpn.cli.type == 'l2tp'
+  0xbaca8    GetValue   vpn.cli.l2tpPPW                    <= vpn.cli.type == 'l2tp'
+  0xbacc0    GetValue   vpn.cli.l2tpservIP                 <= vpn.cli.type == 'l2tp'
+  0xbacd8    GetValue   vpn.cli.l2tpnetseg                 <= vpn.cli.type == 'l2tp'
+  0xbacf0    GetValue   vpn.cli.l2tpnetmsk                 <= vpn.cli.type == 'l2tp'
+
+== GetPPTPServer  (/goform/GetPPTPServer)  handler=formGetPPTPServer ==
+  0xb9168    GetValue   wan2.connecttype                   <= wans.flag == '2'
+
+== GetParentCtrlList  (/goform/GetParentCtrlList)  handler=formGetParentCtrlList ==
+  0x649cc    GetValue   cgi_debug                          <= cgi_debug == 'on'
+
+== GetRouteStatic  (/goform/GetRouteStatic)  handler=formGetRouteStatic ==
+  0x7936c    GetValue   sys.mode                           <= wans.flag > '1'
+  0x79554    GetValue   wl.wisp.access_mode                <= wans.flag > '1'
+  0x79574    GetValue   wl.wisp.ifname                     <= wans.flag > '1'
+  0x796e0    GetValue   wl.wisp.mask                       <= wans.flag > '1'
+  0x79704    GetValue   wl.wisp.gateway                    <= wans.flag > '1'
+
+== GetSambaConf  (/goform/GetSambaConf)  handler=formGetSambaConf ==
+  0xa5f80    GetValue   wl5g.public.mode                   <= extra_chkHz != '0'
+
+== SetMacFilterCfg  (/goform/SetMacFilterCfg)  handler=formSetMacFilterCfg ==
+  0xc0d44    GetValue   cgi_debug                          <= cgi_debug == 'on'
+  0xc0e4c    GetValue   cgi_debug                          <= cgi_debug == 'on' & cgi_debug == 'on'
+  0xc0f20    GetValue   wl2g.public.enable                 <= cgi_debug == 'on' & cgi_debug == 'on'
+  0xc0f90    GetValue   cgi_debug                          <= cgi_debug == 'on' & cgi_debug == 'on' & wl2g.public.enable == '1'
+  0xc107c    GetValue   wl5g.public.enable                 <= cgi_debug == 'on' & cgi_debug == 'on'
+  0xc10ec    GetValue   cgi_debug                          <= cgi_debug == 'on' & cgi_debug == 'on' & wl5g.public.enable == '1'
+
+== WifiBasicGet  (/goform/WifiBasicGet)  handler=formWifiBasicGet ==
+  0x8fefc    sub_9cbc0  wl5g.ssid0.wep_type                <= wl5g.ssid0.security == 'wep'
+  0x8ff20    sub_9cbc0  wl5g.ssid0.wep_key                 <= wl5g.ssid0.security == 'wep'
+  0x8ff44    sub_9cbc0  wl5g.ssid0.wep_key1                <= wl5g.ssid0.security == 'wep'
+  0x8ff68    sub_9cbc0  wl5g.ssid0.wep_key2                <= wl5g.ssid0.security == 'wep'
+  0x8ff8c    sub_9cbc0  wl5g.ssid0.wep_key3                <= wl5g.ssid0.security == 'wep'
+  0x8ffb0    sub_9cbc0  wl5g.ssid0.wep_key4                <= wl5g.ssid0.security == 'wep'
+  0x8fffc    sub_9cbc0  wl5g.ssid0.wpapsk_type             <= wl5g.ssid0.security == 'wpapsk'
+  0x90158    sub_9cbc0  wl5g.ssid0.wpapsk_crypto           <= wl5g.ssid0.security == 'wpapsk'
+  0x9017c    sub_9cbc0  wl5g.ssid0.wpapsk_psk              <= wl5g.ssid0.security == 'wpapsk'
+  0x901a0    sub_9cbc0  wl5g.ssid0.key.uptime              <= wl5g.ssid0.security == 'wpapsk'
+  0x902a8    sub_9cc80  wl5g.ssid0.wep_type                <= wl5g.ssid0.security == 'wep'
+  0x902d4    sub_9cc80  wl5g.ssid0.wep_key                 <= wl5g.ssid0.security == 'wep'
+  0x90300    sub_9cc80  wl5g.ssid0.wep_key1                <= wl5g.ssid0.security == 'wep'
+  0x9032c    sub_9cc80  wl5g.ssid0.wep_key2                <= wl5g.ssid0.security == 'wep'
+  0x90358    sub_9cc80  wl5g.ssid0.wep_key3                <= wl5g.ssid0.security == 'wep'
+  0x90384    sub_9cc80  wl5g.ssid0.wep_key4                <= wl5g.ssid0.security == 'wep'
+  0x903d8    sub_9cc80  wl5g.ssid0.wpapsk_type             <= wl5g.ssid0.security == 'wpapsk'
+  0x9053c    sub_9cc80  wl5g.ssid0.wpapsk_crypto           <= wl5g.ssid0.security == 'wpapsk'
+  0x90568    sub_9cc80  wl5g.ssid0.wpapsk_psk              <= wl5g.ssid0.security == 'wpapsk'
+  0x90594    sub_9cc80  wl5g.ssid0.key_uptime              <= wl5g.ssid0.security == 'wpapsk'
+  0x90684    sub_9cbc0  wl2g.ssid0.wep_type                <= wl2g.ssid0.security == 'wep'
+  0x906a8    sub_9cbc0  wl2g.ssid0.wep_key                 <= wl2g.ssid0.security == 'wep'
+  0x906cc    sub_9cbc0  wl2g.ssid0.wep_key1                <= wl2g.ssid0.security == 'wep'
+  0x906f0    sub_9cbc0  wl2g.ssid0.wep_key2                <= wl2g.ssid0.security == 'wep'
+  0x90714    sub_9cbc0  wl2g.ssid0.wep_key3                <= wl2g.ssid0.security == 'wep'
+  0x90738    sub_9cbc0  wl2g.ssid0.wep_key4                <= wl2g.ssid0.security == 'wep'
+  0x90784    sub_9cbc0  wl2g.ssid0.wpapsk_type             <= wl2g.ssid0.security == 'wpapsk'
+  0x908e0    sub_9cbc0  wl2g.ssid0.wpapsk_crypto           <= wl2g.ssid0.security == 'wpapsk'
+  0x90904    sub_9cbc0  wl2g.ssid0.wpapsk_psk              <= wl2g.ssid0.security == 'wpapsk'
+  0x90928    sub_9cbc0  wl2g.ssid0.key.uptime              <= wl2g.ssid0.security == 'wpapsk'
+  0x90a30    sub_9cc80  wl2g.ssid0.wep_type                <= wl2g.ssid0.security == 'wep'
+  0x90a5c    sub_9cc80  wl2g.ssid0.wep_key                 <= wl2g.ssid0.security == 'wep'
+  0x90a88    sub_9cc80  wl2g.ssid0.wep_key1                <= wl2g.ssid0.security == 'wep'
+  0x90ab4    sub_9cc80  wl2g.ssid0.wep_key2                <= wl2g.ssid0.security == 'wep'
+  0x90ae0    sub_9cc80  wl2g.ssid0.wep_key3                <= wl2g.ssid0.security == 'wep'
+  0x90b0c    sub_9cc80  wl2g.ssid0.wep_key4                <= wl2g.ssid0.security == 'wep'
+  0x90b60    sub_9cc80  wl2g.ssid0.wpapsk_type             <= wl2g.ssid0.security == 'wpapsk'
+  0x90cc4    sub_9cc80  wl2g.ssid0.wpapsk_crypto           <= wl2g.ssid0.security == 'wpapsk'
+  0x90cf0    sub_9cc80  wl2g.ssid0.wpapsk_psk              <= wl2g.ssid0.security == 'wpapsk'
+  0x90d1c    sub_9cc80  wl2g.ssid0.key_uptime              <= wl2g.ssid0.security == 'wpapsk'
+
+== WifiClientList  (/goform/WifiClientList)  handler=formWifiClientList ==
+  0x94d54    GetValue   wl2g.public.ssid_max               <= wl5g.public.enable != '0'
+  0x94d70    GetValue   wl2g.public.mode                   <= wl5g.public.enable != '0'
+  0x94db8    GetValue   wl5g.public.ssid_max               <= wl5g.public.enable != '0'
+  0x94dd4    GetValue   wl5g.public.mode                   <= wl5g.public.enable != '0'
+
+== WifiClientListAll  (/goform/WifiClientListAll)  handler=formWifiClientListAll ==
+  0x94fd4    GetValue   wl5g.public.ssid_max               <= wl2g.public.enable != '0'
+  0x94ff0    GetValue   wl5g.public.mode                   <= wl2g.public.enable != '0'
+  0x9505c    GetValue   wl2g.public.ssid_max               <= wl2g.public.enable != '0'
+  0x95078    GetValue   wl2g.public.mode                   <= wl2g.public.enable != '0'
+

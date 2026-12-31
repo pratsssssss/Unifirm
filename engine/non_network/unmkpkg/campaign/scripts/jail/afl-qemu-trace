@@ -1,0 +1,38 @@
+#!/bin/sh
+# jail/afl-qemu-trace -- target jail wrapper, NO root, NO namespaces, NO mounts.
+#
+# AFL++ looks for its QEMU runner as "$AFL_PATH/afl-qemu-trace" first, so pointing AFL_PATH at this folder makes
+# afl-fuzz, afl-showmap and the replay script start the target through this wrapper. Two layers, both optional
+# in the sense that the second one covers for the first:
+#   1. Landlock (kernel feature, works unprivileged): llrun lets the target write ONLY below $NONNET_TARGET_RW_DIR and
+#      into the one input file $NONNET_TARGET_RW_FILE (the target opens its input read-write). Everything else is
+#      read-only for it, including the AFL++ output and the code. NONNET_LANDLOCK=auto (default: use it when the
+#      kernel has it) | require (stop when it is missing) | off.
+#   2. Write guard (guard.so, preloaded into dynamically linked ARM targets): refuses libc calls that create,
+#      change or delete anything outside the same places. Always on for dynamic targets.
+# What each layer is doing is written to $NONNET_MNT/containment.txt (landlock=... guard=...).
+set -eu
+: "${NONNET_AFL_DIR:?jail: NONNET_AFL_DIR not set}" "${NONNET_JAIL_BIN:?jail: NONNET_JAIL_BIN not set (scripts/jail.sh sets it)}"
+REAL="$NONNET_AFL_DIR/afl-qemu-trace"
+W="${NONNET_TARGET_RW_DIR:-/tmp/w}"; W="${W%/}"
+F="${NONNET_TARGET_RW_FILE:-}"
+case "$W" in /?*) ;; *) echo "jail: NONNET_TARGET_RW_DIR must be an absolute path: '$W'" >&2; exit 97 ;; esac
+case "$W$F" in *..*|*//*|*,*|*:*) echo "jail: invalid path in NONNET_TARGET_RW_DIR / NONNET_TARGET_RW_FILE" >&2; exit 97 ;; esac
+[ -d "$W" ] && [ ! -L "$W" ] || { echo "jail: '$W' missing or a symlink" >&2; exit 97; }
+if [ -n "$F" ]; then
+  [ ! -L "$F" ] || { echo "jail: '$F' is a symlink" >&2; exit 97; }
+  [ -e "$F" ] || : > "$F"      # AFL++ aborts if the file exists before the forkserver starts, so it is made here
+fi
+G=off
+DL="${NONNET_ROOTFS:-}/lib/libdl.so.0"          # guard.so resolves the real libc calls with dlsym: load libdl first
+if [ -f "${NONNET_GUARD_SO:-/nonexistent}" ] && [ -f "$DL" ] && [ "${NONNET_TARGET_NEEDS_LD_PREFIX:-1}" = 1 ]; then
+  export QEMU_SET_ENV="${QEMU_SET_ENV:+$QEMU_SET_ENV,}LD_PRELOAD=$DL:$NONNET_GUARD_SO,GUARD_W=$W${F:+,GUARD_FILE=$F}"
+  G=on
+fi
+ST="${NONNET_MNT:-/tmp}/containment.txt"
+case "${NONNET_LANDLOCK:-auto}" in
+  off) echo "landlock=off guard=$G" > "$ST"; exec "$REAL" "$@" ;;
+  require) REQ=--require ;;
+  *) REQ= ;;
+esac
+exec "$NONNET_JAIL_BIN/llrun" --status "$ST.landlock" $REQ --rw "$W" ${F:+--rwfile "$F"} -- "$REAL" "$@"

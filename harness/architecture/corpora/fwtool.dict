@@ -1,0 +1,15 @@
+# OpenWrt fwtool image-trailer tokens for the fwtool adapter (AFL++ -x dictionary; used by mode "ours" of
+# engine/non_network/run_local.sh). Trailer = "FWx0" | crc32 | type | pad[3] | size, all big-endian.
+magic="FWx0"
+type_metadata="\x01\x00\x00\x00"
+type_signature="\x00\x00\x00\x00"
+size_trailer="\x00\x00\x00\x10"
+size_header="\x00\x00\x00\x18"
+size_bufmax="\x00\x00\x80\x10"
+u32_zero="\x00\x00\x00\x00"
+u32_max="\xff\xff\xff\xff"
+u32_sign="\x80\x00\x00\x00"
+hdr_v0="\x00\x00\x00\x00\x00\x00\x00\x00"
+k_supported_devices="\"supported_devices\""
+k_metadata_version="\"metadata_version\""
+k_compat_version="\"compat_version\""

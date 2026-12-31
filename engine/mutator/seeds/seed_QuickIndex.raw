@@ -1,0 +1,9 @@
+POST /goform/QuickIndex HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 345
+Connection: close
+Cookie: password=adminyxt1qw
+
+index.asp=1&wan1.connecttype=0&wan1.ppoe.double.access=1&wan1.ppoe.mtu=1&wan1.ppoe.pwd=1&wan1.ppoe.userid=admin&wl.0.s.wpa_psk.algo=password123&wl.0.s.wpa_psk.auth=password123&wl.0.s.wpa_psk.pass=password123&wl.0.security=30&wl.5.s.wpa_psk.algo=password123&wl.5.s.wpa_psk.auth=password123&wl.5.s.wpa_psk.pass=password123&wl.5.security=30&wl.hz=1

@@ -1,0 +1,9 @@
+POST /goform/GetBandWidthSpeed HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 61
+Connection: close
+Cookie: password=adminyxt1qw
+
+speedtest.ret=1&wan1.speedtest.drate=1&wan1.speedtest.urate=1

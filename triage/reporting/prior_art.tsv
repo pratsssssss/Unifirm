@@ -1,0 +1,18 @@
+# Publicly documented bugs of this firmware family, frozen into the bundle so the prior-art check runs offline.
+# Source: a documented-CVE list (triage/root_cause/cveset.py, Coverage docs); the ids are the public advisory
+# ids as the team recorded them. A finding "matches" when handler (web route name) and parameter are the same.
+# columns: handler (route or program)  parameter ("*" = any)  class  id  note
+SetSpeedWan	speed_dir	stack overflow (CWE-121)	CVE-2024-2805	formSetSpeedWan, sprintf into stack buffer
+WriteFacMac	mac	OS command injection (CWE-78)	CVE-2024-2812	formWriteFacMac, doSystemCmd
+WriteFacMac	*	OS command injection (CWE-78)	CVE-2024-2812	formWriteFacMac, doSystemCmd (same handler, same sink)
+SetVirtualServerCfg	list	stack overflow (CWE-121)	CVE-2023-38937	formSetVirtualSer
+fast_setting_wifi_set	timeZone	stack overflow (CWE-121)	CVE-2022-43259	fast_setting_wifi_set
+fast_setting_wifi_set	ssid	stack overflow (CWE-121)	CVE-2024-2813	fast_setting_wifi_set
+saveParentControlInfo	urls	stack overflow (CWE-121)	CVE-2024-2850	saveParentControlInfo
+saveParentControlInfo	time	stack overflow (CWE-121)	CVE-2024-2850	saveParentControlInfo
+AdvSetLanip	lanMask	stack overflow (CWE-121)	CVE-2025-5851	getIPType sscanf
+fast_setting_internet_set	mask	stack overflow (CWE-121)	CVE-2025-5851	getIPType sscanf (same helper)
+SetPptpServerCfg	startIp	stack overflow (CWE-121)	CVE-2022-28556	SetPptpServerCfg
+formWifiBasicSet	*	stack overflow (CWE-121)	CVE-2022-37175	formWifiBasicSet
+SetIpMacBind	list	stack overflow (CWE-121)	CVE-2021-44352	SetIpMacBind, strcpy
+formSetCfm	funcpara1	stack overflow (CWE-121)	CVE-2026-4975	formSetCfm / setcfm

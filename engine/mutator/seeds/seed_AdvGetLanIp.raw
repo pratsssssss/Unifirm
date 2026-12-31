@@ -1,0 +1,9 @@
+POST /goform/AdvGetLanIp HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 373
+Connection: close
+Cookie: password=adminyxt1qw
+
+cgi_debug=1&dhcps.en=1&dhcps.end=1&dhcps.leasetime=30&dhcps.start=1&lan.dns.auto=192.168.0.1&lan.dns.hand1=192.168.0.1&lan.dns.hand2=192.168.0.1&lan.ip=192.168.0.1&lan.mask=255.255.255.0&sys.mode=0&vpn.cli.type=0&vpn.ser.pptpserver=http%3A%2F%2F192.168.0.1%2F&wan1.connecttype=0&wan2.connecttype=0&wans.flag=1&wl.guest.dhcps_ip=192.168.0.1&wl.guest.dhcps_mask=255.255.255.0

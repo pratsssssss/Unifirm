@@ -1,0 +1,9 @@
+POST /goform/GetRebootTimer HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 148
+Connection: close
+Cookie: password=adminyxt1qw
+
+sys.schedulereboot.enable=1&sys.schedulereboot.end_time=30&sys.schedulereboot.max_speed=1&sys.schedulereboot.start_time=30&sys.schedulereboot.type=0

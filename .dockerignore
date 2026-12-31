@@ -1,0 +1,5 @@
+Output
+*.tar.gz
+.git
+**/__pycache__
+dashboard

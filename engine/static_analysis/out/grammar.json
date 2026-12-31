@@ -1,0 +1,4238 @@
+{
+ "WifiConfigGet": {
+  "handler": "formWifiConfigGet",
+  "handler_addr": "0x9a63c",
+  "kind": "goform",
+  "url": "/goform/WifiConfigGet",
+  "params": [
+   "wl2g.bss.wps.basic_have_config",
+   "wl5g.bss.wps.basic_have_config"
+  ],
+  "params_precise": [],
+  "params_dynamic_hint": [
+   "wl2g.bss.wps.basic_have_config",
+   "wl5g.bss.wps.basic_have_config"
+  ],
+  "n_params": 2,
+  "enums": [],
+  "role": "action",
+  "reachable_sinks": 24,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "SetRebootTimer": {
+  "handler": "formSetRebootTimer",
+  "handler_addr": "0xb28cc",
+  "kind": "goform",
+  "url": "/goform/SetRebootTimer",
+  "params": [
+   "sys.schedulereboot.enable",
+   "sys.schedulereboot.end_time",
+   "sys.schedulereboot.start_time",
+   "sys.schedulereboot.type"
+  ],
+  "params_precise": [
+   "sys.schedulereboot.enable",
+   "sys.schedulereboot.end_time",
+   "sys.schedulereboot.start_time",
+   "sys.schedulereboot.type"
+  ],
+  "params_dynamic_hint": [
+   "sys.schedulereboot.enable",
+   "sys.schedulereboot.end_time",
+   "sys.schedulereboot.start_time",
+   "sys.schedulereboot.type"
+  ],
+  "n_params": 4,
+  "enums": [
+   "true"
+  ],
+  "role": "setter",
+  "reachable_sinks": 22,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetRouterStatus": {
+  "handler": "formGetRouterStatus",
+  "handler_addr": "0x5db4c",
+  "kind": "goform",
+  "url": "/goform/GetRouterStatus",
+  "params": [
+   "cgi_debug",
+   "wans.flag",
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "params_precise": [
+   "cgi_debug",
+   "wans.flag",
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "params_dynamic_hint": [
+   "wans.flag",
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "n_params": 4,
+  "enums": [
+   "ap",
+   "on"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 52,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetBandWidthSpeed": {
+  "handler": "formGetBandWidthSpeed",
+  "handler_addr": "0x80664",
+  "kind": "goform",
+  "url": "/goform/GetBandWidthSpeed",
+  "params": [
+   "speedtest.ret",
+   "wan1.speedtest.drate",
+   "wan1.speedtest.urate"
+  ],
+  "params_precise": [
+   "speedtest.ret",
+   "wan1.speedtest.drate",
+   "wan1.speedtest.urate"
+  ],
+  "params_dynamic_hint": [
+   "speedtest.ret",
+   "wan1.speedtest.drate",
+   "wan1.speedtest.urate"
+  ],
+  "n_params": 3,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 23,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "AliScheduleStatus": {
+  "handler": "formAliScheduleStatus",
+  "handler_addr": "0xafde8",
+  "kind": "goform",
+  "url": "/goform/AliScheduleStatus",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "action",
+  "reachable_sinks": 19,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "GetUsbPrint": {
+  "handler": "formGetUsbPrint",
+  "handler_addr": "0xa5538",
+  "kind": "goform",
+  "url": "/goform/GetUsbPrint",
+  "params": [
+   "usb.ippd.enable"
+  ],
+  "params_precise": [
+   "usb.ippd.enable"
+  ],
+  "params_dynamic_hint": [
+   "usb.ippd.enable"
+  ],
+  "n_params": 1,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 12,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "GetVirtualSer": {
+  "handler": "formGetVirtualSer",
+  "handler_addr": "0x76eb4",
+  "kind": "goform",
+  "url": "/goform/GetVirtualSer",
+  "params": [
+   "adv.virtualser.listnum",
+   "lan.ip",
+   "lan.mask"
+  ],
+  "params_precise": [
+   "adv.virtualser.listnum",
+   "lan.ip",
+   "lan.mask"
+  ],
+  "params_dynamic_hint": [
+   "adv.virtualser.listnum",
+   "lan.ip",
+   "lan.mask"
+  ],
+  "n_params": 3,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 24,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "SetSafeWanWebMan": {
+  "handler": "formSetSafeWanWebMan",
+  "handler_addr": "0x752a8",
+  "kind": "goform",
+  "url": "/goform/SetSafeWanWebMan",
+  "params": [
+   "wans.wanweben",
+   "wans.wanwebip",
+   "wans.wanwebport",
+   "wans.wanwebsslen"
+  ],
+  "params_precise": [
+   "wans.wanweben",
+   "wans.wanwebip",
+   "wans.wanwebport",
+   "wans.wanwebsslen"
+  ],
+  "params_dynamic_hint": [
+   "wans.wanweben",
+   "wans.wanwebip",
+   "wans.wanwebport",
+   "wans.wanwebsslen"
+  ],
+  "n_params": 4,
+  "enums": [],
+  "role": "setter",
+  "reachable_sinks": 73,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "TendaGetDhcpClients": {
+  "handler": "formTendaGetDhcpClients",
+  "handler_addr": "0x8981c",
+  "kind": "goform",
+  "url": "/goform/TendaGetDhcpClients",
+  "params": [
+   "dhcps.en"
+  ],
+  "params_precise": [
+   "dhcps.en"
+  ],
+  "params_dynamic_hint": [
+   "dhcps.en"
+  ],
+  "n_params": 1,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 12,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "GetRouteStatic": {
+  "handler": "formGetRouteStatic",
+  "handler_addr": "0x78de8",
+  "kind": "goform",
+  "url": "/goform/GetRouteStatic",
+  "params": [
+   "adv.staticroute.listnum",
+   "lan.ip",
+   "lan.mask",
+   "sys.mode",
+   "wans.flag",
+   "wl.wisp.access_mode",
+   "wl.wisp.gateway",
+   "wl.wisp.ifname",
+   "wl.wisp.mask"
+  ],
+  "params_precise": [
+   "adv.staticroute.listnum",
+   "lan.ip",
+   "lan.mask",
+   "sys.mode",
+   "wans.flag",
+   "wl.wisp.access_mode",
+   "wl.wisp.gateway",
+   "wl.wisp.ifname",
+   "wl.wisp.mask"
+  ],
+  "params_dynamic_hint": [
+   "adv.staticroute.listnum",
+   "lan.ip",
+   "lan.mask",
+   "sys.mode",
+   "wans.flag",
+   "wl.wisp.access_mode",
+   "wl.wisp.gateway",
+   "wl.wisp.ifname",
+   "wl.wisp.mask"
+  ],
+  "n_params": 9,
+  "enums": [
+   "0.0.0.0",
+   "pppoe",
+   "router",
+   "static",
+   "vlan2",
+   "vlan3",
+   "wisp"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 19,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "WifiMultiSsid": {
+  "handler": "formWifiMultiSsid",
+  "handler_addr": "0x8f840",
+  "kind": "goform",
+  "url": "/goform/WifiMultiSsid",
+  "params": [
+   "wl2g.extra.ssid",
+   "wl2g.public.mode",
+   "wl2g.public.ssid_max",
+   "wl2g.ssidxx.ssid",
+   "wl5g.extra.ssid",
+   "wl5g.public.mode",
+   "wl5g.public.ssid_max",
+   "wl5g.ssidxx.ssid"
+  ],
+  "params_precise": [
+   "wl2g.public.mode",
+   "wl2g.public.ssid_max",
+   "wl5g.public.mode",
+   "wl5g.public.ssid_max"
+  ],
+  "params_dynamic_hint": [
+   "wl2g.extra.ssid",
+   "wl2g.public.mode",
+   "wl2g.public.ssid_max",
+   "wl2g.ssidxx.ssid",
+   "wl5g.extra.ssid",
+   "wl5g.public.mode",
+   "wl5g.public.ssid_max",
+   "wl5g.ssidxx.ssid"
+  ],
+  "n_params": 8,
+  "enums": [
+   "wds"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 31,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "mGetRouteTable": {
+  "handler": "aspmGetRouteTable",
+  "handler_addr": "0x78394",
+  "kind": "asp",
+  "url": null,
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [
+   "sys"
+  ],
+  "role": "action",
+  "reachable_sinks": 7,
+  "min_sink_dist": 4,
+  "cmd_exec_reachable": false
+ },
+ "SetUsbPrint": {
+  "handler": "formSetUsbPrint",
+  "handler_addr": "0xa540c",
+  "kind": "goform",
+  "url": "/goform/SetUsbPrint",
+  "params": [
+   "usb.ippd.enable"
+  ],
+  "params_precise": [
+   "usb.ippd.enable"
+  ],
+  "params_dynamic_hint": [
+   "usb.ippd.enable"
+  ],
+  "n_params": 1,
+  "enums": [],
+  "role": "setter",
+  "reachable_sinks": 17,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetWanParameter": {
+  "handler": "formGetWanParameter",
+  "handler_addr": "0x71ca0",
+  "kind": "goform",
+  "url": "/goform/GetWanParameter",
+  "params": [
+   "lan.ip",
+   "lan.mask",
+   "wans.flag",
+   "wl.guest.dhcps_ip",
+   "wl.guest.dhcps_mask",
+   "wl2g.public.country",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "params_precise": [
+   "lan.ip",
+   "lan.mask",
+   "wans.flag",
+   "wl.guest.dhcps_ip",
+   "wl.guest.dhcps_mask",
+   "wl2g.public.country",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "params_dynamic_hint": [
+   "lan.ip",
+   "lan.mask",
+   "wans.flag",
+   "wl.guest.dhcps_ip",
+   "wl.guest.dhcps_mask",
+   "wl2g.public.country",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "n_params": 8,
+  "enums": [
+   "apclient",
+   "wisp"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 71,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "WifiClientListAll": {
+  "handler": "formWifiClientListAll",
+  "handler_addr": "0x94eb0",
+  "kind": "goform",
+  "url": "/goform/WifiClientListAll",
+  "params": [
+   "wl2g.public.enable",
+   "wl2g.public.mode",
+   "wl2g.public.ssid_max",
+   "wl5g.public.enable",
+   "wl5g.public.mode",
+   "wl5g.public.ssid_max"
+  ],
+  "params_precise": [
+   "wl2g.public.enable",
+   "wl2g.public.mode",
+   "wl2g.public.ssid_max",
+   "wl5g.public.enable",
+   "wl5g.public.mode",
+   "wl5g.public.ssid_max"
+  ],
+  "params_dynamic_hint": [
+   "wl2g.public.enable",
+   "wl2g.public.mode",
+   "wl2g.public.ssid_max",
+   "wl5g.public.enable",
+   "wl5g.public.mode",
+   "wl5g.public.ssid_max"
+  ],
+  "n_params": 6,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 24,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "WifiBeamformingGet": {
+  "handler": "formWifiBeamformingGet",
+  "handler_addr": "0xa5124",
+  "kind": "goform",
+  "url": "/goform/WifiBeamformingGet",
+  "params": [
+   "wl5g.public.beamformin"
+  ],
+  "params_precise": [
+   "wl5g.public.beamformin"
+  ],
+  "params_dynamic_hint": [
+   "wl5g.public.beamformin"
+  ],
+  "n_params": 1,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 23,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "Getifnlist": {
+  "handler": "aspGetifnlist",
+  "handler_addr": "0x45308",
+  "kind": "asp",
+  "url": null,
+  "params": [
+   "wans.flag"
+  ],
+  "params_precise": [
+   "wans.flag"
+  ],
+  "params_dynamic_hint": [
+   "wans.flag"
+  ],
+  "n_params": 1,
+  "enums": [
+   "static"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 13,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "WifiClientList": {
+  "handler": "formWifiClientList",
+  "handler_addr": "0x94c10",
+  "kind": "goform",
+  "url": "/goform/WifiClientList",
+  "params": [
+   "wl2g.public.enable",
+   "wl2g.public.mode",
+   "wl2g.public.ssid_max",
+   "wl5g.public.enable",
+   "wl5g.public.mode",
+   "wl5g.public.ssid_max"
+  ],
+  "params_precise": [
+   "wl2g.public.enable",
+   "wl2g.public.mode",
+   "wl2g.public.ssid_max",
+   "wl5g.public.enable",
+   "wl5g.public.mode",
+   "wl5g.public.ssid_max"
+  ],
+  "params_dynamic_hint": [
+   "wl2g.public.enable",
+   "wl2g.public.mode",
+   "wl2g.public.ssid_max",
+   "wl5g.public.enable",
+   "wl5g.public.mode",
+   "wl5g.public.ssid_max"
+  ],
+  "n_params": 6,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 28,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "GetOnlineList": {
+  "handler": "formGetOnlineList",
+  "handler_addr": "0x5f2dc",
+  "kind": "goform",
+  "url": "/goform/GetOnlineList",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 20,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "BulletinSet": {
+  "handler": "formBulletinSet",
+  "handler_addr": "0x8ec88",
+  "kind": "goform",
+  "url": "/goform/BulletinSet",
+  "params": [
+   "adv.blt.Content",
+   "adv.blt.Enable",
+   "adv.blt.Title",
+   "adv.blt.date",
+   "adv.blt.ipgp",
+   "adv.blt.timegp"
+  ],
+  "params_precise": [
+   "adv.blt.Content",
+   "adv.blt.Enable",
+   "adv.blt.Title",
+   "adv.blt.date",
+   "adv.blt.ipgp",
+   "adv.blt.timegp"
+  ],
+  "params_dynamic_hint": [
+   "adv.blt.Content",
+   "adv.blt.Enable",
+   "adv.blt.Title",
+   "adv.blt.date",
+   "adv.blt.ipgp",
+   "adv.blt.timegp"
+  ],
+  "n_params": 6,
+  "enums": [],
+  "role": "setter",
+  "reachable_sinks": 20,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "_usb_get": {
+  "handler": "form_usb_get",
+  "handler_addr": "0x67c9c",
+  "kind": "goform",
+  "url": "/goform/_usb_get",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "action",
+  "reachable_sinks": 22,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "_error_redirect_url": {
+  "handler": "asp_error_redirect_url",
+  "handler_addr": "0x4467c",
+  "kind": "asp",
+  "url": null,
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "action",
+  "reachable_sinks": 7,
+  "min_sink_dist": 4,
+  "cmd_exec_reachable": false
+ },
+ "mGetIPRate": {
+  "handler": "aspmGetIPRate",
+  "handler_addr": "0x446dc",
+  "kind": "asp",
+  "url": null,
+  "params": [
+   "natlimit_enble",
+   "natlimit_list"
+  ],
+  "params_precise": [
+   "natlimit_enble",
+   "natlimit_list"
+  ],
+  "params_dynamic_hint": [],
+  "n_params": 2,
+  "enums": [
+   "controlenble",
+   "ratelist"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 13,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "WanParameterSetting": {
+  "handler": "formWanParameterSetting",
+  "handler_addr": "0x70788",
+  "kind": "goform",
+  "url": "/goform/WanParameterSetting",
+  "params": [
+   "wans.flag"
+  ],
+  "params_precise": [
+   "wans.flag"
+  ],
+  "params_dynamic_hint": [
+   "wans.flag"
+  ],
+  "n_params": 1,
+  "enums": [
+   "wan1",
+   "wan1wan2",
+   "wan2"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 118,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "WriteFacMac": {
+  "handler": "formWriteFacMac",
+  "handler_addr": "0x4550c",
+  "kind": "goform",
+  "url": "/goform/WriteFacMac",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "action",
+  "reachable_sinks": 11,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "SetUpnp": {
+  "handler": "formSetUpnp",
+  "handler_addr": "0x87e78",
+  "kind": "goform",
+  "url": "/goform/SetUpnp",
+  "params": [
+   "adv.upnp.en"
+  ],
+  "params_precise": [
+   "adv.upnp.en"
+  ],
+  "params_dynamic_hint": [
+   "adv.upnp.en"
+  ],
+  "n_params": 1,
+  "enums": [],
+  "role": "setter",
+  "reachable_sinks": 20,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetPPTPClient": {
+  "handler": "formGetPPTPClient",
+  "handler_addr": "0xba460",
+  "kind": "goform",
+  "url": "/goform/GetPPTPClient",
+  "params": [
+   "vpn.cli.l2tpEnable",
+   "vpn.cli.l2tpPPW",
+   "vpn.cli.l2tpPUN",
+   "vpn.cli.l2tpnetmsk",
+   "vpn.cli.l2tpnetseg",
+   "vpn.cli.l2tpservIP",
+   "vpn.cli.l2tpwanid",
+   "vpn.cli.pptpEnable",
+   "vpn.cli.pptpMPPE",
+   "vpn.cli.pptpMPPE.op",
+   "vpn.cli.pptpPPW",
+   "vpn.cli.pptpPUN",
+   "vpn.cli.pptpnetmsk",
+   "vpn.cli.pptpnetseg",
+   "vpn.cli.pptpservIP",
+   "vpn.cli.pptpwanid",
+   "vpn.cli.type"
+  ],
+  "params_precise": [
+   "vpn.cli.l2tpEnable",
+   "vpn.cli.l2tpPPW",
+   "vpn.cli.l2tpPUN",
+   "vpn.cli.l2tpnetmsk",
+   "vpn.cli.l2tpnetseg",
+   "vpn.cli.l2tpservIP",
+   "vpn.cli.l2tpwanid",
+   "vpn.cli.pptpEnable",
+   "vpn.cli.pptpMPPE",
+   "vpn.cli.pptpMPPE.op",
+   "vpn.cli.pptpPPW",
+   "vpn.cli.pptpPUN",
+   "vpn.cli.pptpnetmsk",
+   "vpn.cli.pptpnetseg",
+   "vpn.cli.pptpservIP",
+   "vpn.cli.pptpwanid",
+   "vpn.cli.type"
+  ],
+  "params_dynamic_hint": [
+   "vpn.cli.l2tpEnable",
+   "vpn.cli.l2tpPPW",
+   "vpn.cli.l2tpPUN",
+   "vpn.cli.l2tpnetmsk",
+   "vpn.cli.l2tpnetseg",
+   "vpn.cli.l2tpservIP",
+   "vpn.cli.l2tpwanid",
+   "vpn.cli.pptpEnable",
+   "vpn.cli.pptpMPPE",
+   "vpn.cli.pptpMPPE.op",
+   "vpn.cli.pptpPPW",
+   "vpn.cli.pptpPUN",
+   "vpn.cli.pptpnetmsk",
+   "vpn.cli.pptpnetseg",
+   "vpn.cli.pptpservIP",
+   "vpn.cli.pptpwanid",
+   "vpn.cli.type"
+  ],
+  "n_params": 17,
+  "enums": [
+   "1",
+   "l2tp",
+   "pptp"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 51,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "AdvGetLanIp": {
+  "handler": "formAdvGetLanIp",
+  "handler_addr": "0x54720",
+  "kind": "goform",
+  "url": "/goform/AdvGetLanIp",
+  "params": [
+   "cgi_debug",
+   "dhcps.en",
+   "dhcps.end",
+   "dhcps.leasetime",
+   "dhcps.start",
+   "lan.dns.auto",
+   "lan.dns.hand1",
+   "lan.dns.hand2",
+   "lan.ip",
+   "lan.mask",
+   "sys.mode",
+   "vpn.cli.type",
+   "vpn.ser.pptpserver",
+   "wan1.connecttype",
+   "wan2.connecttype",
+   "wans.flag",
+   "wl.guest.dhcps_ip",
+   "wl.guest.dhcps_mask"
+  ],
+  "params_precise": [
+   "cgi_debug",
+   "dhcps.en",
+   "dhcps.end",
+   "dhcps.leasetime",
+   "dhcps.start",
+   "lan.dns.auto",
+   "lan.dns.hand1",
+   "lan.dns.hand2",
+   "lan.ip",
+   "lan.mask",
+   "sys.mode",
+   "vpn.cli.type",
+   "vpn.ser.pptpserver",
+   "wan1.connecttype",
+   "wan2.connecttype",
+   "wans.flag",
+   "wl.guest.dhcps_ip",
+   "wl.guest.dhcps_mask"
+  ],
+  "params_dynamic_hint": [
+   "dhcps.en",
+   "dhcps.end",
+   "dhcps.leasetime",
+   "dhcps.start",
+   "lan.dns.auto",
+   "lan.dns.hand1",
+   "lan.dns.hand2",
+   "lan.ip",
+   "lan.mask",
+   "sys.mode",
+   "vpn.cli.type",
+   "vpn.ser.pptpserver",
+   "wan1.connecttype",
+   "wan2.connecttype",
+   "wans.flag",
+   "wl.guest.dhcps_ip",
+   "wl.guest.dhcps_mask"
+  ],
+  "n_params": 18,
+  "enums": [
+   "l2tp",
+   "on",
+   "pptp"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 22,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "GetSysInfo": {
+  "handler": "formGetSysInfo",
+  "handler_addr": "0x55d3c",
+  "kind": "goform",
+  "url": "/goform/GetSysInfo",
+  "params": [
+   "sys.mode",
+   "sys.targets",
+   "wans.flag",
+   "wl.wisp.ifname"
+  ],
+  "params_precise": [
+   "sys.mode",
+   "sys.targets",
+   "wans.flag",
+   "wl.wisp.ifname"
+  ],
+  "params_dynamic_hint": [
+   "sys.mode",
+   "sys.targets",
+   "wans.flag",
+   "wl.wisp.ifname"
+  ],
+  "n_params": 4,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 29,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "GetAllWanInfo": {
+  "handler": "formGetAllWanInfo",
+  "handler_addr": "0x56a48",
+  "kind": "goform",
+  "url": "/goform/GetAllWanInfo",
+  "params": [
+   "sys.mode",
+   "wans.flag"
+  ],
+  "params_precise": [
+   "sys.mode",
+   "wans.flag"
+  ],
+  "params_dynamic_hint": [
+   "sys.mode",
+   "wans.flag"
+  ],
+  "n_params": 2,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 19,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "GetParentCtrlList": {
+  "handler": "formGetParentCtrlList",
+  "handler_addr": "0x6409c",
+  "kind": "goform",
+  "url": "/goform/GetParentCtrlList",
+  "params": [
+   "cgi_debug",
+   "parent.control.id"
+  ],
+  "params_precise": [
+   "cgi_debug"
+  ],
+  "params_dynamic_hint": [
+   "parent.control.id"
+  ],
+  "n_params": 2,
+  "enums": [
+   "on"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 38,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "GetSafeWanWebMan": {
+  "handler": "formGetSafeWanWebMan",
+  "handler_addr": "0x754e4",
+  "kind": "goform",
+  "url": "/goform/GetSafeWanWebMan",
+  "params": [
+   "lan.ip",
+   "lan.mask",
+   "sys.userpass",
+   "wans.wanweben",
+   "wans.wanwebip",
+   "wans.wanwebport",
+   "wl.guest.dhcps_ip"
+  ],
+  "params_precise": [
+   "lan.ip",
+   "lan.mask",
+   "sys.userpass",
+   "wans.wanweben",
+   "wans.wanwebip",
+   "wans.wanwebport",
+   "wl.guest.dhcps_ip"
+  ],
+  "params_dynamic_hint": [
+   "lan.ip",
+   "lan.mask",
+   "sys.userpass",
+   "wans.wanweben",
+   "wans.wanwebip",
+   "wans.wanwebport",
+   "wl.guest.dhcps_ip"
+  ],
+  "n_params": 7,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 24,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "SetMacFilterCfg": {
+  "handler": "formSetMacFilterCfg",
+  "handler_addr": "0xc0ac0",
+  "kind": "goform",
+  "url": "/goform/SetMacFilterCfg",
+  "params": [
+   "cgi_debug",
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "params_precise": [
+   "cgi_debug",
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "params_dynamic_hint": [
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "n_params": 3,
+  "enums": [
+   "1",
+   "on"
+  ],
+  "role": "setter",
+  "reachable_sinks": 47,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "TendaGetGuestDhcpClients": {
+  "handler": "formTendaGetGuestDhcpClients",
+  "handler_addr": "0x89c18",
+  "kind": "goform",
+  "url": "/goform/TendaGetGuestDhcpClients",
+  "params": [
+   "dhcps.gst.1.en",
+   "dhcps.gst.1.leasetime"
+  ],
+  "params_precise": [
+   "dhcps.gst.1.en",
+   "dhcps.gst.1.leasetime"
+  ],
+  "params_dynamic_hint": [
+   "dhcps.gst.1.en",
+   "dhcps.gst.1.leasetime"
+  ],
+  "n_params": 2,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 12,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "WifiBasicSet": {
+  "handler": "formWifiBasicSet",
+  "handler_addr": "0x914fc",
+  "kind": "goform",
+  "url": "/goform/WifiBasicSet",
+  "params": [
+   "psk",
+   "psk psk2",
+   "psk2",
+   "wl.guest.dhcps_enable",
+   "wl.guest.effective_time",
+   "wl2g.enable",
+   "wl2g.extra.security",
+   "wl2g.extra.ssid",
+   "wl2g.extra.wep_key",
+   "wl2g.extra.wep_key1",
+   "wl2g.extra.wep_key2",
+   "wl2g.extra.wep_key3",
+   "wl2g.extra.wep_key4",
+   "wl2g.extra.wep_type",
+   "wl2g.extra.wpapsk_psk",
+   "wl2g.extra.wpapsk_type",
+   "wl2g.public.enable",
+   "wl2g.ssid0.enable",
+   "wl2g.ssid0.hide.old",
+   "wl2g.ssid1.enable",
+   "wl2g.ssid1.guest_enable",
+   "wl2g.ssidxx.hide",
+   "wl2g.ssidxx.security",
+   "wl2g.ssidxx.ssid",
+   "wl2g.ssidxx.wpapsk_type",
+   "wl2g_bss_security_old",
+   "wl2g_bss_ssid_old",
+   "wl5g.enable",
+   "wl5g.extra.security",
+   "wl5g.extra.ssid",
+   "wl5g.extra.wpapsk_psk",
+   "wl5g.extra.wpapsk_type",
+   "wl5g.public.enable",
+   "wl5g.ssid0.enable",
+   "wl5g.ssid0.hide.old",
+   "wl5g.ssid1.enable",
+   "wl5g.ssid1.guest_enable",
+   "wl5g.ssidxx.hide",
+   "wl5g.ssidxx.security",
+   "wl5g.ssidxx.ssid",
+   "wl5g.ssidxx.wpapsk_type",
+   "wl5g_bss_security_old",
+   "wl5g_bss_ssid_old",
+   "wpapsk"
+  ],
+  "params_precise": [
+   "psk",
+   "psk psk2",
+   "psk2",
+   "wl.guest.dhcps_enable",
+   "wl.guest.effective_time",
+   "wl2g.enable",
+   "wl2g.extra.security",
+   "wl2g.extra.ssid",
+   "wl2g.extra.wep_key",
+   "wl2g.extra.wep_key1",
+   "wl2g.extra.wep_key2",
+   "wl2g.extra.wep_key3",
+   "wl2g.extra.wep_key4",
+   "wl2g.extra.wep_type",
+   "wl2g.extra.wpapsk_psk",
+   "wl2g.extra.wpapsk_type",
+   "wl2g.public.enable",
+   "wl2g.ssid0.enable",
+   "wl2g.ssid0.hide.old",
+   "wl2g.ssid1.enable",
+   "wl2g.ssid1.guest_enable",
+   "wl2g_bss_security_old",
+   "wl2g_bss_ssid_old",
+   "wl5g.enable",
+   "wl5g.extra.security",
+   "wl5g.extra.ssid",
+   "wl5g.extra.wpapsk_psk",
+   "wl5g.extra.wpapsk_type",
+   "wl5g.public.enable",
+   "wl5g.ssid0.enable",
+   "wl5g.ssid0.hide.old",
+   "wl5g.ssid1.enable",
+   "wl5g.ssid1.guest_enable",
+   "wl5g_bss_security_old",
+   "wl5g_bss_ssid_old",
+   "wpapsk"
+  ],
+  "params_dynamic_hint": [
+   "wl.guest.dhcps_enable",
+   "wl.guest.effective_time",
+   "wl2g.enable",
+   "wl2g.extra.security",
+   "wl2g.extra.ssid",
+   "wl2g.extra.wep_key",
+   "wl2g.extra.wep_key1",
+   "wl2g.extra.wep_key2",
+   "wl2g.extra.wep_key3",
+   "wl2g.extra.wep_key4",
+   "wl2g.extra.wep_type",
+   "wl2g.extra.wpapsk_psk",
+   "wl2g.extra.wpapsk_type",
+   "wl2g.public.enable",
+   "wl2g.ssid0.enable",
+   "wl2g.ssid0.hide.old",
+   "wl2g.ssid1.enable",
+   "wl2g.ssid1.guest_enable",
+   "wl2g.ssidxx.hide",
+   "wl2g.ssidxx.security",
+   "wl2g.ssidxx.ssid",
+   "wl2g.ssidxx.wpapsk_type",
+   "wl5g.enable",
+   "wl5g.extra.security",
+   "wl5g.extra.ssid",
+   "wl5g.extra.wpapsk_psk",
+   "wl5g.extra.wpapsk_type",
+   "wl5g.public.enable",
+   "wl5g.ssid0.enable",
+   "wl5g.ssid0.hide.old",
+   "wl5g.ssid1.enable",
+   "wl5g.ssid1.guest_enable",
+   "wl5g.ssidxx.hide",
+   "wl5g.ssidxx.security",
+   "wl5g.ssidxx.ssid",
+   "wl5g.ssidxx.wpapsk_type"
+  ],
+  "n_params": 44,
+  "enums": [
+   "0",
+   "none",
+   "wep",
+   "wpa2psk",
+   "wpapsk",
+   "wpawpa2psk"
+  ],
+  "role": "setter",
+  "reachable_sinks": 12,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "ExpandDlnaFile": {
+  "handler": "formExpandDlnaFile",
+  "handler_addr": "0xb1ccc",
+  "kind": "goform",
+  "url": "/goform/ExpandDlnaFile",
+  "params": [
+   "dlna.db"
+  ],
+  "params_precise": [
+   "dlna.db"
+  ],
+  "params_dynamic_hint": [
+   "dlna.db"
+  ],
+  "n_params": 1,
+  "enums": [
+   ".",
+   "..",
+   ".dlnacache"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 26,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "GetMacFilterCfg": {
+  "handler": "formGetMacFilterCfg",
+  "handler_addr": "0xbd874",
+  "kind": "goform",
+  "url": "/goform/GetMacFilterCfg",
+  "params": [
+   "cgi_debug"
+  ],
+  "params_precise": [
+   "cgi_debug"
+  ],
+  "params_dynamic_hint": [],
+  "n_params": 1,
+  "enums": [
+   "on"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 41,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "WifiWpsOOB": {
+  "handler": "formWifiWpsOOB",
+  "handler_addr": "0x9bae0",
+  "kind": "goform",
+  "url": "/goform/WifiWpsOOB",
+  "params": [
+   "wl.bcm11ac",
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "params_precise": [
+   "wl.bcm11ac",
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "params_dynamic_hint": [
+   "wl.bcm11ac",
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "n_params": 3,
+  "enums": [],
+  "role": "setter",
+  "reachable_sinks": 32,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "SetFirewallCfg": {
+  "handler": "formSetFirewallCfg",
+  "handler_addr": "0xac818",
+  "kind": "goform",
+  "url": "/goform/SetFirewallCfg",
+  "params": [
+   "firewall.pingwan",
+   "security.ddos.map",
+   "security.ipop.map",
+   "sys.mode",
+   "wans.flag",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "params_precise": [
+   "firewall.pingwan",
+   "security.ddos.map",
+   "security.ipop.map",
+   "sys.mode",
+   "wans.flag",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "params_dynamic_hint": [
+   "firewall.pingwan",
+   "security.ddos.map",
+   "security.ipop.map",
+   "sys.mode",
+   "wans.flag",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "n_params": 7,
+  "enums": [
+   "wisp"
+  ],
+  "role": "setter",
+  "reachable_sinks": 38,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetfilterMaxNum": {
+  "handler": "aspGetfilterMaxNum",
+  "handler_addr": "0x46aa8",
+  "kind": "asp",
+  "url": null,
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [
+   "dhcpStatic",
+   "filterIpmacNum",
+   "filterIpportNum",
+   "filterLayer7Num",
+   "filterUrlGroupNum",
+   "filterUrlNum",
+   "gfilterMacNum",
+   "groupIpNum",
+   "groupTimeNum",
+   "memberManageNum",
+   "pctrNum",
+   "urlGroupNum",
+   "wanNum",
+   "webSiteNum"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 7,
+  "min_sink_dist": 4,
+  "cmd_exec_reachable": false
+ },
+ "GetMaxNatNum": {
+  "handler": "aspGetMaxNatNum",
+  "handler_addr": "0x56ec0",
+  "kind": "asp",
+  "url": null,
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 7,
+  "min_sink_dist": 4,
+  "cmd_exec_reachable": false
+ },
+ "SetWifiWps": {
+  "handler": "formSetWifiWps",
+  "handler_addr": "0x9c430",
+  "kind": "goform",
+  "url": "/goform/SetWifiWps",
+  "params": [
+   "wl2g.ssid0.wps_enable",
+   "wl5g.ssid0.wps_enable"
+  ],
+  "params_precise": [
+   "wl2g.ssid0.wps_enable",
+   "wl5g.ssid0.wps_enable"
+  ],
+  "params_dynamic_hint": [
+   "wl2g.ssid0.wps_enable",
+   "wl5g.ssid0.wps_enable"
+  ],
+  "n_params": 2,
+  "enums": [],
+  "role": "setter",
+  "reachable_sinks": 22,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetQosBand": {
+  "handler": "formGetQosBand",
+  "handler_addr": "0x630e0",
+  "kind": "goform",
+  "url": "/goform/GetQosBand",
+  "params": [
+   "adv.qos.en",
+   "bandwidth.mode.listnum"
+  ],
+  "params_precise": [
+   "adv.qos.en"
+  ],
+  "params_dynamic_hint": [
+   "adv.qos.en",
+   "bandwidth.mode.listnum"
+  ],
+  "n_params": 2,
+  "enums": [
+   "00:00:00:00:00:00"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 46,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "WifiRadioSet": {
+  "handler": "formWifiRadioSet",
+  "handler_addr": "0x97544",
+  "kind": "goform",
+  "url": "/goform/WifiRadioSet",
+  "params": [
+   "wl2g.extra.band_width",
+   "wl2g.extra.channel",
+   "wl2g.extra.nctrlsb",
+   "wl2g.extra.netmode",
+   "wl2g.public.bandwidth",
+   "wl2g.public.channel",
+   "wl2g.public.country",
+   "wl2g.public.mode",
+   "wl2g.public.nettype",
+   "wl2g.public.sideband_flag",
+   "wl5g.extra.band_width",
+   "wl5g.extra.channel",
+   "wl5g.extra.nctrlsb",
+   "wl5g.extra.netmode",
+   "wl5g.public.bandwidth",
+   "wl5g.public.channel",
+   "wl5g.public.country",
+   "wl5g.public.mode",
+   "wl5g.public.nettype",
+   "wl5g.public.sideband_flag"
+  ],
+  "params_precise": [
+   "wl2g.extra.band_width",
+   "wl2g.extra.channel",
+   "wl2g.extra.nctrlsb",
+   "wl2g.extra.netmode",
+   "wl2g.public.bandwidth",
+   "wl2g.public.channel",
+   "wl2g.public.country",
+   "wl2g.public.mode",
+   "wl2g.public.nettype",
+   "wl2g.public.sideband_flag",
+   "wl5g.extra.band_width",
+   "wl5g.extra.channel",
+   "wl5g.extra.nctrlsb",
+   "wl5g.extra.netmode",
+   "wl5g.public.bandwidth",
+   "wl5g.public.channel",
+   "wl5g.public.country",
+   "wl5g.public.mode",
+   "wl5g.public.nettype",
+   "wl5g.public.sideband_flag"
+  ],
+  "params_dynamic_hint": [
+   "wl2g.extra.band_width",
+   "wl2g.extra.channel",
+   "wl2g.extra.nctrlsb",
+   "wl2g.extra.netmode",
+   "wl2g.public.bandwidth",
+   "wl2g.public.channel",
+   "wl2g.public.country",
+   "wl2g.public.mode",
+   "wl2g.public.nettype",
+   "wl2g.public.sideband_flag",
+   "wl5g.extra.band_width",
+   "wl5g.extra.channel",
+   "wl5g.extra.nctrlsb",
+   "wl5g.extra.netmode",
+   "wl5g.public.bandwidth",
+   "wl5g.public.channel",
+   "wl5g.public.country",
+   "wl5g.public.mode",
+   "wl5g.public.nettype",
+   "wl5g.public.sideband_flag"
+  ],
+  "n_params": 20,
+  "enums": [
+   "20",
+   "80",
+   "wds"
+  ],
+  "role": "setter",
+  "reachable_sinks": 32,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetWanStatus": {
+  "handler": "formGetWanStatus",
+  "handler_addr": "0x56368",
+  "kind": "goform",
+  "url": "/goform/GetWanStatus",
+  "params": [
+   "sys.mode"
+  ],
+  "params_precise": [
+   "sys.mode"
+  ],
+  "params_dynamic_hint": [
+   "sys.mode"
+  ],
+  "n_params": 1,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 17,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "SetSchedLed": {
+  "handler": "formSetSchedLed",
+  "handler_addr": "0x8e2f0",
+  "kind": "goform",
+  "url": "/goform/SetSchedLed",
+  "params": [
+   "nkgw.led.listnum",
+   "nkgw.led.offtime.list1",
+   "nkgw.led.ontime.list1",
+   "nkgw.led.state",
+   "sys.sched.led.closetype",
+   "sys.sched.led.time",
+   "sys.sched.led.type"
+  ],
+  "params_precise": [
+   "nkgw.led.listnum",
+   "nkgw.led.offtime.list1",
+   "nkgw.led.ontime.list1",
+   "nkgw.led.state",
+   "sys.sched.led.closetype",
+   "sys.sched.led.time",
+   "sys.sched.led.type"
+  ],
+  "params_dynamic_hint": [
+   "nkgw.led.listnum",
+   "nkgw.led.offtime.list1",
+   "nkgw.led.ontime.list1",
+   "nkgw.led.state",
+   "sys.sched.led.closetype",
+   "sys.sched.led.time",
+   "sys.sched.led.type"
+  ],
+  "n_params": 7,
+  "enums": [
+   "close",
+   "open",
+   "time"
+  ],
+  "role": "setter",
+  "reachable_sinks": 21,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": true
+ },
+ "SetCfm": {
+  "handler": "formSetCfm",
+  "handler_addr": "0x44d70",
+  "kind": "goform",
+  "url": "/goform/SetCfm",
+  "params": [
+   "lan.ip",
+   "lan.mask"
+  ],
+  "params_precise": [
+   "lan.ip",
+   "lan.mask"
+  ],
+  "params_dynamic_hint": [
+   "lan.ip",
+   "lan.mask"
+  ],
+  "n_params": 2,
+  "enums": [
+   "LoadDhcpService",
+   "PostMsgToNetctrl",
+   "changelanip",
+   "save_list_data"
+  ],
+  "role": "setter",
+  "reachable_sinks": 58,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "WifiStatus": {
+  "handler": "formWifiStatus",
+  "handler_addr": "0x99d88",
+  "kind": "goform",
+  "url": "/goform/WifiStatus",
+  "params": [
+   "wl2g.extra.security",
+   "wl2g.extra.ssid",
+   "wl2g.public.bandwidth",
+   "wl2g.ssidxx.hide",
+   "wl2g.ssidxx.security",
+   "wl2g.ssidxx.ssid",
+   "wl5g.extra.band_width",
+   "wl5g.extra.security",
+   "wl5g.extra.ssid",
+   "wl5g.public.bandwidth",
+   "wl5g.ssidxx.security",
+   "wl5g.ssidxx.ssid"
+  ],
+  "params_precise": [],
+  "params_dynamic_hint": [
+   "wl2g.extra.security",
+   "wl2g.extra.ssid",
+   "wl2g.public.bandwidth",
+   "wl2g.ssidxx.hide",
+   "wl2g.ssidxx.security",
+   "wl2g.ssidxx.ssid",
+   "wl5g.extra.band_width",
+   "wl5g.extra.security",
+   "wl5g.extra.ssid",
+   "wl5g.public.bandwidth",
+   "wl5g.ssidxx.security",
+   "wl5g.ssidxx.ssid"
+  ],
+  "n_params": 12,
+  "enums": [],
+  "role": "action",
+  "reachable_sinks": 28,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "GetPortShow": {
+  "handler": "aspGetPortShow",
+  "handler_addr": "0x8ef40",
+  "kind": "asp",
+  "url": null,
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 7,
+  "min_sink_dist": 4,
+  "cmd_exec_reachable": false
+ },
+ "SetParentControlEnable": {
+  "handler": "formSetParentControlEnable",
+  "handler_addr": "0x878ac",
+  "kind": "goform",
+  "url": "/goform/SetParentControlEnable",
+  "params": [
+   "cgi_debug",
+   "parent.control.id"
+  ],
+  "params_precise": [
+   "cgi_debug"
+  ],
+  "params_dynamic_hint": [
+   "parent.control.id"
+  ],
+  "n_params": 2,
+  "enums": [
+   "on"
+  ],
+  "role": "setter",
+  "reachable_sinks": 24,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetPortStatus": {
+  "handler": "formGetPortStatus",
+  "handler_addr": "0x56f38",
+  "kind": "goform",
+  "url": "/goform/GetPortStatus",
+  "params": [
+   "dhcps.en",
+   "lan.ip",
+   "lan.macaddr",
+   "lan.mask",
+   "wan.ipv6.en",
+   "wl.wisp.access_mode",
+   "wl.wisp.dns1",
+   "wl.wisp.gateway",
+   "wl.wisp.ifname",
+   "wl.wisp.ip",
+   "wl.wisp.mask"
+  ],
+  "params_precise": [
+   "dhcps.en",
+   "lan.ip",
+   "lan.macaddr",
+   "lan.mask",
+   "wan.ipv6.en",
+   "wl.wisp.access_mode",
+   "wl.wisp.dns1",
+   "wl.wisp.gateway",
+   "wl.wisp.ifname",
+   "wl.wisp.ip",
+   "wl.wisp.mask"
+  ],
+  "params_dynamic_hint": [
+   "dhcps.en",
+   "lan.ip",
+   "lan.macaddr",
+   "lan.mask",
+   "wan.ipv6.en",
+   "wl.wisp.access_mode",
+   "wl.wisp.dns1",
+   "wl.wisp.gateway",
+   "wl.wisp.ifname",
+   "wl.wisp.ip",
+   "wl.wisp.mask"
+  ],
+  "n_params": 11,
+  "enums": [
+   "dhcp",
+   "pppoe",
+   "static"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 42,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "WifiDhcpGuestSet": {
+  "handler": "formWifiDhcpGuestSet",
+  "handler_addr": "0x999bc",
+  "kind": "goform",
+  "url": "/goform/WifiDhcpGuestSet",
+  "params": [
+   "wl.guest.dhcps_dns1",
+   "wl.guest.dhcps_dns2",
+   "wl.guest.dhcps_enable",
+   "wl.guest.dhcps_ip",
+   "wl.guest.dhcps_ipend",
+   "wl.guest.dhcps_ipstart",
+   "wl.guest.dhcps_lease",
+   "wl.guest.dhcps_mask",
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "params_precise": [
+   "wl.guest.dhcps_dns1",
+   "wl.guest.dhcps_dns2",
+   "wl.guest.dhcps_enable",
+   "wl.guest.dhcps_ip",
+   "wl.guest.dhcps_ipend",
+   "wl.guest.dhcps_ipstart",
+   "wl.guest.dhcps_lease",
+   "wl.guest.dhcps_mask",
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "params_dynamic_hint": [
+   "wl.guest.dhcps_dns1",
+   "wl.guest.dhcps_dns2",
+   "wl.guest.dhcps_enable",
+   "wl.guest.dhcps_ip",
+   "wl.guest.dhcps_ipend",
+   "wl.guest.dhcps_ipstart",
+   "wl.guest.dhcps_lease",
+   "wl.guest.dhcps_mask",
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "n_params": 10,
+  "enums": [
+   "0",
+   "1"
+  ],
+  "role": "setter",
+  "reachable_sinks": 23,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "Exit": {
+  "handler": "formExit",
+  "handler_addr": "0x2ee4c",
+  "kind": "goform",
+  "url": "/goform/Exit",
+  "params": [
+   "login.html"
+  ],
+  "params_precise": [],
+  "params_dynamic_hint": [
+   "login.html"
+  ],
+  "n_params": 1,
+  "enums": [],
+  "role": "action",
+  "reachable_sinks": 9,
+  "min_sink_dist": 4,
+  "cmd_exec_reachable": false
+ },
+ "GetSysToolDDNS": {
+  "handler": "formGetSysToolDDNS",
+  "handler_addr": "0x77fcc",
+  "kind": "goform",
+  "url": "/goform/GetSysToolDDNS",
+  "params": [
+   "adv.ddns1.domain",
+   "adv.ddns1.en",
+   "adv.ddns1.pwd",
+   "adv.ddns1.type",
+   "adv.ddns1.user"
+  ],
+  "params_precise": [
+   "adv.ddns1.domain",
+   "adv.ddns1.en",
+   "adv.ddns1.pwd",
+   "adv.ddns1.type",
+   "adv.ddns1.user"
+  ],
+  "params_dynamic_hint": [
+   "adv.ddns1.domain",
+   "adv.ddns1.en",
+   "adv.ddns1.pwd",
+   "adv.ddns1.type",
+   "adv.ddns1.user"
+  ],
+  "n_params": 5,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 26,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "SetQosBand": {
+  "handler": "formSetQosBand",
+  "handler_addr": "0x62de0",
+  "kind": "goform",
+  "url": "/goform/SetQosBand",
+  "params": [
+   "bandwidth.mode",
+   "cgi_debug",
+   "wl.guest.down_speed"
+  ],
+  "params_precise": [
+   "cgi_debug",
+   "wl.guest.down_speed"
+  ],
+  "params_dynamic_hint": [
+   "bandwidth.mode",
+   "wl.guest.down_speed"
+  ],
+  "n_params": 3,
+  "enums": [
+   "on"
+  ],
+  "role": "setter",
+  "reachable_sinks": 43,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetSystemStatus": {
+  "handler": "formGetSystemStatus",
+  "handler_addr": "0x58448",
+  "kind": "goform",
+  "url": "/goform/GetSystemStatus",
+  "params": [
+   "cgi_debug",
+   "lan.macaddr",
+   "wans.flag"
+  ],
+  "params_precise": [
+   "cgi_debug",
+   "lan.macaddr",
+   "wans.flag"
+  ],
+  "params_dynamic_hint": [
+   "lan.macaddr",
+   "wans.flag"
+  ],
+  "n_params": 3,
+  "enums": [
+   "on"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 18,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "GetPPTPServer": {
+  "handler": "formGetPPTPServer",
+  "handler_addr": "0xb88c0",
+  "kind": "goform",
+  "url": "/goform/GetPPTPServer",
+  "params": [
+   "lan.ip",
+   "lan.mask",
+   "sys.mode",
+   "vpn.ser.pptpdEnable",
+   "vpn.ser.pptpdmppe",
+   "vpn.ser.pptpdmppe.op",
+   "vpn.ser.pptpipcli",
+   "vpn.ser.pptpserver",
+   "vpn.ser.pptpuser",
+   "vpn.ser.pptpwanid",
+   "wan2.connecttype",
+   "wans.flag",
+   "wl.guest.dhcps_ip",
+   "wl.guest.dhcps_mask"
+  ],
+  "params_precise": [
+   "lan.ip",
+   "lan.mask",
+   "sys.mode",
+   "vpn.ser.pptpdEnable",
+   "vpn.ser.pptpdmppe",
+   "vpn.ser.pptpdmppe.op",
+   "vpn.ser.pptpipcli",
+   "vpn.ser.pptpserver",
+   "vpn.ser.pptpwanid",
+   "wan2.connecttype",
+   "wans.flag",
+   "wl.guest.dhcps_ip",
+   "wl.guest.dhcps_mask"
+  ],
+  "params_dynamic_hint": [
+   "lan.ip",
+   "lan.mask",
+   "sys.mode",
+   "vpn.ser.pptpdEnable",
+   "vpn.ser.pptpdmppe",
+   "vpn.ser.pptpdmppe.op",
+   "vpn.ser.pptpipcli",
+   "vpn.ser.pptpserver",
+   "vpn.ser.pptpuser",
+   "vpn.ser.pptpwanid",
+   "wan2.connecttype",
+   "wans.flag",
+   "wl.guest.dhcps_ip",
+   "wl.guest.dhcps_mask"
+  ],
+  "n_params": 14,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 39,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "SetAutoQosInfo": {
+  "handler": "formSetAutoQosInfo",
+  "handler_addr": "0x804a8",
+  "kind": "goform",
+  "url": "/goform/SetAutoQosInfo",
+  "params": [
+   "qos.auto.en",
+   "qos.auto.mode"
+  ],
+  "params_precise": [
+   "qos.auto.en",
+   "qos.auto.mode"
+  ],
+  "params_dynamic_hint": [
+   "qos.auto.en",
+   "qos.auto.mode"
+  ],
+  "n_params": 2,
+  "enums": [],
+  "role": "setter",
+  "reachable_sinks": 19,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetDeviceDetail": {
+  "handler": "formGetDeviceDetail",
+  "handler_addr": "0x607e8",
+  "kind": "goform",
+  "url": "/goform/GetDeviceDetail",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 38,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "TendaGetLongString": {
+  "handler": "aspTendaGetLongString",
+  "handler_addr": "0x4e8b4",
+  "kind": "asp",
+  "url": null,
+  "params": [
+   "adv.addrnat",
+   "adv.logs",
+   "adv.snat",
+   "adv.staticroute",
+   "adv.virtualser",
+   "bandwidth.mode",
+   "filter.account.qq",
+   "filter.client",
+   "filter.mac",
+   "filter.proto",
+   "filter.url",
+   "priority.mode.user",
+   "privilege.ip",
+   "security.ipbind",
+   "urlgroup.rule",
+   "wans.policy"
+  ],
+  "params_precise": [],
+  "params_dynamic_hint": [
+   "adv.addrnat",
+   "adv.logs",
+   "adv.snat",
+   "adv.staticroute",
+   "adv.virtualser",
+   "bandwidth.mode",
+   "filter.account.qq",
+   "filter.client",
+   "filter.mac",
+   "filter.proto",
+   "filter.url",
+   "priority.mode.user",
+   "privilege.ip",
+   "security.ipbind",
+   "urlgroup.rule",
+   "wans.policy"
+  ],
+  "n_params": 16,
+  "enums": [
+   "Iplist",
+   "addr_nat",
+   "arpbindlist",
+   "bandwidthlist",
+   "clientlist",
+   "excptiplist",
+   "ipgroup",
+   "logs_list",
+   "maclist",
+   "member_manage",
+   "protlist",
+   "snat_list",
+   "static_route",
+   "timegroup",
+   "urlgroup",
+   "urlgrouplist",
+   "urllist",
+   "virtualser_list",
+   "wans_policy"
+  ],
+  "role": "action",
+  "reachable_sinks": 13,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "NotNowUpgrade": {
+  "handler": "formNotNowUpgrade",
+  "handler_addr": "0xae4f4",
+  "kind": "goform",
+  "url": "/goform/NotNowUpgrade",
+  "params": [
+   "noprompt_version",
+   "ucloud.up.version"
+  ],
+  "params_precise": [
+   "noprompt_version",
+   "ucloud.up.version"
+  ],
+  "params_dynamic_hint": [
+   "ucloud.up.version"
+  ],
+  "n_params": 2,
+  "enums": [
+   "true"
+  ],
+  "role": "setter",
+  "reachable_sinks": 21,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": true
+ },
+ "GetWanNum": {
+  "handler": "formGetWanNum",
+  "handler_addr": "0x56df8",
+  "kind": "goform",
+  "url": "/goform/GetWanNum",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 8,
+  "min_sink_dist": 4,
+  "cmd_exec_reachable": false
+ },
+ "GetSystemSet": {
+  "handler": "formGetSystemSet",
+  "handler_addr": "0x7aebc",
+  "kind": "goform",
+  "url": "/goform/GetSystemSet",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 19,
+  "min_sink_dist": 2,
+  "cmd_exec_reachable": false
+ },
+ "TendaGetStatus": {
+  "handler": "aspTendaGetStatus",
+  "handler_addr": "0x46dec",
+  "kind": "asp",
+  "url": null,
+  "params": [
+   "gateway",
+   "ip",
+   "mask"
+  ],
+  "params_precise": [
+   "gateway",
+   "ip",
+   "mask"
+  ],
+  "params_dynamic_hint": [],
+  "n_params": 3,
+  "enums": [
+   "gateway",
+   "ip",
+   "mask",
+   "wan"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 26,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "GetUsbCfg": {
+  "handler": "formGetUsbCfg",
+  "handler_addr": "0xa6aec",
+  "kind": "goform",
+  "url": "/goform/GetUsbCfg",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 21,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "setNotUpgrade": {
+  "handler": "formsetNotUpgrade",
+  "handler_addr": "0x5d9a0",
+  "kind": "goform",
+  "url": "/goform/setNotUpgrade",
+  "params": [
+   "not.notice.version",
+   "uc_new_version"
+  ],
+  "params_precise": [
+   "not.notice.version",
+   "uc_new_version"
+  ],
+  "params_dynamic_hint": [
+   "not.notice.version"
+  ],
+  "n_params": 2,
+  "enums": [
+   "1"
+  ],
+  "role": "setter",
+  "reachable_sinks": 19,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetWanConnectStatus": {
+  "handler": "formGetWanConnectStatus",
+  "handler_addr": "0x666ac",
+  "kind": "goform",
+  "url": "/goform/GetWanConnectStatus",
+  "params": [
+   "sys.mode",
+   "wan.detecttype",
+   "wan1.connecttype",
+   "wans.flag"
+  ],
+  "params_precise": [
+   "sys.mode",
+   "wan.detecttype",
+   "wan1.connecttype",
+   "wans.flag"
+  ],
+  "params_dynamic_hint": [
+   "sys.mode",
+   "wan.detecttype",
+   "wan1.connecttype",
+   "wans.flag"
+  ],
+  "n_params": 4,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 34,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "WifiMacFilterSet": {
+  "handler": "formWifiMacFilterSet",
+  "handler_addr": "0x9673c",
+  "kind": "goform",
+  "url": "/goform/WifiMacFilterSet",
+  "params": [
+   "0",
+   "wl.bcm11ac",
+   "wl2g.public.enable",
+   "wl2g.ssidxx.maclist_num",
+   "wl2g.ssidxx.maclistyy",
+   "wl2g.ssidxx.macmode",
+   "wl5g.public.enable",
+   "wl5g.ssidxx.maclist_num",
+   "wl5g.ssidxx.maclistyy",
+   "wl5g.ssidxx.macmode"
+  ],
+  "params_precise": [
+   "0",
+   "wl.bcm11ac",
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "params_dynamic_hint": [
+   "wl.bcm11ac",
+   "wl2g.public.enable",
+   "wl2g.ssidxx.maclist_num",
+   "wl2g.ssidxx.maclistyy",
+   "wl2g.ssidxx.macmode",
+   "wl5g.public.enable",
+   "wl5g.ssidxx.maclist_num",
+   "wl5g.ssidxx.maclistyy",
+   "wl5g.ssidxx.macmode"
+  ],
+  "n_params": 10,
+  "enums": [],
+  "role": "setter",
+  "reachable_sinks": 31,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "exeCommand": {
+  "handler": "formexeCommand",
+  "handler_addr": "0x7ba84",
+  "kind": "goform",
+  "url": "/goform/exeCommand",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [
+   "cat",
+   "cd",
+   "echo",
+   "ls",
+   "ping",
+   "pwd"
+  ],
+  "role": "action",
+  "reachable_sinks": 31,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetWifiWps": {
+  "handler": "formGetWifiWps",
+  "handler_addr": "0x9c6f4",
+  "kind": "goform",
+  "url": "/goform/GetWifiWps",
+  "params": [
+   "wl2g.public.enable",
+   "wl2g.public.mode",
+   "wl2g.public.wps_ap_pin",
+   "wl2g.ssidxx.wps_enable",
+   "wl5g.public.enable",
+   "wl5g.public.mode"
+  ],
+  "params_precise": [
+   "wl2g.public.enable",
+   "wl2g.public.mode",
+   "wl5g.public.enable",
+   "wl5g.public.mode"
+  ],
+  "params_dynamic_hint": [
+   "wl2g.public.enable",
+   "wl2g.public.mode",
+   "wl2g.public.wps_ap_pin",
+   "wl2g.ssidxx.wps_enable",
+   "wl5g.public.enable",
+   "wl5g.public.mode"
+  ],
+  "n_params": 6,
+  "enums": [
+   "1",
+   "apclient",
+   "wisp"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 33,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "NatSet": {
+  "handler": "formNatSet",
+  "handler_addr": "0x77530",
+  "kind": "goform",
+  "url": "/goform/NatSet",
+  "params": [
+   "adv.nat.en"
+  ],
+  "params_precise": [
+   "adv.nat.en"
+  ],
+  "params_dynamic_hint": [
+   "adv.nat.en"
+  ],
+  "n_params": 1,
+  "enums": [],
+  "role": "setter",
+  "reachable_sinks": 18,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "AddMacfilterRule": {
+  "handler": "formAddMacfilterRule",
+  "handler_addr": "0xc3890",
+  "kind": "goform",
+  "url": "/goform/AddMacfilterRule",
+  "params": [
+   "cgi_debug",
+   "filter.mac.en",
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "params_precise": [
+   "cgi_debug",
+   "filter.mac.en",
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "params_dynamic_hint": [
+   "filter.mac.en",
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "n_params": 4,
+  "enums": [
+   "1",
+   "black",
+   "on"
+  ],
+  "role": "setter",
+  "reachable_sinks": 45,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetUpnpLists": {
+  "handler": "formGetUpnpLists",
+  "handler_addr": "0x87fa4",
+  "kind": "goform",
+  "url": "/goform/GetUpnpLists",
+  "params": [
+   "adv.upnp.en"
+  ],
+  "params_precise": [
+   "adv.upnp.en"
+  ],
+  "params_dynamic_hint": [
+   "adv.upnp.en"
+  ],
+  "n_params": 1,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 23,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "SetSambaConf": {
+  "handler": "formSetSambaConf",
+  "handler_addr": "0xa56c8",
+  "kind": "goform",
+  "url": "/goform/SetSambaConf",
+  "params": [
+   "usb.ftp.charset",
+   "usb.ftp.guest.acess",
+   "usb.ftp.guest.pwd",
+   "usb.ftp.guest.user",
+   "usb.ftp.pwd",
+   "usb.ftp.remote.acess",
+   "usb.ftp.remote.port",
+   "usb.samba.enable",
+   "usb.samba.guest.acess",
+   "usb.samba.guest.pwd",
+   "usb.samba.guest.user",
+   "usb.samba.pwd"
+  ],
+  "params_precise": [
+   "usb.ftp.charset",
+   "usb.ftp.guest.acess",
+   "usb.ftp.guest.pwd",
+   "usb.ftp.guest.user",
+   "usb.ftp.pwd",
+   "usb.ftp.remote.acess",
+   "usb.ftp.remote.port",
+   "usb.samba.enable",
+   "usb.samba.guest.acess",
+   "usb.samba.guest.pwd",
+   "usb.samba.guest.user",
+   "usb.samba.pwd"
+  ],
+  "params_dynamic_hint": [
+   "usb.ftp.charset",
+   "usb.ftp.guest.acess",
+   "usb.ftp.guest.pwd",
+   "usb.ftp.guest.user",
+   "usb.ftp.pwd",
+   "usb.ftp.remote.acess",
+   "usb.ftp.remote.port",
+   "usb.samba.enable",
+   "usb.samba.guest.acess",
+   "usb.samba.guest.pwd",
+   "usb.samba.guest.user",
+   "usb.samba.pwd"
+  ],
+  "n_params": 12,
+  "enums": [
+   "del"
+  ],
+  "role": "setter",
+  "reachable_sinks": 21,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "WifiBasicGet": {
+  "handler": "formWifiBasicGet",
+  "handler_addr": "0x8fd70",
+  "kind": "goform",
+  "url": "/goform/WifiBasicGet",
+  "params": [
+   "wl2g.extra.key.uptime",
+   "wl2g.extra.security",
+   "wl2g.extra.ssid",
+   "wl2g.extra.wep_key",
+   "wl2g.extra.wep_key1",
+   "wl2g.extra.wep_key2",
+   "wl2g.extra.wep_key3",
+   "wl2g.extra.wep_key4",
+   "wl2g.extra.wep_type",
+   "wl2g.extra.wpapsk_crypto",
+   "wl2g.extra.wpapsk_psk",
+   "wl2g.extra.wpapsk_type",
+   "wl2g.ssidxx.key_uptime",
+   "wl2g.ssidxx.security",
+   "wl2g.ssidxx.ssid",
+   "wl2g.ssidxx.wep_key",
+   "wl2g.ssidxx.wep_key1",
+   "wl2g.ssidxx.wep_key2",
+   "wl2g.ssidxx.wep_key3",
+   "wl2g.ssidxx.wep_key4",
+   "wl2g.ssidxx.wep_type",
+   "wl2g.ssidxx.wpapsk_crypto",
+   "wl2g.ssidxx.wpapsk_psk",
+   "wl2g.ssidxx.wpapsk_type",
+   "wl5g.extra.key.uptime",
+   "wl5g.extra.security",
+   "wl5g.extra.ssid",
+   "wl5g.extra.wep_key",
+   "wl5g.extra.wep_key1",
+   "wl5g.extra.wep_key2",
+   "wl5g.extra.wep_key3",
+   "wl5g.extra.wep_key4",
+   "wl5g.extra.wep_type",
+   "wl5g.extra.wpapsk_crypto",
+   "wl5g.extra.wpapsk_psk",
+   "wl5g.extra.wpapsk_type",
+   "wl5g.ssidxx.key_uptime",
+   "wl5g.ssidxx.security",
+   "wl5g.ssidxx.ssid",
+   "wl5g.ssidxx.wep_key",
+   "wl5g.ssidxx.wep_key1",
+   "wl5g.ssidxx.wep_key2",
+   "wl5g.ssidxx.wep_key3",
+   "wl5g.ssidxx.wep_key4",
+   "wl5g.ssidxx.wep_type",
+   "wl5g.ssidxx.wpapsk_crypto",
+   "wl5g.ssidxx.wpapsk_psk",
+   "wl5g.ssidxx.wpapsk_type"
+  ],
+  "params_precise": [
+   "wl2g.extra.security",
+   "wl5g.extra.security"
+  ],
+  "params_dynamic_hint": [
+   "wl2g.extra.key.uptime",
+   "wl2g.extra.security",
+   "wl2g.extra.ssid",
+   "wl2g.extra.wep_key",
+   "wl2g.extra.wep_key1",
+   "wl2g.extra.wep_key2",
+   "wl2g.extra.wep_key3",
+   "wl2g.extra.wep_key4",
+   "wl2g.extra.wep_type",
+   "wl2g.extra.wpapsk_crypto",
+   "wl2g.extra.wpapsk_psk",
+   "wl2g.extra.wpapsk_type",
+   "wl2g.ssidxx.key_uptime",
+   "wl2g.ssidxx.security",
+   "wl2g.ssidxx.ssid",
+   "wl2g.ssidxx.wep_key",
+   "wl2g.ssidxx.wep_key1",
+   "wl2g.ssidxx.wep_key2",
+   "wl2g.ssidxx.wep_key3",
+   "wl2g.ssidxx.wep_key4",
+   "wl2g.ssidxx.wep_type",
+   "wl2g.ssidxx.wpapsk_crypto",
+   "wl2g.ssidxx.wpapsk_psk",
+   "wl2g.ssidxx.wpapsk_type",
+   "wl5g.extra.key.uptime",
+   "wl5g.extra.security",
+   "wl5g.extra.ssid",
+   "wl5g.extra.wep_key",
+   "wl5g.extra.wep_key1",
+   "wl5g.extra.wep_key2",
+   "wl5g.extra.wep_key3",
+   "wl5g.extra.wep_key4",
+   "wl5g.extra.wep_type",
+   "wl5g.extra.wpapsk_crypto",
+   "wl5g.extra.wpapsk_psk",
+   "wl5g.extra.wpapsk_type",
+   "wl5g.ssidxx.key_uptime",
+   "wl5g.ssidxx.security",
+   "wl5g.ssidxx.ssid",
+   "wl5g.ssidxx.wep_key",
+   "wl5g.ssidxx.wep_key1",
+   "wl5g.ssidxx.wep_key2",
+   "wl5g.ssidxx.wep_key3",
+   "wl5g.ssidxx.wep_key4",
+   "wl5g.ssidxx.wep_type",
+   "wl5g.ssidxx.wpapsk_crypto",
+   "wl5g.ssidxx.wpapsk_psk",
+   "wl5g.ssidxx.wpapsk_type"
+  ],
+  "n_params": 48,
+  "enums": [
+   "psk",
+   "psk psk2",
+   "psk2",
+   "wep",
+   "wpapsk"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 10,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "GetUSBStatus": {
+  "handler": "formGetUSBStatus",
+  "handler_addr": "0xa6740",
+  "kind": "goform",
+  "url": "/goform/GetUSBStatus",
+  "params": [
+   "dlna.en",
+   "usb.ftp.remote.acess",
+   "usb.ippd.enable"
+  ],
+  "params_precise": [
+   "dlna.en",
+   "usb.ftp.remote.acess",
+   "usb.ippd.enable"
+  ],
+  "params_dynamic_hint": [
+   "dlna.en",
+   "usb.ftp.remote.acess",
+   "usb.ippd.enable"
+  ],
+  "n_params": 3,
+  "enums": [
+   "1"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 24,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "DLNAserver": {
+  "handler": "formDLNAserver",
+  "handler_addr": "0xb2324",
+  "kind": "goform",
+  "url": "/goform/DLNAserver",
+  "params": [
+   "dlna.db",
+   "dlna.en",
+   "dlna.server.name"
+  ],
+  "params_precise": [
+   "dlna.db",
+   "dlna.en",
+   "dlna.server.name"
+  ],
+  "params_dynamic_hint": [
+   "dlna.db",
+   "dlna.en",
+   "dlna.server.name"
+  ],
+  "n_params": 3,
+  "enums": [
+   "1"
+  ],
+  "role": "setter",
+  "reachable_sinks": 30,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "setUsbUnload": {
+  "handler": "formsetUsbUnload",
+  "handler_addr": "0xa6a30",
+  "kind": "goform",
+  "url": "/goform/setUsbUnload",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "action",
+  "reachable_sinks": 11,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "SetSysToolDDNS": {
+  "handler": "formSetSysToolDDNS",
+  "handler_addr": "0x775fc",
+  "kind": "goform",
+  "url": "/goform/SetSysToolDDNS",
+  "params": [
+   "adv.ddns1.domain",
+   "adv.ddns1.en",
+   "adv.ddns1.pwd",
+   "adv.ddns1.type",
+   "adv.ddns1.user",
+   "adv.ddns2.domain",
+   "adv.ddns2.en",
+   "adv.ddns2.pwd",
+   "adv.ddns2.type",
+   "adv.ddns2.user",
+   "adv.ddns3.domain",
+   "adv.ddns3.en",
+   "adv.ddns3.pwd",
+   "adv.ddns3.type",
+   "adv.ddns3.user",
+   "adv.ddns4.domain",
+   "adv.ddns4.en",
+   "adv.ddns4.pwd",
+   "adv.ddns4.type",
+   "adv.ddns4.user",
+   "adv.ddns5.domain",
+   "adv.ddns5.en",
+   "adv.ddns5.pwd",
+   "adv.ddns5.type",
+   "adv.ddns5.user"
+  ],
+  "params_precise": [
+   "adv.ddns1.domain",
+   "adv.ddns1.en",
+   "adv.ddns1.pwd",
+   "adv.ddns1.type",
+   "adv.ddns1.user",
+   "adv.ddns2.domain",
+   "adv.ddns2.en",
+   "adv.ddns2.pwd",
+   "adv.ddns2.type",
+   "adv.ddns2.user",
+   "adv.ddns3.domain",
+   "adv.ddns3.en",
+   "adv.ddns3.pwd",
+   "adv.ddns3.type",
+   "adv.ddns3.user",
+   "adv.ddns4.domain",
+   "adv.ddns4.en",
+   "adv.ddns4.pwd",
+   "adv.ddns4.type",
+   "adv.ddns4.user",
+   "adv.ddns5.domain",
+   "adv.ddns5.en",
+   "adv.ddns5.pwd",
+   "adv.ddns5.type",
+   "adv.ddns5.user"
+  ],
+  "params_dynamic_hint": [
+   "adv.ddns1.domain",
+   "adv.ddns1.en",
+   "adv.ddns1.pwd",
+   "adv.ddns1.type",
+   "adv.ddns1.user",
+   "adv.ddns2.domain",
+   "adv.ddns2.en",
+   "adv.ddns2.pwd",
+   "adv.ddns2.type",
+   "adv.ddns2.user",
+   "adv.ddns3.domain",
+   "adv.ddns3.en",
+   "adv.ddns3.pwd",
+   "adv.ddns3.type",
+   "adv.ddns3.user",
+   "adv.ddns4.domain",
+   "adv.ddns4.en",
+   "adv.ddns4.pwd",
+   "adv.ddns4.type",
+   "adv.ddns4.user",
+   "adv.ddns5.domain",
+   "adv.ddns5.en",
+   "adv.ddns5.pwd",
+   "adv.ddns5.type",
+   "adv.ddns5.user"
+  ],
+  "n_params": 25,
+  "enums": [],
+  "role": "setter",
+  "reachable_sinks": 20,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "WifiBeamformingSet": {
+  "handler": "formWifiBeamformingSet",
+  "handler_addr": "0xa5230",
+  "kind": "goform",
+  "url": "/goform/WifiBeamformingSet",
+  "params": [
+   "wl5g.public.beamformin"
+  ],
+  "params_precise": [
+   "wl5g.public.beamformin"
+  ],
+  "params_dynamic_hint": [
+   "wl5g.public.beamformin"
+  ],
+  "n_params": 1,
+  "enums": [],
+  "role": "setter",
+  "reachable_sinks": 21,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "WifiApScan": {
+  "handler": "formWifiApScan",
+  "handler_addr": "0x932a8",
+  "kind": "goform",
+  "url": "/goform/WifiApScan",
+  "params": [
+   "wl2g.public.country",
+   "wl2g.public.enable",
+   "wl5g.public.country",
+   "wl5g.public.enable"
+  ],
+  "params_precise": [
+   "wl2g.public.country",
+   "wl2g.public.enable",
+   "wl5g.public.country",
+   "wl5g.public.enable"
+  ],
+  "params_dynamic_hint": [
+   "wl2g.public.country",
+   "wl2g.public.enable",
+   "wl5g.public.country",
+   "wl5g.public.enable"
+  ],
+  "n_params": 4,
+  "enums": [
+   "1",
+   "unkown",
+   "wep"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 24,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "WifiDhcpGuestGet": {
+  "handler": "formWifiDhcpGuestGet",
+  "handler_addr": "0x992fc",
+  "kind": "goform",
+  "url": "/goform/WifiDhcpGuestGet",
+  "params": [
+   "wl.guest.dhcps_dns1",
+   "wl.guest.dhcps_dns2",
+   "wl.guest.dhcps_enable",
+   "wl.guest.dhcps_ip",
+   "wl.guest.dhcps_ipend",
+   "wl.guest.dhcps_ipstart",
+   "wl.guest.dhcps_lease",
+   "wl.guest.dhcps_mask"
+  ],
+  "params_precise": [],
+  "params_dynamic_hint": [
+   "wl.guest.dhcps_dns1",
+   "wl.guest.dhcps_dns2",
+   "wl.guest.dhcps_enable",
+   "wl.guest.dhcps_ip",
+   "wl.guest.dhcps_ipend",
+   "wl.guest.dhcps_ipstart",
+   "wl.guest.dhcps_lease",
+   "wl.guest.dhcps_mask"
+  ],
+  "n_params": 8,
+  "enums": [],
+  "role": "action",
+  "reachable_sinks": 24,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "GetModeShow": {
+  "handler": "aspGetModeShow",
+  "handler_addr": "0x45cb4",
+  "kind": "asp",
+  "url": null,
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [
+   "GMAC",
+   "arpgateway",
+   "bt_client",
+   "cfg_dsl",
+   "cfg_ipv6",
+   "cfg_mirror",
+   "cfg_port",
+   "cfg_tr069",
+   "cfg_wan",
+   "cfg_wifi",
+   "ddns_3322",
+   "ddns_88ip",
+   "ddns_GNWAY",
+   "ddns_ddns",
+   "ddns_dyn",
+   "ddns_noip",
+   "ddns_oray",
+   "dsl_annex_a",
+   "dsl_annex_b",
+   "emailcc",
+   "filter_im",
+   "filter_layer7",
+   "ftpserver",
+   "ippd",
+   "ipsec",
+   "lan_access",
+   "lan_vlan",
+   "multi_lan",
+   "multi_wan",
+   "natSessionLimit",
+   "notification",
+   "p2p_NAT",
+   "parent_control",
+   "ppoesv",
+   "pppoeserver",
+   "qos_priority",
+   "safeAttack",
+   "safe_arp",
+   "samba",
+   "ssl",
+   "turbo_qos",
+   "update_layer7",
+   "url",
+   "url_class",
+   "usb",
+   "vpn",
+   "wan_access",
+   "wan_dhcp",
+   "wan_double_l2tp",
+   "wan_double_ppoe",
+   "wan_double_pptp",
+   "wan_ipoa",
+   "wan_ipoe",
+   "wan_l2tp",
+   "wan_ppoa",
+   "wan_ppoe",
+   "wan_pptp",
+   "wan_static",
+   "webauth",
+   "wifi_auth_1x",
+   "wifi_auth_apClient",
+   "wifi_auth_wds",
+   "wifi_auth_wps",
+   "wifi_guest",
+   "wifi_tempNetwork"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 7,
+  "min_sink_dist": 4,
+  "cmd_exec_reachable": false
+ },
+ "WifiRadioGet": {
+  "handler": "formWifiRadioGet",
+  "handler_addr": "0x96de0",
+  "kind": "goform",
+  "url": "/goform/WifiRadioGet",
+  "params": [
+   "wl2g.extra.channel",
+   "wl2g.extra.nctrlsb",
+   "wl2g.extra.netmode",
+   "wl2g.public.bandwidth",
+   "wl2g.public.channel",
+   "wl2g.public.country",
+   "wl2g.public.mode",
+   "wl2g.public.nettype",
+   "wl2g.public.sideband_flag",
+   "wl5g.extra.channel",
+   "wl5g.extra.nctrlsb",
+   "wl5g.extra.netmode",
+   "wl5g.public.bandwidth",
+   "wl5g.public.channel",
+   "wl5g.public.mode",
+   "wl5g.public.nettype",
+   "wl5g.public.sideband_flag"
+  ],
+  "params_precise": [
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "params_dynamic_hint": [
+   "wl2g.extra.channel",
+   "wl2g.extra.nctrlsb",
+   "wl2g.extra.netmode",
+   "wl2g.public.bandwidth",
+   "wl2g.public.channel",
+   "wl2g.public.country",
+   "wl2g.public.mode",
+   "wl2g.public.nettype",
+   "wl2g.public.sideband_flag",
+   "wl5g.extra.channel",
+   "wl5g.extra.nctrlsb",
+   "wl5g.extra.netmode",
+   "wl5g.public.bandwidth",
+   "wl5g.public.channel",
+   "wl5g.public.mode",
+   "wl5g.public.nettype",
+   "wl5g.public.sideband_flag"
+  ],
+  "n_params": 17,
+  "enums": [
+   "wds"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 24,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "_fast_setting_internet_set": {
+  "handler": "form_fast_setting_internet_set",
+  "handler_addr": "0x66cd8",
+  "kind": "goform",
+  "url": "/goform/_fast_setting_internet_set",
+  "params": [
+   "wan1.mac.clone.type",
+   "wan1.macaddr"
+  ],
+  "params_precise": [
+   "wan1.mac.clone.type",
+   "wan1.macaddr"
+  ],
+  "params_dynamic_hint": [
+   "wan1.mac.clone.type",
+   "wan1.macaddr"
+  ],
+  "n_params": 2,
+  "enums": [
+   "0",
+   "1",
+   "2"
+  ],
+  "role": "setter",
+  "reachable_sinks": 89,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetSchedLed": {
+  "handler": "formGetSchedLed",
+  "handler_addr": "0x8e7fc",
+  "kind": "goform",
+  "url": "/goform/GetSchedLed",
+  "params": [
+   "sys.powersleep.enable",
+   "sys.powersleep.end_time",
+   "sys.powersleep.start_time",
+   "sys.sched.led.closetype",
+   "sys.sched.led.time",
+   "sys.sched.led.type"
+  ],
+  "params_precise": [
+   "sys.powersleep.enable",
+   "sys.powersleep.end_time",
+   "sys.powersleep.start_time",
+   "sys.sched.led.closetype",
+   "sys.sched.led.time",
+   "sys.sched.led.type"
+  ],
+  "params_dynamic_hint": [
+   "sys.powersleep.enable",
+   "sys.powersleep.end_time",
+   "sys.powersleep.start_time",
+   "sys.sched.led.closetype",
+   "sys.sched.led.time",
+   "sys.sched.led.type"
+  ],
+  "n_params": 6,
+  "enums": [
+   "0"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 29,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "GetAutoQosInfo": {
+  "handler": "formGetAutoQosInfo",
+  "handler_addr": "0x801dc",
+  "kind": "goform",
+  "url": "/goform/GetAutoQosInfo",
+  "params": [
+   "qos.auto.en",
+   "qos.auto.mode",
+   "speedtest.ret",
+   "wan1.speedtest.drate",
+   "wan1.speedtest.urate"
+  ],
+  "params_precise": [
+   "qos.auto.en",
+   "qos.auto.mode",
+   "speedtest.ret",
+   "wan1.speedtest.drate",
+   "wan1.speedtest.urate"
+  ],
+  "params_dynamic_hint": [
+   "qos.auto.en",
+   "qos.auto.mode",
+   "speedtest.ret",
+   "wan1.speedtest.drate",
+   "wan1.speedtest.urate"
+  ],
+  "n_params": 5,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 23,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "GetDdosDefenceList": {
+  "handler": "formGetDdosDefenceList",
+  "handler_addr": "0xac300",
+  "kind": "goform",
+  "url": "/goform/GetDdosDefenceList",
+  "params": [
+   "security.ddos.map"
+  ],
+  "params_precise": [
+   "security.ddos.map"
+  ],
+  "params_dynamic_hint": [
+   "security.ddos.map"
+  ],
+  "n_params": 1,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 27,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "WifiMacFilterGet": {
+  "handler": "formWifiMacFilterGet",
+  "handler_addr": "0x961a4",
+  "kind": "goform",
+  "url": "/goform/WifiMacFilterGet",
+  "params": [
+   "wl2g.ssidxx.maclist_num",
+   "wl2g.ssidxx.maclistyy",
+   "wl2g.ssidxx.macmode",
+   "wl5g.ssidxx.maclist_num",
+   "wl5g.ssidxx.maclistyy",
+   "wl5g.ssidxx.macmode"
+  ],
+  "params_precise": [],
+  "params_dynamic_hint": [
+   "wl2g.ssidxx.maclist_num",
+   "wl2g.ssidxx.maclistyy",
+   "wl2g.ssidxx.macmode",
+   "wl5g.ssidxx.maclist_num",
+   "wl5g.ssidxx.maclistyy",
+   "wl5g.ssidxx.macmode"
+  ],
+  "n_params": 6,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 31,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "GetMacfilterRuleList": {
+  "handler": "formGetMacfilterRuleList",
+  "handler_addr": "0xc64f4",
+  "kind": "goform",
+  "url": "/goform/GetMacfilterRuleList",
+  "params": [
+   "cgi_debug"
+  ],
+  "params_precise": [
+   "cgi_debug"
+  ],
+  "params_dynamic_hint": [],
+  "n_params": 1,
+  "enums": [
+   "black",
+   "on"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 29,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "getPptpOnlineClient": {
+  "handler": "formgetPptpOnlineClient",
+  "handler_addr": "0xb97a4",
+  "kind": "goform",
+  "url": "/goform/getPptpOnlineClient",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "action",
+  "reachable_sinks": 20,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "GetWanStatistic": {
+  "handler": "formGetWanStatistic",
+  "handler_addr": "0x56768",
+  "kind": "goform",
+  "url": "/goform/GetWanStatistic",
+  "params": [
+   "sys.mode",
+   "wans.flag"
+  ],
+  "params_precise": [
+   "sys.mode",
+   "wans.flag"
+  ],
+  "params_dynamic_hint": [
+   "sys.mode",
+   "wans.flag"
+  ],
+  "n_params": 2,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 24,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "GetHomeLink": {
+  "handler": "formGetHomeLink",
+  "handler_addr": "0x65538",
+  "kind": "goform",
+  "url": "/goform/GetHomeLink",
+  "params": [
+   "cgi_debug"
+  ],
+  "params_precise": [
+   "cgi_debug"
+  ],
+  "params_dynamic_hint": [],
+  "n_params": 1,
+  "enums": [
+   "on"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 29,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "GetDhcpServer": {
+  "handler": "formGetDhcpServer",
+  "handler_addr": "0x88854",
+  "kind": "goform",
+  "url": "/goform/GetDhcpServer",
+  "params": [
+   "dhcps.en",
+   "dhcps.end",
+   "dhcps.leasetime",
+   "dhcps.start",
+   "lan.ip",
+   "lan.mask"
+  ],
+  "params_precise": [
+   "dhcps.en",
+   "dhcps.end",
+   "dhcps.leasetime",
+   "dhcps.start",
+   "lan.ip",
+   "lan.mask"
+  ],
+  "params_dynamic_hint": [
+   "dhcps.en",
+   "dhcps.end",
+   "dhcps.leasetime",
+   "dhcps.start",
+   "lan.ip",
+   "lan.mask"
+  ],
+  "n_params": 6,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 23,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "SetPPTPUserList": {
+  "handler": "formSetPPTPUserList",
+  "handler_addr": "0xb7b0c",
+  "kind": "goform",
+  "url": "/goform/SetPPTPUserList",
+  "params": [
+   "vpn.ser.modiuser",
+   "vpn.ser.pptpuser"
+  ],
+  "params_precise": [
+   "vpn.ser.modiuser"
+  ],
+  "params_dynamic_hint": [
+   "vpn.ser.modiuser",
+   "vpn.ser.pptpuser"
+  ],
+  "n_params": 2,
+  "enums": [],
+  "role": "setter",
+  "reachable_sinks": 33,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "_fast_setting_wifi_set": {
+  "handler": "form_fast_setting_wifi_set",
+  "handler_addr": "0x6723c",
+  "kind": "goform",
+  "url": "/goform/_fast_setting_wifi_set",
+  "params": [
+   "ali.reset.cfg",
+   "fast.seting.red",
+   "sys.timenextzone",
+   "sys.timezone",
+   "sys.userpass",
+   "wl2g.public.country",
+   "wl2g.public.power",
+   "wl2g.public.power.db",
+   "wl2g.ssid0.security",
+   "wl2g.ssid0.ssid",
+   "wl2g.ssid0.wpapsk_psk",
+   "wl2g_bss_ssid_old",
+   "wl5g.ssid0.security",
+   "wl5g.ssid0.ssid",
+   "wl5g.ssid0.wpapsk_psk",
+   "wl5g_bss_ssid_old"
+  ],
+  "params_precise": [
+   "ali.reset.cfg",
+   "fast.seting.red",
+   "sys.timenextzone",
+   "sys.timezone",
+   "sys.userpass",
+   "wl2g.public.country",
+   "wl2g.public.power",
+   "wl2g.ssid0.security",
+   "wl2g.ssid0.ssid",
+   "wl2g.ssid0.wpapsk_psk",
+   "wl2g_bss_ssid_old",
+   "wl5g.ssid0.security",
+   "wl5g.ssid0.ssid",
+   "wl5g.ssid0.wpapsk_psk",
+   "wl5g_bss_ssid_old"
+  ],
+  "params_dynamic_hint": [
+   "ali.reset.cfg",
+   "fast.seting.red",
+   "sys.timenextzone",
+   "sys.timezone",
+   "sys.userpass",
+   "wl2g.public.country",
+   "wl2g.public.power",
+   "wl2g.public.power.db",
+   "wl2g.ssid0.security",
+   "wl2g.ssid0.ssid",
+   "wl2g.ssid0.wpapsk_psk",
+   "wl5g.ssid0.security",
+   "wl5g.ssid0.ssid",
+   "wl5g.ssid0.wpapsk_psk"
+  ],
+  "n_params": 16,
+  "enums": [
+   "high",
+   "low"
+  ],
+  "role": "setter",
+  "reachable_sinks": 32,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetRebootTimer": {
+  "handler": "formGetRebootTimer",
+  "handler_addr": "0xb2d0c",
+  "kind": "goform",
+  "url": "/goform/GetRebootTimer",
+  "params": [
+   "sys.schedulereboot.enable",
+   "sys.schedulereboot.end_time",
+   "sys.schedulereboot.max_speed",
+   "sys.schedulereboot.start_time",
+   "sys.schedulereboot.type"
+  ],
+  "params_precise": [
+   "sys.schedulereboot.enable",
+   "sys.schedulereboot.end_time",
+   "sys.schedulereboot.max_speed",
+   "sys.schedulereboot.start_time",
+   "sys.schedulereboot.type"
+  ],
+  "params_dynamic_hint": [
+   "sys.schedulereboot.enable",
+   "sys.schedulereboot.end_time",
+   "sys.schedulereboot.max_speed",
+   "sys.schedulereboot.start_time",
+   "sys.schedulereboot.type"
+  ],
+  "n_params": 5,
+  "enums": [
+   "1"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 24,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "WifiStatistic": {
+  "handler": "formWifiStatistic",
+  "handler_addr": "0x98ba0",
+  "kind": "goform",
+  "url": "/goform/WifiStatistic",
+  "params": [
+   "wl2g.public.enable",
+   "wl2g.public.ssid_max",
+   "wl5g.public.enable",
+   "wl5g.public.ssid_max"
+  ],
+  "params_precise": [
+   "wl2g.public.enable",
+   "wl2g.public.ssid_max",
+   "wl5g.public.enable",
+   "wl5g.public.ssid_max"
+  ],
+  "params_dynamic_hint": [
+   "wl2g.public.enable",
+   "wl2g.public.ssid_max",
+   "wl5g.public.enable",
+   "wl5g.public.ssid_max"
+  ],
+  "n_params": 4,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 28,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "_fast_setting_pppoe_get": {
+  "handler": "form_fast_setting_pppoe_get",
+  "handler_addr": "0x66490",
+  "kind": "goform",
+  "url": "/goform/_fast_setting_pppoe_get",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "action",
+  "reachable_sinks": 29,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "WifiPowerGet": {
+  "handler": "formWifiPowerGet",
+  "handler_addr": "0x98a30",
+  "kind": "goform",
+  "url": "/goform/WifiPowerGet",
+  "params": [
+   "wl2g.public.power",
+   "wl5g.public.power"
+  ],
+  "params_precise": [
+   "wl2g.public.power",
+   "wl5g.public.power"
+  ],
+  "params_dynamic_hint": [
+   "wl2g.public.power",
+   "wl5g.public.power"
+  ],
+  "n_params": 2,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 24,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "_error_message": {
+  "handler": "asp_error_message",
+  "handler_addr": "0x4461c",
+  "kind": "asp",
+  "url": null,
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "action",
+  "reachable_sinks": 7,
+  "min_sink_dist": 4,
+  "cmd_exec_reachable": false
+ },
+ "DelMacfilterRule": {
+  "handler": "formDelMacfilterRule",
+  "handler_addr": "0xc4f30",
+  "kind": "goform",
+  "url": "/goform/DelMacfilterRule",
+  "params": [
+   "cgi_debug",
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "params_precise": [
+   "cgi_debug",
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "params_dynamic_hint": [
+   "wl2g.public.enable",
+   "wl5g.public.enable"
+  ],
+  "n_params": 3,
+  "enums": [
+   "1",
+   "black",
+   "on"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 42,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetAdvanceStatus": {
+  "handler": "formGetAdvanceStatus",
+  "handler_addr": "0x62480",
+  "kind": "goform",
+  "url": "/goform/GetAdvanceStatus",
+  "params": [
+   "adv.ddns1.en",
+   "adv.qos.en",
+   "adv.staticroute.listnum",
+   "adv.upnp.en",
+   "adv.virtualser.listnum",
+   "iptv.enable",
+   "sys.powersleep.enable",
+   "sys.sched.led.type",
+   "sys.userpass",
+   "ucloud.en",
+   "wan1.dmzen",
+   "wans.wanweben",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "params_precise": [
+   "adv.ddns1.en",
+   "adv.qos.en",
+   "adv.staticroute.listnum",
+   "adv.upnp.en",
+   "adv.virtualser.listnum",
+   "iptv.enable",
+   "sys.powersleep.enable",
+   "sys.sched.led.type",
+   "sys.userpass",
+   "ucloud.en",
+   "wan1.dmzen",
+   "wans.wanweben",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "params_dynamic_hint": [
+   "adv.ddns1.en",
+   "adv.qos.en",
+   "adv.staticroute.listnum",
+   "adv.upnp.en",
+   "adv.virtualser.listnum",
+   "iptv.enable",
+   "sys.powersleep.enable",
+   "sys.sched.led.type",
+   "sys.userpass",
+   "ucloud.en",
+   "wan1.dmzen",
+   "wans.wanweben",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "n_params": 14,
+  "enums": [
+   "apclient",
+   "open",
+   "wisp"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 32,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "SetPPTPServer": {
+  "handler": "formSetPPTPServer",
+  "handler_addr": "0xb7484",
+  "kind": "goform",
+  "url": "/goform/SetPPTPServer",
+  "params": [
+   "vpn.cli.l2tpEnable",
+   "vpn.cli.pptpEnable",
+   "vpn.ser.pptpdEnable",
+   "vpn.ser.pptpdmppe",
+   "vpn.ser.pptpdmppe.op",
+   "vpn.ser.pptpdnetseg",
+   "vpn.ser.pptpipcli",
+   "vpn.ser.pptpserver",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "params_precise": [
+   "vpn.cli.l2tpEnable",
+   "vpn.cli.pptpEnable",
+   "vpn.ser.pptpdEnable",
+   "vpn.ser.pptpdmppe",
+   "vpn.ser.pptpdmppe.op",
+   "vpn.ser.pptpdnetseg",
+   "vpn.ser.pptpipcli",
+   "vpn.ser.pptpserver",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "params_dynamic_hint": [
+   "vpn.cli.l2tpEnable",
+   "vpn.cli.pptpEnable",
+   "vpn.ser.pptpdEnable",
+   "vpn.ser.pptpdmppe",
+   "vpn.ser.pptpdmppe.op",
+   "vpn.ser.pptpdnetseg",
+   "vpn.ser.pptpipcli",
+   "vpn.ser.pptpserver",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "n_params": 10,
+  "enums": [
+   "0",
+   "1",
+   "apclient"
+  ],
+  "role": "setter",
+  "reachable_sinks": 80,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "SetPPTPClient": {
+  "handler": "formSetPPTPClient",
+  "handler_addr": "0xb9cd0",
+  "kind": "goform",
+  "url": "/goform/SetPPTPClient",
+  "params": [
+   "vpn.cli.l2tpEnable",
+   "vpn.cli.l2tpPPW",
+   "vpn.cli.l2tpPUN",
+   "vpn.cli.l2tpnetmsk",
+   "vpn.cli.l2tpnetseg",
+   "vpn.cli.l2tpservIP",
+   "vpn.cli.pptpEnable",
+   "vpn.cli.pptpMPPE",
+   "vpn.cli.pptpMPPE.op",
+   "vpn.cli.pptpPPW",
+   "vpn.cli.pptpPUN",
+   "vpn.cli.pptpnetmsk",
+   "vpn.cli.pptpnetseg",
+   "vpn.cli.pptpservIP",
+   "vpn.cli.type",
+   "vpn.ser.pptpdEnable"
+  ],
+  "params_precise": [
+   "vpn.cli.l2tpEnable",
+   "vpn.cli.l2tpPPW",
+   "vpn.cli.l2tpPUN",
+   "vpn.cli.l2tpnetmsk",
+   "vpn.cli.l2tpnetseg",
+   "vpn.cli.l2tpservIP",
+   "vpn.cli.pptpEnable",
+   "vpn.cli.pptpMPPE",
+   "vpn.cli.pptpMPPE.op",
+   "vpn.cli.pptpPPW",
+   "vpn.cli.pptpPUN",
+   "vpn.cli.pptpnetmsk",
+   "vpn.cli.pptpnetseg",
+   "vpn.cli.pptpservIP",
+   "vpn.cli.type",
+   "vpn.ser.pptpdEnable"
+  ],
+  "params_dynamic_hint": [
+   "vpn.cli.l2tpEnable",
+   "vpn.cli.l2tpPPW",
+   "vpn.cli.l2tpPUN",
+   "vpn.cli.l2tpnetmsk",
+   "vpn.cli.l2tpnetseg",
+   "vpn.cli.l2tpservIP",
+   "vpn.cli.pptpEnable",
+   "vpn.cli.pptpMPPE",
+   "vpn.cli.pptpMPPE.op",
+   "vpn.cli.pptpPPW",
+   "vpn.cli.pptpPUN",
+   "vpn.cli.pptpnetmsk",
+   "vpn.cli.pptpnetseg",
+   "vpn.cli.pptpservIP",
+   "vpn.cli.type",
+   "vpn.ser.pptpdEnable"
+  ],
+  "n_params": 16,
+  "enums": [
+   "0",
+   "1",
+   "l2tp",
+   "pptp"
+  ],
+  "role": "setter",
+  "reachable_sinks": 26,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "QuickIndex": {
+  "handler": "formQuickIndex",
+  "handler_addr": "0x5024c",
+  "kind": "goform",
+  "url": "/goform/QuickIndex",
+  "params": [
+   "index.asp",
+   "wan1.connecttype",
+   "wan1.ppoe.double.access",
+   "wan1.ppoe.mtu",
+   "wan1.ppoe.pwd",
+   "wan1.ppoe.userid",
+   "wl.0.s.wpa_psk.algo",
+   "wl.0.s.wpa_psk.auth",
+   "wl.0.s.wpa_psk.pass",
+   "wl.0.security",
+   "wl.5.s.wpa_psk.algo",
+   "wl.5.s.wpa_psk.auth",
+   "wl.5.s.wpa_psk.pass",
+   "wl.5.security",
+   "wl.hz"
+  ],
+  "params_precise": [
+   "wan1.connecttype",
+   "wan1.ppoe.double.access",
+   "wan1.ppoe.mtu",
+   "wan1.ppoe.pwd",
+   "wan1.ppoe.userid",
+   "wl.0.s.wpa_psk.algo",
+   "wl.0.s.wpa_psk.auth",
+   "wl.0.s.wpa_psk.pass",
+   "wl.0.security",
+   "wl.5.s.wpa_psk.algo",
+   "wl.5.s.wpa_psk.auth",
+   "wl.5.s.wpa_psk.pass",
+   "wl.5.security",
+   "wl.hz"
+  ],
+  "params_dynamic_hint": [
+   "index.asp",
+   "wan1.connecttype",
+   "wan1.ppoe.double.access",
+   "wan1.ppoe.mtu",
+   "wan1.ppoe.pwd",
+   "wan1.ppoe.userid",
+   "wl.0.s.wpa_psk.algo",
+   "wl.0.s.wpa_psk.auth",
+   "wl.0.s.wpa_psk.pass",
+   "wl.0.security",
+   "wl.5.s.wpa_psk.algo",
+   "wl.5.s.wpa_psk.auth",
+   "wl.5.s.wpa_psk.pass",
+   "wl.5.security",
+   "wl.hz"
+  ],
+  "n_params": 15,
+  "enums": [
+   "2"
+  ],
+  "role": "setter",
+  "reachable_sinks": 19,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "WifiStatisticClear": {
+  "handler": "formWifiStatisticClear",
+  "handler_addr": "0x99284",
+  "kind": "goform",
+  "url": "/goform/WifiStatisticClear",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "action",
+  "reachable_sinks": 11,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "_fast_setting_pppoe_set": {
+  "handler": "form_fast_setting_pppoe_set",
+  "handler_addr": "0x66b10",
+  "kind": "goform",
+  "url": "/goform/_fast_setting_pppoe_set",
+  "params": [
+   "wan1.connecttype",
+   "wan1.ppoe.pwd",
+   "wan1.ppoe.userid"
+  ],
+  "params_precise": [
+   "wan1.connecttype",
+   "wan1.ppoe.pwd",
+   "wan1.ppoe.userid"
+  ],
+  "params_dynamic_hint": [
+   "wan1.connecttype",
+   "wan1.ppoe.pwd",
+   "wan1.ppoe.userid"
+  ],
+  "n_params": 3,
+  "enums": [
+   "2"
+  ],
+  "role": "setter",
+  "reachable_sinks": 21,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "TendaModelStatus": {
+  "handler": "formTendaModelStatus",
+  "handler_addr": "0x4f394",
+  "kind": "goform",
+  "url": "/goform/TendaModelStatus",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "action",
+  "reachable_sinks": 29,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "WifiDhcpGuestLists": {
+  "handler": "formWifiDhcpGuestLists",
+  "handler_addr": "0x99524",
+  "kind": "goform",
+  "url": "/goform/WifiDhcpGuestLists",
+  "params": [
+   "wl.guest.dhcps_enable"
+  ],
+  "params_precise": [
+   "wl.guest.dhcps_enable"
+  ],
+  "params_dynamic_hint": [
+   "wl.guest.dhcps_enable"
+  ],
+  "n_params": 1,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 26,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "_fast_setting_get": {
+  "handler": "form_fast_setting_get",
+  "handler_addr": "0x65a04",
+  "kind": "goform",
+  "url": "/goform/_fast_setting_get",
+  "params": [
+   "lan.ip",
+   "lan.mask",
+   "wan1.mac.clone.type",
+   "wan1.macaddr",
+   "wan1.ppoe.pwd",
+   "wan1.ppoe.userid",
+   "wl2g.public.country",
+   "wl2g.public.power",
+   "wl2g.ssid0.ssid",
+   "wl2g.ssid0.wpapsk_psk"
+  ],
+  "params_precise": [
+   "lan.ip",
+   "lan.mask",
+   "wan1.mac.clone.type",
+   "wan1.macaddr",
+   "wan1.ppoe.pwd",
+   "wan1.ppoe.userid",
+   "wl2g.public.country",
+   "wl2g.public.power",
+   "wl2g.ssid0.ssid",
+   "wl2g.ssid0.wpapsk_psk"
+  ],
+  "params_dynamic_hint": [
+   "lan.ip",
+   "lan.mask",
+   "wan1.mac.clone.type",
+   "wan1.macaddr",
+   "wan1.ppoe.pwd",
+   "wan1.ppoe.userid",
+   "wl2g.public.country",
+   "wl2g.public.power",
+   "wl2g.ssid0.ssid",
+   "wl2g.ssid0.wpapsk_psk"
+  ],
+  "n_params": 10,
+  "enums": [
+   "RU",
+   "high"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 29,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "GetCharset": {
+  "handler": "aspGetCharset",
+  "handler_addr": "0x44184",
+  "kind": "asp",
+  "url": null,
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 7,
+  "min_sink_dist": 4,
+  "cmd_exec_reachable": false
+ },
+ "GetCfm": {
+  "handler": "aspGetCfm",
+  "handler_addr": "0x44cac",
+  "kind": "asp",
+  "url": null,
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 11,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "GetSysLog": {
+  "handler": "formGetSysLog",
+  "handler_addr": "0x7a2f4",
+  "kind": "goform",
+  "url": "/goform/GetSysLog",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 20,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "MfgTest": {
+  "handler": "formMfgTest",
+  "handler_addr": "0x44af0",
+  "kind": "goform",
+  "url": "/goform/MfgTest",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "action",
+  "reachable_sinks": 23,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetIptv": {
+  "handler": "formGetIptv",
+  "handler_addr": "0xb0b24",
+  "kind": "goform",
+  "url": "/goform/GetIptv",
+  "params": [
+   "adv.iptv.stballvlans",
+   "adv.iptv.stbpvid",
+   "igmp.enable",
+   "iptv.city.vlan",
+   "iptv.stb.enable",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "params_precise": [
+   "adv.iptv.stballvlans",
+   "adv.iptv.stbpvid",
+   "igmp.enable",
+   "iptv.city.vlan",
+   "iptv.stb.enable",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "params_dynamic_hint": [
+   "adv.iptv.stballvlans",
+   "adv.iptv.stbpvid",
+   "igmp.enable",
+   "iptv.city.vlan",
+   "iptv.stb.enable",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "n_params": 7,
+  "enums": [
+   "ap",
+   "apclient",
+   "wisp"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 26,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "WifiWpsStart": {
+  "handler": "formWifiWpsStart",
+  "handler_addr": "0x9a774",
+  "kind": "goform",
+  "url": "/goform/WifiWpsStart",
+  "params": [
+   "wl.bcm11ac",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "params_precise": [
+   "wl.bcm11ac",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "params_dynamic_hint": [
+   "wl.bcm11ac",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "n_params": 3,
+  "enums": [],
+  "role": "setter",
+  "reachable_sinks": 16,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "GetVpnStatus": {
+  "handler": "formGetVpnStatus",
+  "handler_addr": "0xbb4ac",
+  "kind": "goform",
+  "url": "/goform/GetVpnStatus",
+  "params": [
+   "vpn.cli.l2tpEnable",
+   "vpn.cli.pptpEnable",
+   "vpn.ser.pptpdEnable",
+   "wan1.connecttype",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "params_precise": [
+   "vpn.cli.l2tpEnable",
+   "vpn.cli.pptpEnable",
+   "vpn.ser.pptpdEnable",
+   "wan1.connecttype",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "params_dynamic_hint": [
+   "vpn.cli.l2tpEnable",
+   "vpn.cli.pptpEnable",
+   "vpn.ser.pptpdEnable",
+   "wan1.connecttype",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "n_params": 6,
+  "enums": [
+   "1",
+   "apclient",
+   "wisp"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 29,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "GetSambaConf": {
+  "handler": "formGetSambaConf",
+  "handler_addr": "0xa5ac4",
+  "kind": "goform",
+  "url": "/goform/GetSambaConf",
+  "params": [
+   "extra_chkHz",
+   "sys.mode",
+   "usb.ftp.charset",
+   "usb.ftp.port",
+   "usb.ftp.remote.acess",
+   "usb.ftp.remote.port",
+   "usb.samba.guest.acess",
+   "usb.samba.guest.pwd",
+   "usb.samba.guest.user",
+   "usb.samba.pwd",
+   "wan1.connecttype",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "params_precise": [
+   "extra_chkHz",
+   "sys.mode",
+   "usb.ftp.charset",
+   "usb.ftp.port",
+   "usb.ftp.remote.acess",
+   "usb.ftp.remote.port",
+   "usb.samba.guest.acess",
+   "usb.samba.guest.pwd",
+   "usb.samba.guest.user",
+   "usb.samba.pwd",
+   "wan1.connecttype",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "params_dynamic_hint": [
+   "sys.mode",
+   "usb.ftp.charset",
+   "usb.ftp.port",
+   "usb.ftp.remote.acess",
+   "usb.ftp.remote.port",
+   "usb.samba.guest.acess",
+   "usb.samba.guest.pwd",
+   "usb.samba.guest.user",
+   "usb.samba.pwd",
+   "wan1.connecttype",
+   "wl2g.public.mode",
+   "wl5g.public.mode"
+  ],
+  "n_params": 13,
+  "enums": [
+   "wisp"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 26,
+  "min_sink_dist": 1,
+  "cmd_exec_reachable": false
+ },
+ "SetDeviceName": {
+  "handler": "formSetDeviceName",
+  "handler_addr": "0x614d0",
+  "kind": "goform",
+  "url": "/goform/SetDeviceName",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "setter",
+  "reachable_sinks": 22,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "WifiPowerSet": {
+  "handler": "formWifiPowerSet",
+  "handler_addr": "0x983b8",
+  "kind": "goform",
+  "url": "/goform/WifiPowerSet",
+  "params": [
+   "wl2g.public.country",
+   "wl2g.public.power",
+   "wl2g.public.power.db",
+   "wl2g.ssid0.enable",
+   "wl5g.public.country",
+   "wl5g.public.power",
+   "wl5g.public.power.db",
+   "wl5g.ssid0.enable"
+  ],
+  "params_precise": [
+   "wl2g.public.country",
+   "wl2g.public.power",
+   "wl2g.ssid0.enable",
+   "wl5g.public.country",
+   "wl5g.public.power",
+   "wl5g.ssid0.enable"
+  ],
+  "params_dynamic_hint": [
+   "wl2g.public.country",
+   "wl2g.public.power",
+   "wl2g.public.power.db",
+   "wl2g.ssid0.enable",
+   "wl5g.public.country",
+   "wl5g.public.power",
+   "wl5g.public.power.db",
+   "wl5g.ssid0.enable"
+  ],
+  "n_params": 8,
+  "enums": [
+   "high",
+   "low",
+   "middle"
+  ],
+  "role": "setter",
+  "reachable_sinks": 27,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetSysStatus": {
+  "handler": "formGetSysStatus",
+  "handler_addr": "0x61d58",
+  "kind": "goform",
+  "url": "/goform/GetSysStatus",
+  "params": [
+   "dhcps.Staticnum",
+   "lan.ip",
+   "sys.schedulereboot.enable",
+   "wans.wanweben"
+  ],
+  "params_precise": [
+   "dhcps.Staticnum",
+   "lan.ip",
+   "sys.schedulereboot.enable",
+   "wans.wanweben"
+  ],
+  "params_dynamic_hint": [
+   "dhcps.Staticnum",
+   "lan.ip",
+   "sys.schedulereboot.enable",
+   "wans.wanweben"
+  ],
+  "n_params": 4,
+  "enums": [
+   "ap",
+   "apclient",
+   "client+ap"
+  ],
+  "role": "getter_action",
+  "reachable_sinks": 44,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "SetClientState": {
+  "handler": "formSetClientState",
+  "handler_addr": "0x61698",
+  "kind": "goform",
+  "url": "/goform/SetClientState",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "setter",
+  "reachable_sinks": 32,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "SetSpeedWan": {
+  "handler": "formSetSpeedWan",
+  "handler_addr": "0x61a08",
+  "kind": "goform",
+  "url": "/goform/SetSpeedWan",
+  "params": [
+   "qos.ucloud.flag",
+   "speedtest.flag",
+   "speedtest.ret",
+   "ucloud.en",
+   "ucloud.password",
+   "ucloud.syncserver"
+  ],
+  "params_precise": [
+   "qos.ucloud.flag",
+   "speedtest.flag",
+   "speedtest.ret",
+   "ucloud.en",
+   "ucloud.password",
+   "ucloud.syncserver"
+  ],
+  "params_dynamic_hint": [
+   "qos.ucloud.flag",
+   "speedtest.flag",
+   "speedtest.ret",
+   "ucloud.en",
+   "ucloud.password",
+   "ucloud.syncserver"
+  ],
+  "n_params": 6,
+  "enums": [],
+  "role": "setter",
+  "reachable_sinks": 20,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "SetIptv": {
+  "handler": "formSetIptv",
+  "handler_addr": "0xb0674",
+  "kind": "goform",
+  "url": "/goform/SetIptv",
+  "params": [
+   "adv.iptv.stballvlans",
+   "adv.iptv.stbpvid",
+   "iptv.city.vlan",
+   "iptv.enable",
+   "iptv.stb.enable"
+  ],
+  "params_precise": [
+   "adv.iptv.stballvlans",
+   "adv.iptv.stbpvid",
+   "iptv.city.vlan",
+   "iptv.enable",
+   "iptv.stb.enable"
+  ],
+  "params_dynamic_hint": [
+   "adv.iptv.stballvlans",
+   "adv.iptv.stbpvid",
+   "iptv.city.vlan",
+   "iptv.enable",
+   "iptv.stb.enable"
+  ],
+  "n_params": 5,
+  "enums": [
+   "1"
+  ],
+  "role": "setter",
+  "reachable_sinks": 36,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "SetVirtualSer": {
+  "handler": "formSetVirtualSer",
+  "handler_addr": "0x76d94",
+  "kind": "goform",
+  "url": "/goform/SetVirtualSer",
+  "params": [
+   "adv.virtualser"
+  ],
+  "params_precise": [],
+  "params_dynamic_hint": [
+   "adv.virtualser"
+  ],
+  "n_params": 1,
+  "enums": [],
+  "role": "setter",
+  "reachable_sinks": 34,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ },
+ "GetFirewallCfg": {
+  "handler": "formGetFirewallCfg",
+  "handler_addr": "0xad4b8",
+  "kind": "goform",
+  "url": "/goform/GetFirewallCfg",
+  "params": [
+   "firewall.pingwan",
+   "security.ddos.map"
+  ],
+  "params_precise": [
+   "firewall.pingwan",
+   "security.ddos.map"
+  ],
+  "params_dynamic_hint": [
+   "firewall.pingwan",
+   "security.ddos.map"
+  ],
+  "n_params": 2,
+  "enums": [],
+  "role": "getter_action",
+  "reachable_sinks": 26,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": false
+ },
+ "StartWifiWps": {
+  "handler": "formStartWifiWps",
+  "handler_addr": "0x9c604",
+  "kind": "goform",
+  "url": "/goform/StartWifiWps",
+  "params": [],
+  "params_precise": [],
+  "params_dynamic_hint": [],
+  "n_params": 0,
+  "enums": [],
+  "role": "action",
+  "reachable_sinks": 12,
+  "min_sink_dist": 0,
+  "cmd_exec_reachable": true
+ }
+}

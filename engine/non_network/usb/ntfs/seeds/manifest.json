@@ -1,0 +1,679 @@
+{
+ "generator": "ntfs_seedgen.py",
+ "fixed_time": "2026-01-01 00:00:00",
+ "tools": [
+  "libfaketime 0.9.10-2.1",
+  "ntfs-3g 1:2022.10.3-1.2ubuntu3.2",
+  "util-linux 2.39.3-9ubuntu6.7"
+ ],
+ "seeds": [
+  {
+   "id": "S01_minimal",
+   "file": "S01_minimal.img",
+   "size": 1310720,
+   "sha256": "80648ca9139ba5224e6e4abe98fd21805a8bcb82b6d12b114170ee65fc8686d3",
+   "note": "smallest size mkntfs accepts here (1280 KiB); no user content",
+   "mkntfs_cmd": "LD_PRELOAD=libfaketime FAKETIME='2026-01-01 00:00:00' mkntfs -F -q -T -L U1MIN <img>",
+   "content_seed": 0,
+   "content": [],
+   "metadata": {
+    "bytes_per_sector": 512,
+    "cluster": 4096,
+    "total_sectors": 2559,
+    "mft_lcn": 4,
+    "mftmirr_lcn": 159,
+    "mft_record_size": 1024,
+    "index_record_size": 4096,
+    "serial": "0x34f5ee1202469ff7",
+    "mft_runs": [
+     [
+      0,
+      4,
+      7
+     ]
+    ],
+    "mft_records_scanned": 28,
+    "records_in_use": 19,
+    "attribute_types": [
+     "$BITMAP",
+     "$DATA",
+     "$FILE_NAME",
+     "$INDEX_ALLOCATION",
+     "$INDEX_ROOT",
+     "$SECURITY_DESCRIPTOR",
+     "$STANDARD_INFORMATION",
+     "$VOLUME_INFORMATION",
+     "$VOLUME_NAME"
+    ],
+    "user_dirs_with_index_allocation": 0,
+    "reparse_points": 0,
+    "named_data_streams": 3
+   },
+   "expected_target_rc": 1,
+   "build_seconds": 0.02
+  },
+  {
+   "id": "S02_multi",
+   "file": "S02_multi.img",
+   "size": 2097152,
+   "sha256": "3a33df047c319345df366ff73cd808aa394d59786acf7084b903cb6d7294fc1c",
+   "note": "files + nested directories; resident and non-resident $DATA",
+   "mkntfs_cmd": "LD_PRELOAD=libfaketime FAKETIME='2026-01-01 00:00:00' mkntfs -F -q -T -L U1MULTI <img>",
+   "content_seed": 2,
+   "content": [
+    "dir docs",
+    "dir docs/sub",
+    "dir media",
+    "file readme.txt 120B text",
+    "file docs/a.txt 700B text",
+    "file docs/sub/b.bin 3000B rand",
+    "file media/c.bin 9000B rand",
+    "file empty.dat 0B zero",
+    "file docs/zeros.bin 4096B zero"
+   ],
+   "metadata": {
+    "bytes_per_sector": 512,
+    "cluster": 4096,
+    "total_sectors": 4095,
+    "mft_lcn": 4,
+    "mftmirr_lcn": 255,
+    "mft_record_size": 1024,
+    "index_record_size": 4096,
+    "serial": "0x34f5ee1202469ff7",
+    "mft_runs": [
+     [
+      0,
+      4,
+      19
+     ]
+    ],
+    "mft_records_scanned": 76,
+    "records_in_use": 28,
+    "attribute_types": [
+     "$BITMAP",
+     "$DATA",
+     "$FILE_NAME",
+     "$INDEX_ALLOCATION",
+     "$INDEX_ROOT",
+     "$SECURITY_DESCRIPTOR",
+     "$STANDARD_INFORMATION",
+     "$VOLUME_INFORMATION",
+     "$VOLUME_NAME"
+    ],
+    "user_dirs_with_index_allocation": 0,
+    "reparse_points": 0,
+    "named_data_streams": 3
+   },
+   "expected_target_rc": 1,
+   "build_seconds": 0.22
+  },
+  {
+   "id": "S03_index_alloc",
+   "file": "S03_index_alloc.img",
+   "size": 2097152,
+   "sha256": "2c0e11aca63edc2dc4a2626cc5b1a7039c76cb29a366422ea10c20d3e74128b9",
+   "note": "80 entries in one directory -> non-resident $INDEX_ALLOCATION (INDX records)",
+   "mkntfs_cmd": "LD_PRELOAD=libfaketime FAKETIME='2026-01-01 00:00:00' mkntfs -F -q -T -L U1INDX <img>",
+   "content_seed": 3,
+   "content": [
+    "dir many",
+    "file many/f000.txt 16B text",
+    "file many/f001.txt 17B text",
+    "file many/f002.txt 18B text",
+    "file many/f003.txt 19B text",
+    "file many/f004.txt 20B text",
+    "file many/f005.txt 21B text",
+    "file many/f006.txt 22B text",
+    "file many/f007.txt 23B text",
+    "file many/f008.txt 24B text",
+    "file many/f009.txt 25B text",
+    "file many/f010.txt 26B text",
+    "file many/f011.txt 27B text",
+    "file many/f012.txt 28B text",
+    "file many/f013.txt 29B text",
+    "file many/f014.txt 30B text",
+    "file many/f015.txt 31B text",
+    "file many/f016.txt 32B text",
+    "file many/f017.txt 33B text",
+    "file many/f018.txt 34B text",
+    "file many/f019.txt 35B text",
+    "file many/f020.txt 36B text",
+    "file many/f021.txt 37B text",
+    "file many/f022.txt 38B text",
+    "file many/f023.txt 39B text",
+    "file many/f024.txt 40B text",
+    "file many/f025.txt 41B text",
+    "file many/f026.txt 42B text",
+    "file many/f027.txt 43B text",
+    "file many/f028.txt 44B text",
+    "file many/f029.txt 45B text",
+    "file many/f030.txt 46B text",
+    "file many/f031.txt 47B text",
+    "file many/f032.txt 48B text",
+    "file many/f033.txt 49B text",
+    "file many/f034.txt 50B text",
+    "file many/f035.txt 51B text",
+    "file many/f036.txt 52B text",
+    "file many/f037.txt 53B text",
+    "file many/f038.txt 54B text",
+    "file many/f039.txt 55B text",
+    "file many/f040.txt 56B text",
+    "file many/f041.txt 57B text",
+    "file many/f042.txt 58B text",
+    "file many/f043.txt 59B text",
+    "file many/f044.txt 60B text",
+    "file many/f045.txt 61B text",
+    "file many/f046.txt 62B text",
+    "file many/f047.txt 63B text",
+    "file many/f048.txt 64B text",
+    "file many/f049.txt 65B text",
+    "file many/f050.txt 66B text",
+    "file many/f051.txt 67B text",
+    "file many/f052.txt 68B text",
+    "file many/f053.txt 69B text",
+    "file many/f054.txt 70B text",
+    "file many/f055.txt 71B text",
+    "file many/f056.txt 72B text",
+    "file many/f057.txt 73B text",
+    "file many/f058.txt 74B text",
+    "file many/f059.txt 75B text",
+    "file many/f060.txt 76B text",
+    "file many/f061.txt 77B text",
+    "file many/f062.txt 78B text",
+    "file many/f063.txt 79B text",
+    "file many/f064.txt 80B text",
+    "file many/f065.txt 81B text",
+    "file many/f066.txt 82B text",
+    "file many/f067.txt 83B text",
+    "file many/f068.txt 84B text",
+    "file many/f069.txt 85B text",
+    "file many/f070.txt 86B text",
+    "file many/f071.txt 87B text",
+    "file many/f072.txt 88B text",
+    "file many/f073.txt 89B text",
+    "file many/f074.txt 90B text",
+    "file many/f075.txt 91B text",
+    "file many/f076.txt 92B text",
+    "file many/f077.txt 93B text",
+    "file many/f078.txt 94B text",
+    "file many/f079.txt 95B text"
+   ],
+   "metadata": {
+    "bytes_per_sector": 512,
+    "cluster": 4096,
+    "total_sectors": 4095,
+    "mft_lcn": 4,
+    "mftmirr_lcn": 255,
+    "mft_record_size": 1024,
+    "index_record_size": 4096,
+    "serial": "0x34f5ee1202469ff7",
+    "mft_runs": [
+     [
+      0,
+      4,
+      39
+     ]
+    ],
+    "mft_records_scanned": 156,
+    "records_in_use": 100,
+    "attribute_types": [
+     "$BITMAP",
+     "$DATA",
+     "$FILE_NAME",
+     "$INDEX_ALLOCATION",
+     "$INDEX_ROOT",
+     "$SECURITY_DESCRIPTOR",
+     "$STANDARD_INFORMATION",
+     "$VOLUME_INFORMATION",
+     "$VOLUME_NAME"
+    ],
+    "user_dirs_with_index_allocation": 1,
+    "reparse_points": 0,
+    "named_data_streams": 3
+   },
+   "expected_target_rc": 1,
+   "build_seconds": 0.2
+  },
+  {
+   "id": "S04_cluster512",
+   "file": "S04_cluster512.img",
+   "size": 1572864,
+   "sha256": "e7441c194190b8638b42a22d60709441897e18afca569d859b486352626d9e29",
+   "note": "cluster = sector = 512 bytes (MFT record spans 2 clusters)",
+   "mkntfs_cmd": "LD_PRELOAD=libfaketime FAKETIME='2026-01-01 00:00:00' mkntfs -F -q -T -c 512 -L C512 <img>",
+   "content_seed": 4,
+   "content": [
+    "dir d",
+    "file d/x.bin 5000B rand"
+   ],
+   "metadata": {
+    "bytes_per_sector": 512,
+    "cluster": 512,
+    "total_sectors": 3071,
+    "mft_lcn": 32,
+    "mftmirr_lcn": 1535,
+    "mft_record_size": 1024,
+    "index_record_size": 4096,
+    "serial": "0x34f5ee1202469ff7",
+    "mft_runs": [
+     [
+      0,
+      32,
+      150
+     ]
+    ],
+    "mft_records_scanned": 75,
+    "records_in_use": 21,
+    "attribute_types": [
+     "$BITMAP",
+     "$DATA",
+     "$FILE_NAME",
+     "$INDEX_ALLOCATION",
+     "$INDEX_ROOT",
+     "$SECURITY_DESCRIPTOR",
+     "$STANDARD_INFORMATION",
+     "$VOLUME_INFORMATION",
+     "$VOLUME_NAME"
+    ],
+    "user_dirs_with_index_allocation": 0,
+    "reparse_points": 0,
+    "named_data_streams": 3
+   },
+   "expected_target_rc": 1,
+   "build_seconds": 0.16
+  },
+  {
+   "id": "S05_cluster2048",
+   "file": "S05_cluster2048.img",
+   "size": 2097152,
+   "sha256": "06cdea1afe2b75f7aca6dcf793b128f4d675d2f2d45352b60d7fb07357ab57ef",
+   "note": "2048-byte clusters",
+   "mkntfs_cmd": "LD_PRELOAD=libfaketime FAKETIME='2026-01-01 00:00:00' mkntfs -F -q -T -c 2048 -L C2048 <img>",
+   "content_seed": 5,
+   "content": [
+    "file y.bin 5000B rand"
+   ],
+   "metadata": {
+    "bytes_per_sector": 512,
+    "cluster": 2048,
+    "total_sectors": 4095,
+    "mft_lcn": 8,
+    "mftmirr_lcn": 511,
+    "mft_record_size": 1024,
+    "index_record_size": 4096,
+    "serial": "0x34f5ee1202469ff7",
+    "mft_runs": [
+     [
+      0,
+      8,
+      38
+     ]
+    ],
+    "mft_records_scanned": 76,
+    "records_in_use": 20,
+    "attribute_types": [
+     "$BITMAP",
+     "$DATA",
+     "$FILE_NAME",
+     "$INDEX_ALLOCATION",
+     "$INDEX_ROOT",
+     "$SECURITY_DESCRIPTOR",
+     "$STANDARD_INFORMATION",
+     "$VOLUME_INFORMATION",
+     "$VOLUME_NAME"
+    ],
+    "user_dirs_with_index_allocation": 0,
+    "reparse_points": 0,
+    "named_data_streams": 3
+   },
+   "expected_target_rc": 1,
+   "build_seconds": 0.22
+  },
+  {
+   "id": "S06_sector4096",
+   "file": "S06_sector4096.img",
+   "size": 2097152,
+   "sha256": "a31707debe581c3ebd8a0ea424f9bd3d8acebe3ba85dfc93e48fd77c5f210a54",
+   "note": "4096-byte sectors (1 fixup per 4 KiB; MFT record 4096 B)",
+   "mkntfs_cmd": "LD_PRELOAD=libfaketime FAKETIME='2026-01-01 00:00:00' mkntfs -F -q -T -s 4096 -c 4096 -L S4K <img>",
+   "content_seed": 6,
+   "content": [
+    "file z.bin 3000B rand"
+   ],
+   "metadata": {
+    "bytes_per_sector": 4096,
+    "cluster": 4096,
+    "total_sectors": 511,
+    "mft_lcn": 4,
+    "mftmirr_lcn": 255,
+    "mft_record_size": 4096,
+    "index_record_size": 4096,
+    "serial": "0x34f5ee1202469ff7",
+    "mft_runs": [
+     [
+      0,
+      4,
+      63
+     ],
+     [
+      63,
+      323,
+      12
+     ]
+    ],
+    "mft_records_scanned": 75,
+    "records_in_use": 20,
+    "attribute_types": [
+     "$BITMAP",
+     "$DATA",
+     "$FILE_NAME",
+     "$INDEX_ALLOCATION",
+     "$INDEX_ROOT",
+     "$SECURITY_DESCRIPTOR",
+     "$STANDARD_INFORMATION",
+     "$VOLUME_INFORMATION",
+     "$VOLUME_NAME"
+    ],
+    "user_dirs_with_index_allocation": 0,
+    "reparse_points": 0,
+    "named_data_streams": 3
+   },
+   "expected_target_rc": 1,
+   "build_seconds": 0.21
+  },
+  {
+   "id": "S07_label_max",
+   "file": "S07_label_max.img",
+   "size": 1310720,
+   "sha256": "7f523759982611cfd5588265e48ed181a562f208ec31c280c7944688f6121b7e",
+   "note": "non-ASCII, 32-character volume label ($VOLUME_NAME)",
+   "mkntfs_cmd": "LD_PRELOAD=libfaketime FAKETIME='2026-01-01 00:00:00' mkntfs -F -q -T -L Label\u00c5\u00c4\u00d6-\u00eb\u00f1-XXXXXXXXXXXXXXXXXXXX <img>",
+   "content_seed": 0,
+   "content": [],
+   "metadata": {
+    "bytes_per_sector": 512,
+    "cluster": 4096,
+    "total_sectors": 2559,
+    "mft_lcn": 4,
+    "mftmirr_lcn": 159,
+    "mft_record_size": 1024,
+    "index_record_size": 4096,
+    "serial": "0x34f5ee1202469ff7",
+    "mft_runs": [
+     [
+      0,
+      4,
+      7
+     ]
+    ],
+    "mft_records_scanned": 28,
+    "records_in_use": 19,
+    "attribute_types": [
+     "$BITMAP",
+     "$DATA",
+     "$FILE_NAME",
+     "$INDEX_ALLOCATION",
+     "$INDEX_ROOT",
+     "$SECURITY_DESCRIPTOR",
+     "$STANDARD_INFORMATION",
+     "$VOLUME_INFORMATION",
+     "$VOLUME_NAME"
+    ],
+    "user_dirs_with_index_allocation": 0,
+    "reparse_points": 0,
+    "named_data_streams": 3
+   },
+   "expected_target_rc": 1,
+   "build_seconds": 0.03
+  },
+  {
+   "id": "S08_compress_noindex",
+   "file": "S08_compress_noindex.img",
+   "size": 2097152,
+   "sha256": "a2c9b6a4fda3d671843d993b809049168888d16a715fcc10df3716572acbb003",
+   "note": "-C (compression allowed) and -I (no content indexing) volume flags",
+   "mkntfs_cmd": "LD_PRELOAD=libfaketime FAKETIME='2026-01-01 00:00:00' mkntfs -F -q -T -C -I -L CMPNOIDX <img>",
+   "content_seed": 8,
+   "content": [
+    "file c.txt 2000B text"
+   ],
+   "metadata": {
+    "bytes_per_sector": 512,
+    "cluster": 4096,
+    "total_sectors": 4095,
+    "mft_lcn": 4,
+    "mftmirr_lcn": 255,
+    "mft_record_size": 1024,
+    "index_record_size": 4096,
+    "serial": "0x34f5ee1202469ff7",
+    "mft_runs": [
+     [
+      0,
+      4,
+      19
+     ]
+    ],
+    "mft_records_scanned": 76,
+    "records_in_use": 20,
+    "attribute_types": [
+     "$BITMAP",
+     "$DATA",
+     "$FILE_NAME",
+     "$INDEX_ALLOCATION",
+     "$INDEX_ROOT",
+     "$SECURITY_DESCRIPTOR",
+     "$STANDARD_INFORMATION",
+     "$VOLUME_INFORMATION",
+     "$VOLUME_NAME"
+    ],
+    "user_dirs_with_index_allocation": 0,
+    "reparse_points": 0,
+    "named_data_streams": 3
+   },
+   "expected_target_rc": 1,
+   "build_seconds": 0.19
+  },
+  {
+   "id": "S09_names",
+   "file": "S09_names.img",
+   "size": 2097152,
+   "sha256": "43a95eebe467a144974ed7cb9b7825a3f8a280d026de51279288fa81b94055eb",
+   "note": "255-char name, Unicode names, shell-special characters, 6-level nesting",
+   "mkntfs_cmd": "LD_PRELOAD=libfaketime FAKETIME='2026-01-01 00:00:00' mkntfs -F -q -T -L NAMES <img>",
+   "content_seed": 9,
+   "content": [
+    "file NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN 10B text",
+    "file \u00fcn\u00efc\u00f8d\u00e9-\u6587\u4ef6-\u30d5\u30a1\u30a4\u30eb.txt 10B text",
+    "file sp ace & semi;colon 'q'.txt 10B text",
+    "dir l1",
+    "dir l1/l2",
+    "dir l1/l2/l3",
+    "dir l1/l2/l3/l4",
+    "dir l1/l2/l3/l4/l5",
+    "dir l1/l2/l3/l4/l5/l6",
+    "file l1/l2/l3/l4/l5/l6/deep.txt 10B text"
+   ],
+   "metadata": {
+    "bytes_per_sector": 512,
+    "cluster": 4096,
+    "total_sectors": 4095,
+    "mft_lcn": 4,
+    "mftmirr_lcn": 255,
+    "mft_record_size": 1024,
+    "index_record_size": 4096,
+    "serial": "0x34f5ee1202469ff7",
+    "mft_runs": [
+     [
+      0,
+      4,
+      19
+     ]
+    ],
+    "mft_records_scanned": 76,
+    "records_in_use": 29,
+    "attribute_types": [
+     "$BITMAP",
+     "$DATA",
+     "$FILE_NAME",
+     "$INDEX_ALLOCATION",
+     "$INDEX_ROOT",
+     "$SECURITY_DESCRIPTOR",
+     "$STANDARD_INFORMATION",
+     "$VOLUME_INFORMATION",
+     "$VOLUME_NAME"
+    ],
+    "user_dirs_with_index_allocation": 0,
+    "reparse_points": 0,
+    "named_data_streams": 3
+   },
+   "expected_target_rc": 1,
+   "build_seconds": 0.14
+  },
+  {
+   "id": "S10_links_streams",
+   "file": "S10_links_streams.img",
+   "size": 2097152,
+   "sha256": "91a65e90164057187009f2aff9f5055828fc3a7b20d6496bc931bb37599f6929",
+   "note": "hard link, symlink, sparse file sized to a 64 KiB multiple, named stream (ADS), larger file",
+   "mkntfs_cmd": "LD_PRELOAD=libfaketime FAKETIME='2026-01-01 00:00:00' mkntfs -F -q -T -L LINKS <img>",
+   "content_seed": 10,
+   "content": [
+    "file orig.txt 300B text",
+    "link orig.txt hardlink.txt",
+    "symlink orig.txt symlink.txt",
+    "sparse sparse.bin 983040",
+    "stream orig.txt:ads1 200B",
+    "file big.bin 40000B rand"
+   ],
+   "metadata": {
+    "bytes_per_sector": 512,
+    "cluster": 4096,
+    "total_sectors": 4095,
+    "mft_lcn": 4,
+    "mftmirr_lcn": 255,
+    "mft_record_size": 1024,
+    "index_record_size": 4096,
+    "serial": "0x34f5ee1202469ff7",
+    "mft_runs": [
+     [
+      0,
+      4,
+      19
+     ]
+    ],
+    "mft_records_scanned": 76,
+    "records_in_use": 23,
+    "attribute_types": [
+     "$BITMAP",
+     "$DATA",
+     "$FILE_NAME",
+     "$INDEX_ALLOCATION",
+     "$INDEX_ROOT",
+     "$SECURITY_DESCRIPTOR",
+     "$STANDARD_INFORMATION",
+     "$VOLUME_INFORMATION",
+     "$VOLUME_NAME"
+    ],
+    "user_dirs_with_index_allocation": 0,
+    "reparse_points": 0,
+    "named_data_streams": 4
+   },
+   "expected_target_rc": 1,
+   "build_seconds": 0.13
+  },
+  {
+   "id": "S12_sparse_unaligned",
+   "file": "S12_sparse_unaligned.img",
+   "size": 2097152,
+   "sha256": "2a24979c4b0dbf289d78e34eaf873e221dd1775e4bfb1447ace4dd20c3907eeb",
+   "note": "BOUNDARY, rejected by the target: ntfs-3g sparse file whose allocated size (900 KiB) is not a multiple of the 64 KiB compression frame; chkufsd reports an error (U1)",
+   "mkntfs_cmd": "LD_PRELOAD=libfaketime FAKETIME='2026-01-01 00:00:00' mkntfs -F -q -T -L SPARSE <img>",
+   "content_seed": 12,
+   "content": [
+    "sparse sparse.bin 921600"
+   ],
+   "metadata": {
+    "bytes_per_sector": 512,
+    "cluster": 4096,
+    "total_sectors": 4095,
+    "mft_lcn": 4,
+    "mftmirr_lcn": 255,
+    "mft_record_size": 1024,
+    "index_record_size": 4096,
+    "serial": "0x34f5ee1202469ff7",
+    "mft_runs": [
+     [
+      0,
+      4,
+      19
+     ]
+    ],
+    "mft_records_scanned": 76,
+    "records_in_use": 20,
+    "attribute_types": [
+     "$BITMAP",
+     "$DATA",
+     "$FILE_NAME",
+     "$INDEX_ALLOCATION",
+     "$INDEX_ROOT",
+     "$SECURITY_DESCRIPTOR",
+     "$STANDARD_INFORMATION",
+     "$VOLUME_INFORMATION",
+     "$VOLUME_NAME"
+    ],
+    "user_dirs_with_index_allocation": 0,
+    "reparse_points": 0,
+    "named_data_streams": 3
+   },
+   "expected_target_rc": 5,
+   "build_seconds": 0.1
+  },
+  {
+   "id": "S11_mftzone",
+   "file": "S11_mftzone.img",
+   "size": 2097152,
+   "sha256": "e90b2300580b5a3d636a03baa774424a5fb7a85e7f0c1e56e8f21e79dc2a7d2c",
+   "note": "MFT zone multiplier 4",
+   "mkntfs_cmd": "LD_PRELOAD=libfaketime FAKETIME='2026-01-01 00:00:00' mkntfs -F -q -T -z 4 -L MFTZ4 <img>",
+   "content_seed": 11,
+   "content": [
+    "file m.txt 50B text"
+   ],
+   "metadata": {
+    "bytes_per_sector": 512,
+    "cluster": 4096,
+    "total_sectors": 4095,
+    "mft_lcn": 4,
+    "mftmirr_lcn": 255,
+    "mft_record_size": 1024,
+    "index_record_size": 4096,
+    "serial": "0x34f5ee1202469ff7",
+    "mft_runs": [
+     [
+      0,
+      4,
+      19
+     ]
+    ],
+    "mft_records_scanned": 76,
+    "records_in_use": 20,
+    "attribute_types": [
+     "$BITMAP",
+     "$DATA",
+     "$FILE_NAME",
+     "$INDEX_ALLOCATION",
+     "$INDEX_ROOT",
+     "$SECURITY_DESCRIPTOR",
+     "$STANDARD_INFORMATION",
+     "$VOLUME_INFORMATION",
+     "$VOLUME_NAME"
+    ],
+    "user_dirs_with_index_allocation": 0,
+    "reparse_points": 0,
+    "named_data_streams": 3
+   },
+   "expected_target_rc": 1,
+   "build_seconds": 0.1
+  }
+ ]
+}

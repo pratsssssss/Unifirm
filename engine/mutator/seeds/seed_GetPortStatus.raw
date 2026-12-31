@@ -1,0 +1,9 @@
+POST /goform/GetPortStatus HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 262
+Connection: close
+Cookie: password=adminyxt1qw
+
+dhcps.en=1&lan.ip=192.168.0.1&lan.macaddr=00%3A11%3A22%3A33%3A44%3A55&lan.mask=255.255.255.0&wan.ipv6.en=192.168.0.1&wl.wisp.access_mode=0&wl.wisp.dns1=192.168.0.1&wl.wisp.gateway=192.168.0.1&wl.wisp.ifname=admin&wl.wisp.ip=192.168.0.1&wl.wisp.mask=255.255.255.0

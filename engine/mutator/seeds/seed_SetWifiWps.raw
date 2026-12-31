@@ -1,0 +1,9 @@
+POST /goform/SetWifiWps HTTP/1.1
+Host: 192.168.0.1
+User-Agent: seed/1.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 65
+Connection: close
+Cookie: password=adminyxt1qw
+
+wl2g.ssid0.wps_enable=Tenda_2024&wl5g.ssid0.wps_enable=Tenda_2024
