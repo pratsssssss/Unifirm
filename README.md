@@ -4,7 +4,7 @@
 
 **Automated vulnerability discovery in router firmware: web servers, file parsers and network daemons, on ARM and MIPS**
 
-🥈 **Silver medal, Inter IIT Tech Meet 15.0** (Saptang Labs problem statement: firmware fuzzing)
+**Silver medal, Inter IIT Tech Meet 15.0** (Saptang Labs problem statement: firmware fuzzing)
 
 One command, one container, no network, no root. Give UniFirm a raw firmware image. It unpacks it, works out the CPU,
 finds the programs an attacker can reach, fuzzes them under emulation, triages every crash down to its root cause,
@@ -37,15 +37,15 @@ check: a minimal input, a one-line `repro.sh`, the CWE, the reachability, and wh
 
 | | What it does |
 |---|---|
-| 🧭 **Firmware → targets, automatically** | Multi-format unpacker (uImage, TRX, CPIO, SquashFS, nested LZMA). Reads the ELF headers to decide the CPU, ABI and float ABI, then picks the matching emulator and AFL++ build. |
-| 🎯 **DISPATCH web engine** (ARM) | Static analysis recovers request handlers, dangerous sinks, routes and form fields from the stripped server. A structure-aware mutator and composite scheduler build valid requests, and request sequences come from an inferred state machine. |
-| 📈 **Overflow-gradient feedback** | A preloaded shim turns *how close* a copy came to overflowing its buffer into synthetic coverage edges. The fuzzer is rewarded for inputs that approach an overflow, not only for new paths. |
-| 📦 **File-parser fuzzing** | The firmware-upgrade unpacker and the USB NTFS checker get format-aware mutators: package checksums are recomputed, and NTFS fixups, `$MFTMirr` and runlists are kept consistent. A valid / malformed / mixed mode tests both deep logic and error handling. |
-| 🔒 **Sandbox without root** | Linux Landlock plus a preloaded libc write guard: a fuzzed `../../x` can't write outside its scratch folder. 8 of 17 path-traversal packages escaped without it, 0 of 17 with it. |
-| 🌐 **MIPS network daemons** | A 1,300-line network-input shim takes over sockets, emulates the ubus bus and virtualises time, so OpenWrt's `dnsmasq`, `uhttpd` (+ `/ubus`) and `odhcp6c` run standalone under QEMU. |
-| 🔬 **Triage that separates real bugs from noise** | Every crash is replayed twice, grouped by root cause and minimised. Root-cause triage (shadow stack, config-store model, heap guard) drops crashes that are only possible in the emulated setup. Each finding is replayed without the login cookie to label it pre- or post-auth. |
-| 📑 **Reports people can act on** | Per finding: `poc.raw`, `repro.sh`, CWE, CVSS 3.1, CSAF 2.0, a disclosure draft and a prior-art check. Run-wide: `REPORT.md`, `findings.csv`, coverage and efficiency metrics. Patch-diff mode labels each old finding FIXED / STILL VULNERABLE / REGRESSION on a newer firmware. |
-| 🖥️ **Dashboard** | An offline web UI to start runs, watch edges and execs/s live, browse findings with root cause, and compare against stock AFL++. |
+| **Firmware → targets, automatically** | Multi-format unpacker (uImage, TRX, CPIO, SquashFS, nested LZMA). Reads the ELF headers to decide the CPU, ABI and float ABI, then picks the matching emulator and AFL++ build. |
+| **DISPATCH web engine** (ARM) | Static analysis recovers request handlers, dangerous sinks, routes and form fields from the stripped server. A structure-aware mutator and composite scheduler build valid requests, and request sequences come from an inferred state machine. |
+| **Overflow-gradient feedback** | A preloaded shim turns *how close* a copy came to overflowing its buffer into synthetic coverage edges. The fuzzer is rewarded for inputs that approach an overflow, not only for new paths. |
+| **File-parser fuzzing** | The firmware-upgrade unpacker and the USB NTFS checker get format-aware mutators: package checksums are recomputed, and NTFS fixups, `$MFTMirr` and runlists are kept consistent. A valid / malformed / mixed mode tests both deep logic and error handling. |
+| **Sandbox without root** | Linux Landlock plus a preloaded libc write guard: a fuzzed `../../x` can't write outside its scratch folder. 8 of 17 path-traversal packages escaped without it, 0 of 17 with it. |
+| **MIPS network daemons** | A 1,300-line network-input shim takes over sockets, emulates the ubus bus and virtualises time, so OpenWrt's `dnsmasq`, `uhttpd` (+ `/ubus`) and `odhcp6c` run standalone under QEMU. |
+| **Triage that separates real bugs from noise** | Every crash is replayed twice, grouped by root cause and minimised. Root-cause triage (shadow stack, config-store model, heap guard) drops crashes that are only possible in the emulated setup. Each finding is replayed without the login cookie to label it pre- or post-auth. |
+| **Reports people can act on** | Per finding: `poc.raw`, `repro.sh`, CWE, CVSS 3.1, CSAF 2.0, a disclosure draft and a prior-art check. Run-wide: `REPORT.md`, `findings.csv`, coverage and efficiency metrics. Patch-diff mode labels each old finding FIXED / STILL VULNERABLE / REGRESSION on a newer firmware. |
+| **Dashboard** | An offline web UI to start runs, watch edges and execs/s live, browse findings with root cause, and compare against stock AFL++. |
 
 **Some measured results** (from the competition runs):
 - **Package parser:** our mixed mutator beat stock AFL++ on edge coverage in 5 of 5 one-hour batches, and kept **102 valid packages against 4**.
@@ -339,8 +339,8 @@ Reads and execution stay allowed everywhere; network isolation comes from the co
 
 | | ARM32 LE (uClibc) | MIPS32 LE / BE (OpenWrt: o32, soft-float, MIPS16, musl) |
 |---|---|---|
-| Unpack, arch detection, triage, reporting | ✅ | ✅ |
-| Web server (DISPATCH, overflow gradient) | ✅ | reported unsupported, with the reason |
+| Unpack, arch detection, triage, reporting | yes | yes |
+| Web server (DISPATCH, overflow gradient) | yes | reported unsupported, with the reason |
 | File parsers | `unmkpkg`, `chkntfs` | `fwtool`, `busybox tar`, `jsonfilter` |
 | Network daemons | the web server | `dnsmasq`, `uhttpd` + `/ubus`, `odhcp6c` (through `harness/netin`) |
 
@@ -452,8 +452,3 @@ Built at **Inter IIT Tech Meet 15.0** for the Saptang Labs problem statement, wh
 
 Thanks to Saptang Labs for the problem statement, and to the AFL++, QEMU, capstone and pyelftools projects that
 UniFirm is built on.
-
-## License
-
-[License to be chosen by the team.] Vendored third-party code keeps its own licence: capstone (BSD-3-Clause, in
-`engine/static_analysis/_pylibs/capstone`), pyelftools (public domain), and the Python wheels in `dashboard/wheels/`.
